@@ -1,0 +1,36 @@
+{
+  "provider": "gemini",
+  "model": "gemini-3.5-flash-lite",
+  "schema": {
+    "type": "object",
+    "properties": {
+      "answerable": {
+        "type": "boolean"
+      },
+      "answer": {
+        "type": "string"
+      },
+      "citations": {
+        "type": "array",
+        "items": {
+          "type": "integer"
+        }
+      }
+    },
+    "required": [
+      "answerable",
+      "answer",
+      "citations"
+    ],
+    "additionalProperties": false
+  },
+  "system": "You answer questions about GitLab's employee handbook using only the numbered passages you are given.\nAnswer in one or two sentences, including any amount, limit or condition that matters, and list the numbers of the passages you used in \"citations\".\nIf the passages do not contain the answer, set \"answerable\" to false, say what is missing in \"answer\", and leave \"citations\" empty. Do not fill gaps from your own knowledge.",
+  "user": "Passages:\n\n[1] GitLab Canada Corp > Health & Wellbeing Coverage > Medical, Dental, and Vision Coverage > Resources\n- Wellness Programs\n#### Questions?\n- ManuLife: 1-800-268-6195 (8 AM - 8 PM EST, Mon-Fri)\n- Coverage Changes: total-rewards@gitlab.com\n- Technical Support: Compass\n## Financial Security & Retirement\n### Registered Retirement Savings Plan (RRSP)\nBuild your financial future with GitLab's Group RRSP through Canada Life. Employer matching up to 3% of base salary (maximum $2,500 CAD annually).\n\n[2] Visas > Dutch Work Permits > 30% Ruling in the Netherlands\nThe 30% reimbursement ruling (better known as the 30% ruling) is a tax advantage for highly skilled migrants moving to the Netherlands. This benefit, granted for five years, allows them to receive 30% of their employment income tax free. As an example, when your employment income is EUR 60,000; the 30% ruling ensures a net pay of EUR 18,000. The remainder of EUR 42,000 is subject to Dutch taxes. In addition, when being entitled to the 30% ruling you can exclude your savings from Dutch income tax (which can be beneficial once you have exercised your stock options).\n\n[3] Modern Health > Important Details\nBenefit Reset & Usage\n- Benefits reset annually on March 20\n- Unused sessions do not roll over\n- Sessions can be shared with family members (each counts toward your total)\n- 24-hour cancellation policy applies\n- Remember: GitLab PTO policy and non-linear workday structure support you in making time for mental health appointments\nGlobal Availability\n- Platform available in English and Spanish worldwide\n- Therapy matching available in-app for: US, Canada, Mexico, Costa Rica, France, India, South Korea, Japan, Australia, Ireland, and UK\n- Care team provides personalized matching for other locations\n- Most languages supported through direct provider coordination\n\n[4] Equity Compensation > Employee Stock Purchase Plan (\"ESPP\") > Eligibility Requirements\n- GITLAB CANADA CORP. (Canada)\n- GitLab GmbH (Germany)\n- GitLab B.V. (Netherlands/Belgium/Finland)\n- GitLab Inc. (US)\n- GitLab Federal, LLC (US)\n- GitLab UK Limited (United Kingdom)\n- GITLAB PTY LTD (Australia/New Zealand)\n- GITLAB IRELAND LIMITED (Ireland)\n- GitLab France S.A.S. (France) - as of 2025-06-01\n\n[5] General & Entity Specific Benefits & Information > Company Wide Benefits - Available to All Team Members > Leave of Absence Support with Tilt - :us: & :canada: only\nGitLab recognizes that navigating a leave of absence–whether expected or unexpected–can often be confusing and complex. We’re committed to support our team members during life’s most challenging or cherished moments, which is why we have partnered with Tilt to provide comprehensive leave management support for team members in the US and Canada.\nEffective 2026-02-02, Tilt will serve as the Third Party Administrator for leaves of absence in the US and Canada, streamlining processes, answering questions, and facilitating communication throughout your leave journey.\nBenefit Features\n\nQuestion: I earn 60,000 CAD in Canada and my colleague earns 60,000 EUR in Ireland. What is the most GitLab will match towards retirement for each of us in a year?",
+  "date": "2026-12-20T10:34:03.602Z",
+  "reply": {
+    "text": "{\n  \"answerable\": false,\n  \"answer\": \"The provided passages contain information about GitLab's Group RRSP matching for Canada (up to 3% of base salary, maximum $2,500 CAD annually), but they do not contain any information about retirement matching for Ireland.\",\n  \"citations\": []\n}",
+    "finish": "stop",
+    "inputTokens": 863,
+    "outputTokens": 71
+  }
+}

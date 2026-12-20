@@ -1,0 +1,45 @@
+{
+  "provider": "groq",
+  "model": "openai/gpt-oss-120b",
+  "schema": {
+    "type": "object",
+    "properties": {
+      "claims": {
+        "type": "array",
+        "items": {
+          "type": "object",
+          "properties": {
+            "claim": {
+              "type": "string"
+            },
+            "reason": {
+              "type": "string"
+            },
+            "supported": {
+              "type": "boolean"
+            }
+          },
+          "required": [
+            "claim",
+            "reason",
+            "supported"
+          ],
+          "additionalProperties": false
+        }
+      }
+    },
+    "required": [
+      "claims"
+    ],
+    "additionalProperties": false
+  },
+  "system": "You check whether an answer is supported by the passages it was written from.\nSplit the answer into separate factual claims, each understandable on its own. For each claim, give a short reason, then set \"supported\" to true only if the passages state it or it follows directly from them (simple arithmetic is fine).\nA claim is unsupported if the passages are about a different country, group of people or situation than the claim. Judge only against the passages, not your own knowledge.",
+  "user": "Passages:\n\n[1] Global Travel and Expense Policy > Approved WFH Equipment List > Internet\n- This is a taxable expense for GitLab Ltd. United Kingdom Team Members assuming that the internet connection is used partially for personal use as well as business use.\n- Policy is set at $100 - claims above this amount will not be reimbursed. The limit has been reviewed and set to cover standard costs across all markets; individual exceptions are no longer assessed at the claim stage.\n- Itemized Receipt required.\n- If an itemized bill is not available, costs will only be reimbursed for the element relating to Internet Access, i.e. if you pay for tv, internet and phone, the invoice should be divided by 3/# of services and we will pay this value only.\n- No hardware costs for internet service is reclaimable. This includes routers, extenders/boosters, etc.\n- If co-working space is used together with a combination of working from home, we will allow the reimbursement of the internet cost for where you spend most of your time. i.e. if you expense a co-working space for a full month then internet for home cannot be expensed. If you expense co-work for a few days in a month then home internet can be expensed in full.\n- Team members for GitLab GmbH (Germany) should refer to this page for their country's specific guidelines of this expense.\nExpense Type / Navan Policy Category: Internet access\n\n[2] Global Travel and Expense Policy > Approved WFH Equipment List > Office Supplies & consumables\n- To maintain your home office equipment, certain items may be required from time to time. Please see list below for acceptable office supplies and consumables.\n- Limit is set at $50.00 per month.\n## Approved Office Supplies List\n### Office Supplies\n- Printer ink, toner, and paper\n- Stapler\n- Hole punch\n- Paperclips\n- Pens and pencils\n- Notebooks\n- Document shredding fees\nExpense Type / Navan Policy Category: Office Supplies\n### Phone Service\n- Monthly service charges for cell phones are reimbursable for Team Members whose phones are vital to their position.\n- Policy is set at $100 - claims above this amount will not be reimbursed. The limit has been reviewed and set to cover standard costs across all markets; individual exceptions are no longer assessed at the claim stage.\n- A note that Team Members using their phone service outside of their country should try to obtain a contract which includes roaming services.\n- Itemized Receipt required.\n- If itemized bill is not available, then the costs will only be reimbursed for the element relating to Phone Service, i.e. if you pay for tv, internet and phone, the invoice should be divided by 3/# of services and we will pay this value only.\n- Only the employee's portion of a family plan is reimbursable. For family plans, always identify the line you are requesting payment for. Claim the actual cost of that specific line (up to the policy limit), not the full policy limit.\n- Actual cell phone, phone accessories, and monthly hardware costs are not reimbursable.\n\n[3] Global Travel and Expense Policy > 4. PROCEDURES > 4.1 NON-TRAVEL RELATED EXPENSES > Co-Working Space - Monthly\n- Travel to and from the co-working space, parking, meals, beverages, access cards, insurance and other additional expenses in a co-working facility are not reimbursable. Only the rent for the space is reimbursable.\n- If co-working space is used together with a combination of working from home, we will allow the reimbursement of the internet cost for where you spend most of your time. i.e. if you expense a co-working space for a full month then internet for home cannot be expensed. If you expense co-work for a few days in a month then home internet can be expensed in full.\n- Expense Type / Navan Policy Category: Co-working Space - Monthly\n- GL Code NON-COGS: 6076 - Coworking Space\n- GL Code COGS: 5076 - Coworking Space COGS\n#### Co-Working Space - Daily Office Pass\n- Up to 5 One-off Days in a calendar month related to co-working space do not require Manager or Finance approval.\n- $100.00 Limit per day\n- All other Applicable Rules are the same as monthly above.\n- Expense Type / Navan Policy Category: Co-working Space - Daily Office Pass\n- GL Code NON-COGS: 6076 - Coworking Space\n- GL Code COGS: 5076 - Coworking Space COGS\n\n[4] Global Travel and Expense Policy > 3. General Guidelines\n- When filling in the description box , we ask for you to enter details of the expense so anyone looking at the line on a report can tell immediately (without the need of looking at the receipt) what the expense relates to and why it is claimed.\n- Please fill in the description box with details like : Items Purchased/Claimed, Period service relates to, Trip Details this claim relates to, Reason for trip, Clients Name, etc. If left blank, the expense will be bounced back to the team member to complete this portion.\n- The maximum monthly limit to be reimbursed is $10K USD (or local currency equivalent). Once this limit has been reached, all expense items will need to be approved by the A/P team and the line manager in Navan. This limit may be increased for Team Members whose positions require more spend (eg. Field Marketing), but the increase request needs to be submitted via an issue for approval by the VP or higher in the Accounting Organization. Due to the nature of their roles, E-Group members have a maximum monthly limit to be reimbursed of $20K USD before additional approvals are required.\n- Expenditures related to client entertainment or marketing must be necessary, prudent, and job-related.\n- Expenses that span longer than a month must be submitted on a monthly basis (eg. Although you paid for a year upfront for the internet, you must divide the total by 12 months and submit the cost monthly).\n- Personal credits and gift cards: GitLab will reimburse only the actual out-of-pocket amount paid by the employee. If personal credits, gift cards, rewards points, or other discounts are applied to a business purchase, reimbursement will be limited to the net amount charged to the employee's personal payment method.\n\n[5] Navan Purchasing Card > 4. Non- Permissible Items > Marketing Events - Prizes and Gifts for external customers\n- All purchases related to Event Prizes and Gifts are not permitted. A Virtual Card request must be submitted through Zip and must comply with GitLab's Gift and Contributions Policy.\n### Meals relating to customer/partner dinners\n- These must be expensed via the Employee reimbursement process or a Virtual Card requested via Zip.\n### Monthly recurring charges for vendors under $5,000 USD for an individual charge\n- Is not permitted and must be requested via Zip.\n### Personal expenses as listed in the Expense Policy\n- Must be submitted via the employee reimbursement process for proper management approvals.\n- This includes, mobile phone, internet, home office equipment, Office Supplies, etc.\n### Other Professional dues, Subscription and Membership fees (outside of G&D)\n- Related to individual team members must be expensed via the employee reimbursement process.\n\nQuestion: What is the limit for expensing my home internet bill?\n\nAnswer to check: The policy limit for expensing your home internet is set at $100, and claims above this amount will not be reimbursed.",
+  "date": "2026-12-20T10:29:40.463Z",
+  "reply": {
+    "text": "{\"claims\":[{\"claim\":\"The policy limit for expensing home internet is $100\",\"reason\":\"Passage [1] states \\\"Policy is set at $100 - claims above this amount will not be reimbursed.\\\"\",\"supported\":true},{\"claim\":\"Claims above $100 will not be reimbursed\",\"reason\":\"Passage [1] explicitly says \\\"claims above this amount will not be reimbursed.\\\"\",\"supported\":true}]}",
+    "finish": "stop",
+    "inputTokens": 1868,
+    "outputTokens": 250
+  }
+}

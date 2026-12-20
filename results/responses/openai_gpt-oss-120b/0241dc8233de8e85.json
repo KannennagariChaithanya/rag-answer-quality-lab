@@ -1,0 +1,45 @@
+{
+  "provider": "groq",
+  "model": "openai/gpt-oss-120b",
+  "schema": {
+    "type": "object",
+    "properties": {
+      "claims": {
+        "type": "array",
+        "items": {
+          "type": "object",
+          "properties": {
+            "claim": {
+              "type": "string"
+            },
+            "reason": {
+              "type": "string"
+            },
+            "supported": {
+              "type": "boolean"
+            }
+          },
+          "required": [
+            "claim",
+            "reason",
+            "supported"
+          ],
+          "additionalProperties": false
+        }
+      }
+    },
+    "required": [
+      "claims"
+    ],
+    "additionalProperties": false
+  },
+  "system": "You check whether an answer is supported by the passages it was written from.\nSplit the answer into separate factual claims, each understandable on its own. For each claim, give a short reason, then set \"supported\" to true only if the passages state it or it follows directly from them (simple arithmetic is fine).\nA claim is unsupported if the passages are about a different country, group of people or situation than the claim. Judge only against the passages, not your own knowledge.",
+  "user": "Passages:\n\n[1] Global Travel and Expense Policy > 4. PROCEDURES > 4.1 NON-TRAVEL RELATED EXPENSES > Equipment\n- These amounts were set after a thorough analysis and review of Team Members' expense data during the previous two years and benchmarked with other remote companies. Anything over this amount will be at the expense of the Team Member and no exceptions will be made.\n- As you onboard and start your GitLab journey, new hires will receive a 1,500 USD (or equivalent local currency) stipend to help you towards setting up your home office in your first year. Purchase the items you need using your own funds and submit a claim in Navan for reimbursement. Select the Expense Type: Work From Home – New Hire Stipend.\n- Existing Team Members will get a yearly refresh of 500 USD (or equivalent local currency) to purchase upgrades, replacements, or enhancements to your home office setup. This only applies to Team Members who have been employed the entire previous calendar year. This excludes laptops - please connect with the IT team if you require a replacement laptop.\n- We want you to set up your office the way you want it. Although we don't want to put any restrictions regarding which office equipment you may purchase, we would like to outline what is covered under the term Office Equipment.\n- What's included - Essential items which you will need to ensure you are able to perform your role in GitLab should include chair, desk, monitor, Laptop (provided), headset, external mic, external keyboard and external mouse.\n- Further to this, items like additional monitors, laptop stand, external webcam, supplementary lighting, laptop bag/case, can also be considered and expensed using the Stipend/Allowance.\n\n[2] Global Travel and Expense Policy > Approved WFH Equipment List > Office Supplies & consumables\n- To maintain your home office equipment, certain items may be required from time to time. Please see list below for acceptable office supplies and consumables.\n- Limit is set at $50.00 per month.\n## Approved Office Supplies List\n### Office Supplies\n- Printer ink, toner, and paper\n- Stapler\n- Hole punch\n- Paperclips\n- Pens and pencils\n- Notebooks\n- Document shredding fees\nExpense Type / Navan Policy Category: Office Supplies\n### Phone Service\n- Monthly service charges for cell phones are reimbursable for Team Members whose phones are vital to their position.\n- Policy is set at $100 - claims above this amount will not be reimbursed. The limit has been reviewed and set to cover standard costs across all markets; individual exceptions are no longer assessed at the claim stage.\n- A note that Team Members using their phone service outside of their country should try to obtain a contract which includes roaming services.\n- Itemized Receipt required.\n- If itemized bill is not available, then the costs will only be reimbursed for the element relating to Phone Service, i.e. if you pay for tv, internet and phone, the invoice should be divided by 3/# of services and we will pay this value only.\n- Only the employee's portion of a family plan is reimbursable. For family plans, always identify the line you are requesting payment for. Claim the actual cost of that specific line (up to the policy limit), not the full policy limit.\n- Actual cell phone, phone accessories, and monthly hardware costs are not reimbursable.\n\n[3] Global Travel and Expense Policy > 4. PROCEDURES > 4.1 NON-TRAVEL RELATED EXPENSES > Equipment\n- Any items outside this will fall under an exception to the policy and will require approval prior to purchase via the Compass process - `Expenses -> Home Office Equipment` page of Compass.\n- In addition the following items are not reimbursable: Phones, watches, smart speakers, smart TVs/smart monitors, walking pads/treadmills,tablets, book shelves, shelves, Cabinets, other furniture, wifi Mesh, Routers, Extenders/Boosters.\n- Purchasing from Private Sellers (e.g. either new or used equipment) is allowed. To expense them, attach the screenshot of your transaction with the seller showing the amount agreed upon, payment method, and item details in the description field. If paid via online transfer, attach the receipt for back up.\n- If you have any doubts please connect with the Expense Team by submitting a request under the `Expenses -> Home Office Equipment` page of Compass. Please note that these purchases are still reviewed by your manager and accounting teams, and any misappropriation of these funds will be flagged.\n\n[4] GitLab Offboarding FAQ > Canada\nIf you are a Canada-based team member, your benefits will cease on your last day of work. There may be options to convert elements of your benefit plan to individual coverage, without medical questions. Please see the Canada Benefits Handbook page for more information.\n## Spain\nSee the Spain Benefits page of the Handbook for details on the possibility of converting your benefits to individual coverage.\n## India\nIf you are under the Old Tax Regime, we kindly ask you to upload the actual investment proof to the ProCloz Employee Self Service portal.\n## Other\n### What if I move?\nIf you move, please email `people_operations@gitlab.com` so that the People Operations team can keep your address up to date in Workday.\n### Do I need to return previously expensed Home Office Items?\nPlease read about the laptop guidelines here. Home Office Items under $1000 USD per item don't need to get returned and are okay for you to keep. If you make a purchase that will cost GitLab $1000 USD per item (or over), this is classed as company property and you will be required to return the item(s) if you leave the company.\n\n[5] Global Travel and Expense Policy > 4. PROCEDURES > 4.1 NON-TRAVEL RELATED EXPENSES > Equipment > New Hires- 1,500 USD (or equivalent local currency) Guidelines\n- Purchase the items you need using your own funds and submit a claim in Navan for reimbursement. Select the Expense Type: Work From Home – New Hire Stipend.\n- Please ensure any equipment purchased is compliant with policy. See below for listing.\n##### Existing Team Members- 500 USD (or equivalent local currency) Refresh Guidelines\n- This is a yearly refresh amount. It will reset at the beginning of each calendar year (January 1 to December 31).\n- The Navan Virtual Card cannot be used for the yearly refresh. Team Members should use their own method of payment and submit their expenses in Navan.\n- Any unused funds will not roll over to the next year.\n- Team Members hired within the previous calendar year are not eligible. For example, a Team Member who started 2023-05-10 will get their first refresh amount on 2025-01-01.\n\nQuestion: What budget do new joiners get to set up a home office?\n\nAnswer to check: New hires receive a 1,500 USD (or equivalent local currency) stipend during their first year to help set up their home office.",
+  "date": "2026-12-20T10:20:36.324Z",
+  "reply": {
+    "text": "{\"claims\":[{\"claim\":\"New hires receive a 1,500 USD (or equivalent local currency) stipend during their first year to help set up their home office.\",\"reason\":\"Passage [1] explicitly states that new hires receive a 1,500 USD (or equivalent local currency) stipend to help set up their home office in their first year.\",\"supported\":true}]}",
+    "finish": "stop",
+    "inputTokens": 1763,
+    "outputTokens": 259
+  }
+}

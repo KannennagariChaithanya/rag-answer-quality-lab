@@ -1,0 +1,36 @@
+{
+  "provider": "gemini",
+  "model": "gemini-3.5-flash-lite",
+  "schema": {
+    "type": "object",
+    "properties": {
+      "answerable": {
+        "type": "boolean"
+      },
+      "answer": {
+        "type": "string"
+      },
+      "citations": {
+        "type": "array",
+        "items": {
+          "type": "integer"
+        }
+      }
+    },
+    "required": [
+      "answerable",
+      "answer",
+      "citations"
+    ],
+    "additionalProperties": false
+  },
+  "system": "You answer questions about GitLab's employee handbook using only the numbered passages you are given.\nAnswer in one or two sentences, including any amount, limit or condition that matters, and list the numbers of the passages you used in \"citations\".\nIf the passages do not contain the answer, set \"answerable\" to false, say what is missing in \"answer\", and leave \"citations\" empty. Do not fill gaps from your own knowledge.",
+  "user": "Passages:\n\n[1] GitLab BV (Belgium) Benefits > Financial Security > Meal Vouchers\n- Team members receive meal vouchers based on their worked days during the previous month for the current month. E.g., if you worked 19 days in February, 19 meal vouchers (nominal value: €8) will be loaded to your meal card in March\n- Part-time team members receive vouchers proportional to their working schedule\n- Team members should generally expect their Pluxee meal cards to be loaded with meal vouchers for the previous month by the third week of each month, following payroll submission by our local payroll provider.\nCoverage & Key Features\n- Daily Value: €8.00 per worked day\n\n[2] GitLab BV (Belgium) Benefits > Financial Security > Meal Vouchers\nEffective 2026-03-01, all Belgium-based team members are entitled to meal vouchers. This tax-advantaged benefit helps cover daily meal expenses and can be used at restaurants, food stores, and food delivery services throughout Belgium.\nEligibility Requirements\n- All GitLab Belgium Team Members\n- Prorated based on actual worked days (excludes weekends, public holidays, vacation days, sick leave and unpaid leave)\n\n[3] GitLab BV (Belgium) Benefits > Financial Security > Meal Vouchers\n- Employer Contribution: €6.91 (tax-free)\n- Team Member Contribution: €1.09 (deducted from net salary)\n- Provider: Pluxee\n- Format: Electronic Meal Card\n- Validity: Meal vouchers are valid for 12 months from the date of issuance\nResources\n- Meal Voucher Benefit Overview\n- Pluxee Portal\nContact Details\n- For questions about meal vouchers, please contact:\n- Compass: For general questions and support\n- Pluxee: 02 679 56 56\n\n[4] Sponsored Travel > Booking Sponsored Travel > Meals and Incidental Expenses (M&IE)\nTravelers may include the daily incidental amount when determining the maximum M&IE rates. Gratuities for baggage carriers, porters, hotel staff (bellhops and house cleaners), and staff on ships, as well as ATM fees, bank fees, and check cashing fees are included in the daily incidental amount. Laundry expenses are included in the daily incidental amount for international travelers. Travelers should not request reimbursement for any of these items.\nTravelers may request reimbursement for laundry for domestic travel lasting seven (7) or more consecutive days.\nMeal breakdown for International M&IE rates\n\n[5] General & Entity Specific Benefits & Information > Company Wide Benefits - Available to All Team Members > Travel, Community & Support > Meal Train\nLife's unexpected moments are easier to navigate when you know your community has your back. Our Meal Train program allows team members to support colleagues going through difficult times or major life transitions by organizing meal deliveries - a simple but meaningful way to show care and provide practical help when someone needs it most.\nMeal Train Details and Instructions\nExamples of when someone may request a meal train (this list isn't exhaustive):\n- Arrival of a new baby\n- Injuries/Surgeries\n- Military deployment\n- Extended illnesses\n- Condolences\n\nQuestion: What is the daily value of meal vouchers for team members in France?",
+  "date": "2026-12-20T10:35:08.966Z",
+  "reply": {
+    "text": "{\n  \"answerable\": false,\n  \"answer\": \"The provided passages do not contain information about the daily value of meal vouchers for team members in France.\",\n  \"citations\": []\n}",
+    "finish": "stop",
+    "inputTokens": 783,
+    "outputTokens": 43
+  }
+}

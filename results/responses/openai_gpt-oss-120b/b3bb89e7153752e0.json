@@ -1,0 +1,45 @@
+{
+  "provider": "groq",
+  "model": "openai/gpt-oss-120b",
+  "schema": {
+    "type": "object",
+    "properties": {
+      "claims": {
+        "type": "array",
+        "items": {
+          "type": "object",
+          "properties": {
+            "claim": {
+              "type": "string"
+            },
+            "reason": {
+              "type": "string"
+            },
+            "supported": {
+              "type": "boolean"
+            }
+          },
+          "required": [
+            "claim",
+            "reason",
+            "supported"
+          ],
+          "additionalProperties": false
+        }
+      }
+    },
+    "required": [
+      "claims"
+    ],
+    "additionalProperties": false
+  },
+  "system": "You check whether an answer is supported by the passages it was written from.\nSplit the answer into separate factual claims, each understandable on its own. For each claim, give a short reason, then set \"supported\" to true only if the passages state it or it follows directly from them (simple arithmetic is fine).\nA claim is unsupported if the passages are about a different country, group of people or situation than the claim. Judge only against the passages, not your own knowledge.",
+  "user": "Passages:\n\n[1] Time Off Types > Caregiver Sick Time\n*This policy outlines GitLab's approach to caregiver sick time for all team members who need time away to care for a sick family member. It is designed to complement, not replace, any statutory sick leave policies you may be eligible for in your country of residence. Team members are encouraged to familiarize themselves with their location’s statutory reporting requirements and entitlements in their respective handbook sections.*\n### Overview\nGitLab's caregiver sick time policy supports team members who need time away to care for ill family members. This policy reflects our Culture of Excellence.\n- Caregiver sick time refers to time away needed to care for an ill family member.\n- Eligible family members include parent(s), child(ren), spouse, domestic partner, grandparent(s), grandchild(ren), or sibling(s).\n- Except where required by applicable local law, caregiver sick time does not get paid out in case of termination, nor does it reduce your final paycheck in case of a negative balance.\n\n[2] Time Off Types > Sick Time\n*This policy outlines GitLab's approach to sick time for all team members. It is designed to complement, not replace, any statutory sick leave policies you may be eligible for in your country of residence. Team members are encouraged to familiarize themselves with their location’s statutory reporting requirements and entitlements in their respective handbook sections.*\n### Overview\nGitLab's sick time policy supports team members who need time away to recover from illness. This policy reflects our Culture of Excellence.\n- Sick time refers to time away needed to recover from short-term illness or for preventative care.\n- This includes personal illness (such as COVID-19, cold/flu, menstrual pain, surgery).\n- *But what if I need to care for an ill family member?* Please follow the Caregiver Sick Time Policy.\n- Except where required by applicable local law, GitLab’s sick time does not get paid out in case of termination, nor does it reduce your final paycheck in case of a negative balance.\n\n[3] GitLab BV (Netherlands) Benefits > Growing Families Leaves > Parental Leave Options\nExtended unpaid leave available for parents of children 8 years or younger.\nLeave Entitlement\n* Up to 26 times your weekly work hours\n* Partial payment (70% of daily wage) for up to 9 weeks within child's first year\n* Must be used before the child turns 8 years old\n* The parental leave entitlement is per child\n* GitLab applies for UWV benefit on your behalf\n### Short-Term Care Leave\nTime off when family members or others close to you need essential care.\nEligibility\n* Must be only person available to provide care\n* Covers: children, foster children, spouse/partner, parents, grandparents, siblings, others with social relationship\nLeave Entitlement\n* Up to 2x your weekly hours per year (e.g., 80 hours for full-time)\n* 100% pay for first 25 days (then 70% statutory rate)\nHow to Access\n* Notify manager and leaves@gitlab.com as soon as possible\n\n[4] GitLab Canada Corp > Time Away & Leave > Paid Time Off & Vacation\n- Saskatchewan: 3 weeks after 1 year / 4 weeks after 10 years (6% pay first 9 years, 8% after)\n- Ontario: 2 weeks after 1 year / 3 weeks after 5 years (4% pay first 5 years, 6% after)\nHow to Request Time Off\n1. Discuss plans with your manager with appropriate advance notice\n2. Coordinate with team to ensure coverage\n3. Submit request in Workday using \"Paid Time Off\" category\n4. Set up out-of-office responses and coverage plans\n### Sick Leave\nGitLab Canada Corp Entitlement\n- Annual Allowance: 10 days per year (3 days available after first month of employment)\n- Usage: For illness, medical appointments, or caring for sick family members\n- Reporting: Designate time as \"Out Sick\" in Workday for proper tracking\nProvincial Statutory Requirements\n- Ontario: 3 days job-protected unpaid sick leave (after 2+ weeks employment)\n- Quebec: 2 days paid absence per calendar year\nExtended Sick Leave (5+ days)\n- GitLab supplements pay up to 100% of regular salary for up to 25 working days\n- Additional 25 working days available for family care if not covered by provincial benefits\n- Contact Absence Management team at leaves@gitlab.com\n- Medical documentation may be required per local requirements\nProvincial Leave Types and Request\nEach province offers comprehensive leave entitlements including bereavement, family responsibility, critical illness, domestic violence, and specialized circumstances.\n\n[5] PTY LTD Benefits > Time Away & Leave Policies > Personal/Carer's Leave\nSick and carer's leave (also known as personal leave or personal / carer's leave) lets an employee take time off to help them deal with personal illness, caring responsibilities and family emergencies. Team members will be entitled to personal/carer's leave in accordance with the Fair Work Act 2009 (Cth) as varied from time to time.\nPaid Personal/Carer's Leave\nTeam members are entitled to 10 days of paid personal/carer's leave for each year of continuous service for full-time team members and pro rata for part-time team members based on ordinary hours of work.\n- Personal/carer's leave is cumulative and accrues progressively.\n- This leave runs concurrently with GitLab's Sick Time policy.\nEligibility:\nA team member can take paid carer's leave to care for or support a member of their immediate family or household who is sick, injured or has an unexpected emergency.\nAn immediate family member is a:\n- spouse or former spouse\n- de facto partner or former de facto partner\n- child\n- parent\n- grandparent\n- grandchild\n- sibling, or\n- child, parent, grandparent, grandchild or sibling of the employee's spouse or de facto partner (or former spouse or de facto partner)\nThis definition includes step-relations (for example, step-parents and step-children) as well as adoptive relations\n- A household member is any person who lives with the employee\nHow to Apply:\n1. Email leaves@gitlab.com at least 1 day prior to the start date (whenever possible)\n\nQuestion: My gran is seriously ill and I need time off to look after her. Is that covered, or is it only for partners and children?\n\nAnswer to check: Caregiver sick time covers a grandparent, as eligible family members include parent(s), child(ren), spouse, domestic partner, grandparent(s), grandchild(ren), or sibling(s).",
+  "date": "2026-12-20T10:30:21.253Z",
+  "reply": {
+    "text": "{\"claims\":[{\"claim\":\"Caregiver sick time covers a grandparent, as eligible family members include parent(s), child(ren), spouse, domestic partner, grandparent(s), grandchild(ren), or sibling(s).\",\"reason\":\"Passage [1] explicitly lists grandparent(s) among the eligible family members for caregiver sick time.\",\"supported\":true}]}",
+    "finish": "stop",
+    "inputTokens": 1686,
+    "outputTokens": 261
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "provider": "gemini",
+  "model": "gemini-3.5-flash-lite",
+  "schema": {
+    "type": "object",
+    "properties": {
+      "answerable": {
+        "type": "boolean"
+      },
+      "answer": {
+        "type": "string"
+      },
+      "citations": {
+        "type": "array",
+        "items": {
+          "type": "integer"
+        }
+      }
+    },
+    "required": [
+      "answerable",
+      "answer",
+      "citations"
+    ],
+    "additionalProperties": false
+  },
+  "system": "You answer questions about GitLab's employee handbook using only the numbered passages you are given.\nAnswer in one or two sentences, including any amount, limit or condition that matters, and list the numbers of the passages you used in \"citations\".\nIf the passages do not contain the answer, set \"answerable\" to false, say what is missing in \"answer\", and leave \"citations\" empty. Do not fill gaps from your own knowledge.",
+  "user": "Passages:\n\n[1] Global Travel and Expense Policy > Approved WFH Equipment List > Team Member Significant Life Events and Team Member Gifts\n- Cash or cash equivalents, such as gift cards, are not allowed; Qualified gifts are capped at $125 per transaction.\n- Managers are able to send Gifts and Flowers on behalf of their team members in acknowledgment of significant life events such as well wishes ahead of surgery, or the loss of a loved one. Baby gifts are not reimbursable as GitLab already sends them a gift.\n- Any People Manager can send a gift or flowers to any Team Member at GitLab to let them know they are thinking about them. Examples include:\n\n[2] New Hires, Celebrations and Significant Life Events > New Parent Swag\nWelcoming a new child into your family is an exciting life event that GitLab wants to help celebrate. New parents will receive a swag bundle that includes a teething ring, baby socks, plush tag blanket, adult socks, baby bib and baby blanket (all GitLab branded). The Absence Management team will mail the gift to the team member. There is no action required by the team member or their manager. Gifts are ordered on a weekly cadence, although time to ship and customs can vary depending on the country. For questions related to new parent swag, please email leaves@gitlab.com.\n\n[3] Navan Purchasing Card > 3. Permissible Items\n- Managers are able to send gifts and flowers on behalf of their team members in acknowledgment of significant life events such as well wishes ahead of surgery, or the loss of a loved one. Baby gifts are not reimbursable as GitLab already sends them a gift.\n- Managers can facilitate the ordering of flowers or gifts for delivery.\n- Executive Business Assistants are permitted to purchase gifts for team member significant life events on behalf of their managers. An email or Slack pre-approval from their manager must be attached to the expense to be reimbursed.\n- Gift cards for team members are not allowed for these gifts.\n- Please reference the Gift Handbook Page.\n\n[4] Global Travel and Expense Policy > 4. PROCEDURES > 4.1 NON-TRAVEL RELATED EXPENSES > Equipment\n- These amounts were set after a thorough analysis and review of Team Members' expense data during the previous two years and benchmarked with other remote companies. Anything over this amount will be at the expense of the Team Member and no exceptions will be made.\n- As you onboard and start your GitLab journey, new hires will receive a 1,500 USD (or equivalent local currency) stipend to help you towards setting up your home office in your first year. Purchase the items you need using your own funds and submit a claim in Navan for reimbursement. Select the Expense Type: Work From Home – New Hire Stipend.\n\n[5] GitLab Offboarding FAQ > Timing > Is there anything I need to do before my last day?\nThe following can be used as a guide on what actions could be taken before your last day:\n- Prepare a handover document for your team / manager.\n- Notify customers and introduce them to the team member that will be assisting them going forward (if applicable).\n- If you feel comfortable, send a message in the #team-member-updates Slack channel notifying everyone of your departure.\n- If you are a team member located in France, please send your resignation email to the legal department, `legal-employment@gitlab.com`\n\nQuestion: Can I expense a present for a colleague's new baby, and does GitLab send anything itself?",
+  "date": "2026-12-20T10:35:29.157Z",
+  "reply": {
+    "text": "{\n  \"answerable\": true,\n  \"answer\": \"Baby gifts are not reimbursable because GitLab already sends a new parent swag bundle that includes a teething ring, baby socks, plush tag blanket, adult socks, baby bib, and baby blanket.\",\n  \"citations\": [1, 2, 3]\n}",
+    "finish": "stop",
+    "inputTokens": 829,
+    "outputTokens": 70
+  }
+}

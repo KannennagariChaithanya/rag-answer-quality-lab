@@ -1,0 +1,36 @@
+{
+  "provider": "gemini",
+  "model": "gemini-3.5-flash-lite",
+  "schema": {
+    "type": "object",
+    "properties": {
+      "answerable": {
+        "type": "boolean"
+      },
+      "answer": {
+        "type": "string"
+      },
+      "citations": {
+        "type": "array",
+        "items": {
+          "type": "integer"
+        }
+      }
+    },
+    "required": [
+      "answerable",
+      "answer",
+      "citations"
+    ],
+    "additionalProperties": false
+  },
+  "system": "You answer questions about GitLab's employee handbook using only the numbered passages you are given.\nAnswer in one or two sentences, including any amount, limit or condition that matters, and list the numbers of the passages you used in \"citations\".\nIf the passages do not contain the answer, set \"answerable\" to false, say what is missing in \"answer\", and leave \"citations\" empty. Do not fill gaps from your own knowledge.",
+  "user": "Passages:\n\n[1] PTY LTD Benefits > Financial Security > Superannuation (Retirement Savings)\n- Additional benefit: Paid on top of your salary (not deducted from it)\n- Frequency: Payments made per pay period\nYour Super Fund:\n- Contributions paid directly to your nominated super fund\n- Freedom to choose any compliant Australian super fund\n- Contributions continue building your retirement savings automatically\nSalary Sacrifice Option\nBoost Your Retirement Savings: Make additional pre-tax contributions to superannuation, potentially reducing your taxable income while building your retirement savings.\nHow It Works:\n- Choose a percentage or amount of pre-tax salary to contribute\n\n[2] GitLab PTY Ltd. Benefits - New Zealand > Health & Wellbeing > Medical Coverage\n- Administration Resources for Total Rewards & Payroll\n## Financial Security\n### KiwiSaver (Pension)\nNew Zealand's retirement savings scheme designed to build your financial security, with GitLab contributing on top of your salary to support your long-term financial wellbeing.\nHow Your KiwiSaver Works\nGitLab's Contribution:\n- Rate: 3% of your base salary (paid on top of your salary)\n- Automatic enrollment: You're automatically enrolled but can opt out within first 56 days\nYour Contribution Options:\n\n[3] PTY LTD Benefits > Health & Wellbeing > Medical Coverage\nEnrollment Assistance:\n- WTW Consultants: Email fred.mills@wtwco.com and cc total-rewards@gitlab.com\n- Plan Comparisons: Get personalized advice comparing your current coverage with BUPA options\n## Financial Security\n### Superannuation (Retirement Savings)\nRetirement savings that builds your financial future to help secure your long-term financial wellbeing.\nHow Your Super Works\nGitLab's Contribution:\n- Rate: 12% of your total salary (effective July 1, 2025)\n- Annual MCB: $270,830 AUD\n\n[4] GitLab LTD (UK) Benefits > Financial Security > Pension Scheme\n- GitLab: 4% of basic salary\n- As your contribution is a percentage of your pay, the amounts will automatically increase or decrease in accordance with your basic pay. These contributions will be taken from your pay and will include tax relief.\n\n[5] Equity Compensation > Employee Stock Purchase Plan (\"ESPP\") > Eligibility Requirements\n- GITLAB CANADA CORP. (Canada)\n- GitLab GmbH (Germany)\n- GitLab B.V. (Netherlands/Belgium/Finland)\n- GitLab Inc. (US)\n- GitLab Federal, LLC (US)\n- GitLab UK Limited (United Kingdom)\n- GITLAB PTY LTD (Australia/New Zealand)\n- GITLAB IRELAND LIMITED (Ireland)\n- GitLab France S.A.S. (France) - as of 2025-06-01\n\nQuestion: Rank the UK, Australia and New Zealand by the percentage of salary GitLab pays into your retirement savings.",
+  "date": "2026-12-20T10:35:15.075Z",
+  "reply": {
+    "text": "{\n  \"answerable\": true,\n  \"answer\": \"GitLab's contribution rate for retirement savings is 12% of your total salary for Australia, 4% of basic salary for the UK, and 3% of your base salary for New Zealand. Ranked from highest to lowest percentage, the order is Australia (12%), the UK (4%), and New Zealand (3%).\",\n  \"citations\": [\n    2,\n    3,\n    4\n  ]\n}",
+    "finish": "stop",
+    "inputTokens": 712,
+    "outputTokens": 107
+  }
+}

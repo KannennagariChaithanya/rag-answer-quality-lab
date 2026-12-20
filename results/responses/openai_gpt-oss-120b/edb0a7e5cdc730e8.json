@@ -1,0 +1,29 @@
+{
+  "provider": "groq",
+  "model": "openai/gpt-oss-120b",
+  "schema": {
+    "type": "object",
+    "properties": {
+      "reason": {
+        "type": "string"
+      },
+      "correct": {
+        "type": "boolean"
+      }
+    },
+    "required": [
+      "reason",
+      "correct"
+    ],
+    "additionalProperties": false
+  },
+  "system": "You compare an answer with a reference answer that is known to be right.\nGive a short reason, then set \"correct\" to true only if the answer gives every key fact in the reference and contradicts none of them. Different wording is fine. Ignore extra details that the reference does not mention.",
+  "user": "Question: What gift do I get for five years at GitLab?\n\nReference answer: The option of a GitLab-branded computer backpack\n\nAnswer to check: For five years of service at GitLab, employees receive a milestone award, which is a choice of a gift from the milestone gift catalog.",
+  "date": "2026-12-20T10:19:27.767Z",
+  "reply": {
+    "text": "{\"correct\":false,\"reason\":\"The answer does not state that the gift is a GitLab-branded computer backpack, which is the key fact in the reference; it instead describes a generic milestone gift catalog.\"}",
+    "finish": "stop",
+    "inputTokens": 289,
+    "outputTokens": 164
+  }
+}

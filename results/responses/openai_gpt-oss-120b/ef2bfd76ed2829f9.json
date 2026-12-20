@@ -1,0 +1,29 @@
+{
+  "provider": "groq",
+  "model": "openai/gpt-oss-120b",
+  "schema": {
+    "type": "object",
+    "properties": {
+      "reason": {
+        "type": "string"
+      },
+      "correct": {
+        "type": "boolean"
+      }
+    },
+    "required": [
+      "reason",
+      "correct"
+    ],
+    "additionalProperties": false
+  },
+  "system": "You compare an answer with a reference answer that is known to be right.\nGive a short reason, then set \"correct\" to true only if the answer gives every key fact in the reference and contradicts none of them. Different wording is fine. Ignore extra details that the reference does not mention.",
+  "user": "Question: In the UK, how long must I be off sick before income protection starts, and what share of salary does it pay?\n\nReference answer: After 13 weeks of absence; 66% of base salary\n\nAnswer to check: In the UK, income protection provides 66% of your base salary after 13 weeks of absence.",
+  "date": "2026-12-20T10:27:13.845Z",
+  "reply": {
+    "text": "{\"correct\":true,\"reason\":\"The answer includes both key facts: the benefit starts after 13 weeks of absence and pays 66% of the base salary, matching the reference without contradiction.\"}",
+    "finish": "stop",
+    "inputTokens": 298,
+    "outputTokens": 121
+  }
+}

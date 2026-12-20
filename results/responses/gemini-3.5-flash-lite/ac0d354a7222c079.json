@@ -1,0 +1,36 @@
+{
+  "provider": "gemini",
+  "model": "gemini-3.5-flash-lite",
+  "schema": {
+    "type": "object",
+    "properties": {
+      "answerable": {
+        "type": "boolean"
+      },
+      "answer": {
+        "type": "string"
+      },
+      "citations": {
+        "type": "array",
+        "items": {
+          "type": "integer"
+        }
+      }
+    },
+    "required": [
+      "answerable",
+      "answer",
+      "citations"
+    ],
+    "additionalProperties": false
+  },
+  "system": "You answer questions about GitLab's employee handbook using only the numbered passages you are given.\nAnswer in one or two sentences, including any amount, limit or condition that matters, and list the numbers of the passages you used in \"citations\".\nIf the passages do not contain the answer, set \"answerable\" to false, say what is missing in \"answer\", and leave \"citations\" empty. Do not fill gaps from your own knowledge.",
+  "user": "Passages:\n\n[1] GitLab Ireland Ltd > Health & Wellbeing > Eye Care\n- Up to €140 reimbursement for computer glasses (if medically required for VDU use only)\n- Submit VHI claims first, then remaining costs through Navan\nHow to Claim\n1. Get eye exam and prescription\n2. Submit eligible costs through VHI first\n3. Submit remaining receipts via Navan and email the prescription to total-rewards@gitlab.com\n\n[2] GitLab BV (Netherlands) Benefits > Health & Wellbeing > Vision Reimbursement\nTeam members experiencing eye problems from display screen work can receive up to EUR 250 reimbursement for corrective eyewear and an eye test required in connection with screen use. The EUR 250 benefit amount is a combined cap covering both the eye test and computer glasses together.\nEligibility Requirements\n* Must have optician documentation showing lenses are specifically for display screen work\n* Not for general daily use prescriptions\nHow to Access\n1. Get examined by an optician\n2. Send prescription and a copy of the eye test invoice to total-rewards@gitlab.com for approval\n\n[3] GitLab PTY Ltd. Benefits - New Zealand > Clear Benefits, Real Support\nWelcome to your comprehensive benefits guide for GitLab PTY Ltd. New Zealand At GitLab, we believe your benefits should be simple to understand and there when you need them. From life's big moments to everyday questions, our coverage gives you clarity and confidence so you can focus on your work and life.\nThis handbook covers team members employed through GitLab PTY Ltd. New Zealand. In addition to the local benefits listed below, all team members have access to the company-wide benefits.\n\n[4] GitLab PTY Ltd. Benefits - New Zealand > Financial Security > Life Insurance Information\nNew Zealanders can access government payments and services for illness, injury, or disability support.\nMany New Zealanders choose to access life insurance through their KiwiSaver provider or other personal arrangements.\n## Engineering-Specific Benefits\n### On-Call Support (Engineering Only)\nCompliance with New Zealand employment law for on-call work, including required compensation for public holiday work and overtime situations.\nOn-Call Support Key Details\n\n[5] GitLab PTY Ltd. Benefits - New Zealand > Engineering-Specific Benefits > On-Call Support (Engineering Only)\nNew Zealand-based team members may not be on-call on a New Zealand Public Holiday, and must seek/find a replacement for any shifts where they may be indicated as being on call on a Public Holiday. To ensure we remain compliant with local laws we team members to consider local laws when volunteering for/accepting shifts.\nThe process is as follows:\n1. When scheduling we should avoid on-call taking/assigning on-call shifts on Public Holidays. A \"Public Holiday\" will be deemed as any day included in the official holidays on this website.\n\nQuestion: How much will GitLab reimburse for computer glasses in New Zealand?",
+  "date": "2026-12-20T10:35:08.103Z",
+  "reply": {
+    "text": "{\n  \"answerable\": false,\n  \"answer\": \"The provided passages do not contain information about reimbursement amounts for computer glasses in New Zealand.\",\n  \"citations\": []\n}",
+    "finish": "stop",
+    "inputTokens": 707,
+    "outputTokens": 40
+  }
+}

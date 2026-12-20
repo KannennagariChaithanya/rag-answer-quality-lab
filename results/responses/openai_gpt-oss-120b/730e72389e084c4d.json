@@ -1,0 +1,29 @@
+{
+  "provider": "groq",
+  "model": "openai/gpt-oss-120b",
+  "schema": {
+    "type": "object",
+    "properties": {
+      "reason": {
+        "type": "string"
+      },
+      "correct": {
+        "type": "boolean"
+      }
+    },
+    "required": [
+      "reason",
+      "correct"
+    ],
+    "additionalProperties": false
+  },
+  "system": "You compare an answer with a reference answer that is known to be right.\nGive a short reason, then set \"correct\" to true only if the answer gives every key fact in the reference and contradicts none of them. Different wording is fine. Ignore extra details that the reference does not mention.",
+  "user": "Question: I'm in New Zealand and was signed up to KiwiSaver automatically. How long do I have to opt out?\n\nReference answer: Within the first 56 days\n\nAnswer to check: You can opt out of KiwiSaver within your first 56 days of employment by following the process on the IRD website.",
+  "date": "2026-12-20T10:14:25.338Z",
+  "reply": {
+    "text": "{\"correct\":true,\"reason\":\"The answer states the opt‑out period is within the first 56 days, matching the reference and adding no contradictory information.\"}",
+    "finish": "stop",
+    "inputTokens": 292,
+    "outputTokens": 123
+  }
+}

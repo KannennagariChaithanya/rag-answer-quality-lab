@@ -1,0 +1,29 @@
+{
+  "provider": "groq",
+  "model": "openai/gpt-oss-120b",
+  "schema": {
+    "type": "object",
+    "properties": {
+      "reason": {
+        "type": "string"
+      },
+      "correct": {
+        "type": "boolean"
+      }
+    },
+    "required": [
+      "reason",
+      "correct"
+    ],
+    "additionalProperties": false
+  },
+  "system": "You compare an answer with a reference answer that is known to be right.\nGive a short reason, then set \"correct\" to true only if the answer gives every key fact in the reference and contradicts none of them. Different wording is fine. Ignore extra details that the reference does not mention.",
+  "user": "Question: Which country's team members get the bigger monthly healthcare allowance, Belgium or the Netherlands, and by how much?\n\nReference answer: The Netherlands: EUR 150 against €70, so €80 more\n\nAnswer to check: Netherlands team members receive a EUR 150 gross monthly allowance, which is EUR 80 more than the EUR 70 monthly allowance provided to Belgium team members.",
+  "date": "2026-12-20T10:20:59.367Z",
+  "reply": {
+    "text": "{\"correct\":true,\"reason\":\"The answer states the Netherlands allowance is EUR 150 and Belgium’s is EUR 70, giving a difference of EUR 80, matching the reference exactly.\"}",
+    "finish": "stop",
+    "inputTokens": 305,
+    "outputTokens": 142
+  }
+}

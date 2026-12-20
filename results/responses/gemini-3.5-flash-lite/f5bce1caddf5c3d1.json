@@ -1,0 +1,36 @@
+{
+  "provider": "gemini",
+  "model": "gemini-3.5-flash-lite",
+  "schema": {
+    "type": "object",
+    "properties": {
+      "answerable": {
+        "type": "boolean"
+      },
+      "answer": {
+        "type": "string"
+      },
+      "citations": {
+        "type": "array",
+        "items": {
+          "type": "integer"
+        }
+      }
+    },
+    "required": [
+      "answerable",
+      "answer",
+      "citations"
+    ],
+    "additionalProperties": false
+  },
+  "system": "You answer questions about GitLab's employee handbook using only the numbered passages you are given.\nAnswer in one or two sentences, including any amount, limit or condition that matters, and list the numbers of the passages you used in \"citations\".\nIf the passages do not contain the answer, set \"answerable\" to false, say what is missing in \"answer\", and leave \"citations\" empty. Do not fill gaps from your own knowledge.",
+  "user": "Passages:\n\n[1] Sponsored Travel > Other Billable Expenses\nIf it is required to have a fixed contract price for sponsored travel, estimate the cost of other billable expenses such as parking, tolls, transportation to and from airport, internet services in hotel or flights, and other expenses that might be necessary to complete the contract successfully.\nFor any policy not covered in this policy please refer to Travel\n{.h3}\n\n[2] Travel Safety and Security > Secure your data during travels\nFor additional security specifically when traveling through an airport, the following advice is provided:\n- Completely power-off laptops and mobile devices before any security checkpoints. This reduces the risk of attacks that may be conducted against machines in a sleep mode, where the disk encryption is not being actively enforced.\n- Prior to the trip, remove any sensitive data from your local machine that is not absolutely required. Refer to the Data Classification Standards for more information.\n- If you are aware of any circumstances with your travel that may present a unique security risk (such as traveling to specialty conferences like Defcon), you may request advice in the #security-division Slack channel.\n\n[3] Global Travel and Expense Policy > 3. General Guidelines\n- For PEO's, as you are aware with Navan, the system will automatically reimburse in the currency of the GitLab organization you are employed. To ensure you are reimbursed in the currency in which your PEO needs to be invoiced please submit your expenses in the payment currency you will be invoicing the PEO in. i.e. if you invoice your PEO in USD, then convert the expense into USD prior to submitting the expense report in Navan. This will then allow you to know the exact amount to invoice the PEO every month.\n\n[4] Navan Purchasing Card > 5. Out of Policy Transactions\n- Any exception to the policy is granted or denied at the discretion of the AP Admins. If the Admins determine that additional input is required, they will escalate the request to the team member's manager to make a final decision. Exception approvals can be granted within the Navan tool or via a Compass ticket.\n- Card members can be granted a higher limit than the allotted monthly $10K USD (or local currency) limit with an approved issue.\n- If any charges/expenses are rejected, the cardholder is responsible to reimburse GitLab.\n\n[5] Global Travel and Expense Policy > 4. PROCEDURES > CRO Organization Guidelines > Supporting nursing mothers\n- If you are nursing while traveling on GitLab approved business, you can reimburse costs in order to travel with breast milk or ship your breast milk back home.\n- You can expense:\n- Fees associated with a milk shipment service, such as MilkStork.\n- If a milk shipment service is unavailable, you may expense the cost of checking a bag while flying\n- Coolers or containers to store breast milk while traveling\n- Shipment costs and materials, including dry ice, packaging, styrofoam coolers, and labels.\n\nQuestion: Does GitLab reimburse airport lounge access?",
+  "date": "2026-12-20T10:25:01.548Z",
+  "reply": {
+    "text": "{\n  \"answerable\": false,\n  \"answer\": \"The provided passages do not contain information about whether GitLab reimburses airport lounge access.\",\n  \"citations\": []\n}",
+    "finish": "stop",
+    "inputTokens": 726,
+    "outputTokens": 39
+  }
+}

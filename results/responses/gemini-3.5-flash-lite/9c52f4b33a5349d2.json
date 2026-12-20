@@ -1,0 +1,36 @@
+{
+  "provider": "gemini",
+  "model": "gemini-3.5-flash-lite",
+  "schema": {
+    "type": "object",
+    "properties": {
+      "answerable": {
+        "type": "boolean"
+      },
+      "answer": {
+        "type": "string"
+      },
+      "citations": {
+        "type": "array",
+        "items": {
+          "type": "integer"
+        }
+      }
+    },
+    "required": [
+      "answerable",
+      "answer",
+      "citations"
+    ],
+    "additionalProperties": false
+  },
+  "system": "You answer questions about GitLab's employee handbook using only the numbered passages you are given.\nAnswer in one or two sentences, including any amount, limit or condition that matters, and list the numbers of the passages you used in \"citations\".\nIf the passages do not contain the answer, set \"answerable\" to false, say what is missing in \"answer\", and leave \"citations\" empty. Do not fill gaps from your own knowledge.",
+  "user": "Passages:\n\n[1] GitLab Canada Corp > Financial Security & Retirement > Registered Retirement Savings Plan (RRSP)\nBuild your financial future with GitLab's Group RRSP through Canada Life. Employer matching up to 3% of base salary (maximum $2,500 CAD annually).\n#### Eligibility\n- All full-time team members (30+ hours per week)\n- Effective from start date or November 1, 2021 (whichever is later)\n#### How to Enroll\n1. Visit mycanadalifeatwork.com\n2. Use enrollment express PDF and video guide\n3. Set contributions: First 3% in \"Member\" field, additional in \"Member Voluntary\"\n4. Choose beneficiary (separate from life insurance)\n#### Important Notes\n- Contribution changes allowed anytime (1-2 payroll cycles to reflect)\n- You're responsible for tracking personal RRSP contribution limits\n- Bonus and Commission contributions: If you'd like to direct your bonus or commission payments to your RRSP, you can submit a request through Compass before payroll cutoff. Please note:\n- Ahead of company-wide bonus payouts, Payroll will notify enrolled RRSP team members that a bonus is approaching and will provide a deadline by which requests must be submitted.\n- Bonus and Commission contributions must be made in full — partial contributions are not permitted.\n- Commission contribution elections can only be updated once per quarter.\n- Transfers & withdrawals available April 2025\n\n[2] GitLab Canada Corp > Financial Security & Retirement > Registered Retirement Savings Plan (RRSP) > Questions?\n- Canada Life: 1-800-724-3402\n- SC Insurance: info@scinsurance.ca\n### Canada Pension Plan (CPP)\nGitLab makes employer contributions to CPP on your behalf.\n## Life & Family Protection\n### Life Insurance & AD&D\n- Benefit: 2x annual earnings (max $500,000)\n- Reductions: 50% at age 65, terminates at age 71\n- Beneficiaries: Designate through ManuLife portal using these instructions\n### Long Term Disability\n- Waiting Period: 90 days\n- Benefit: 66.67% of monthly earnings (max $12,500)\n- Duration: To age 65 with 2-year own occupation definition\n## Parental Leave\nGitLab's Parental Leave supplements government benefits to provide 100% salary for up to 16 weeks.\n\n[3] GitLab Canada Corp > Quick Reference > New Team Member Checklist\n- [ ] Choose coverage level and email total-rewards@gitlab.com\n- [ ] Register for ManuLife when invitation arrives\n- [ ] Set up RRSP at mycanadalifeatwork.com\n- [ ] Designate beneficiaries for life insurance and RRSP\n- [ ] Download ManuLife mobile app\n- [ ] Review provincial leave entitlements\n*This summary provides key benefit information. Complete terms are in official policy documents. For detailed coverage, refer to linked resources.*\nNeed help? Contact Compass or visit the People Operations page.\n\n[4] Visas > Highly Skilled Candidates (Ireland and EU Blue Card processes) > Other visas GitLab may be able to accept > USA TN Visa (USMCA)\nThis visa is available to Canadian or Mexican nationals in eligible roles. TN Visas are tied to a specific employer but do not place compliance obligations on the employer and so are not typically considered “sponsored.” GitLab will not submit the Form I-129 application on a candidate or employee’s behalf–they will need to submit their visa application at a Port of Entry instead. GitLab will only assist with providing company information and an employment contract or letter of employment. A candidate working at another company on a TN Visa will need to wait for their visa transfer to GitLab to be approved before they are eligible to start working for GitLab in the US. A TN visa must be renewed every 3 years and can be renewed an indefinite number of times.\n\n[5] Relocation > Relocation / Address Change > Importance of Communicating Location\nTeam members must reside in their primary location for at least 183 days (consecutive or not) within a calendar year. Team members may live or work outside their permanent location, as specified in Workday, for a maximum total of 183 days (approximately 6 months) per calendar year. GitLab is responsible for reporting and remitting taxes based on the location where a team member performs their work (i.e., earned income) and ensuring employment compliance based on each team member’s work location. This means that at least half of the time worked must be from the primary location. Please be aware that spending extended time in another country or state may have tax implications. Team members are encouraged to consult their personal tax advisor to understand the tax rules applicable in each location. If you believe you may exceed (or has already exceeded) the 183 days limit (or a lower threshold in certain countries), contact the People Operations Team immediately. Managers are responsible for ensuring that team members are abiding by the requirement to be in their primary location for the required amount of time and reporting when someone has or is about to exceed the limit.\n\nQuestion: What is the most GitLab will match in a Canadian team member's RRSP each year?",
+  "date": "2026-12-20T10:26:25.706Z",
+  "reply": {
+    "text": "{\n  \"answerable\": true,\n  \"answer\": \"GitLab matches employer contributions up to 3% of the base salary, with a maximum limit of $2,500 CAD annually.\",\n  \"citations\": [1]\n}",
+    "finish": "stop",
+    "inputTokens": 1221,
+    "outputTokens": 54
+  }
+}

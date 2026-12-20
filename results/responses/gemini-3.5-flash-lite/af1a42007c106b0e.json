@@ -1,0 +1,36 @@
+{
+  "provider": "gemini",
+  "model": "gemini-3.5-flash-lite",
+  "schema": {
+    "type": "object",
+    "properties": {
+      "answerable": {
+        "type": "boolean"
+      },
+      "answer": {
+        "type": "string"
+      },
+      "citations": {
+        "type": "array",
+        "items": {
+          "type": "integer"
+        }
+      }
+    },
+    "required": [
+      "answerable",
+      "answer",
+      "citations"
+    ],
+    "additionalProperties": false
+  },
+  "system": "You answer questions about GitLab's employee handbook using only the numbered passages you are given.\nAnswer in one or two sentences, including any amount, limit or condition that matters, and list the numbers of the passages you used in \"citations\".\nIf the passages do not contain the answer, set \"answerable\" to false, say what is missing in \"answer\", and leave \"citations\" empty. Do not fill gaps from your own knowledge.",
+  "user": "Passages:\n\n[1] GitLab Singapore Pte Ltd > Health & Wellbeing > Annual Health Screening\n- Search for \"GITLAB SINGAPORE PTE LTD\" in the company dropdown\n- Review the Fullerton Health Guide for locations and screening details\nContact Information\nContact Fullerton Health at ehs@fullertonhealth.com or +65 6333 3636 (Option 3)\n## Financial Security\n### Group Term Life Insurance\nGitLab provides company-paid Group Term Life Insurance through HSBC Insurance\n- Free Cover Limit (FCL): $300,000 (coverage above FCL is subject to underwriting and acceptance).\n\n[2] General & Entity Specific Benefits & Information > Company Wide Benefits - Available to All Team Members > Financial Security & Professional Growth > Life Insurance Coverage\n- Available to all other employees and direct contractors\n- You must choose the beneficiary (spouse, family, friend, or charity) via the instructions below\n- Part-time team members receive pro-rated coverage\nHow to Enroll:\n- Follow these Instructions to fill out and upload your Expression of Wishes form to Workday\n#### Vehicle Salary Sacrifice & Novated Leasing Programs\nGitLab has evaluated vehicle salary sacrifice and novated leasing programs across multiple regions (including Australia and the UK) and has decided not to offer these benefits at this time.\n\n[3] GitLab LTD (UK) Benefits > Financial Security > Life Insurance\nProvides a tax-free lump sum payment to your loved ones, offering peace of mind during difficult times.\nEligibility Requirements\n- All team members aged 16 to 75\n- Automatic enrollment upon hire\nCoverage & Key Features\n- The automatic cover threshold for the Group Life Insurance policy is 4x base salary.\n- Underwriting: Based on the current non-medical limit of £1,800,000, the salary threshold above which medical underwriting is required is £450,000 (i.e., £1,800,000 ÷ 4).\n- Tax-free benefit payment\n- Includes Cancer Assist support through Reframe\n\n[4] Equity Compensation > Employee Stock Purchase Plan (\"ESPP\") > Eligibility Requirements\n- GITLAB CANADA CORP. (Canada)\n- GitLab GmbH (Germany)\n- GitLab B.V. (Netherlands/Belgium/Finland)\n- GitLab Inc. (US)\n- GitLab Federal, LLC (US)\n- GitLab UK Limited (United Kingdom)\n- GITLAB PTY LTD (Australia/New Zealand)\n- GITLAB IRELAND LIMITED (Ireland)\n- GitLab France S.A.S. (France) - as of 2025-06-01\n\n[5] PTY LTD Benefits > Financial Security > Novated Leasing & Salary Packaging\nGitLab has reviewed novated leasing and salary packaging programs for Australian team members and has decided not to offer these benefits at this time. This is a company-wide position that applies across all regions. For full details on the rationale, see the Vehicle Salary Sacrifice & Novated Leasing Programs section on the General Benefits page.\n### Life Insurance\nAustralians can access government payments and services if they get ill, injured or have a disability. Most Australians who choose to have life insurance take out cover from their super fund.\n\nQuestion: How does company life insurance cover compare between the UK, Ireland and Canada, as a multiple of pay?",
+  "date": "2026-12-20T10:35:26.416Z",
+  "reply": {
+    "text": "{\n  \"answerable\": false,\n  \"answer\": \"The provided passages do not contain information about company life insurance coverage as a multiple of pay for Ireland and Canada.\",\n  \"citations\": []\n}",
+    "finish": "stop",
+    "inputTokens": 805,
+    "outputTokens": 45
+  }
+}

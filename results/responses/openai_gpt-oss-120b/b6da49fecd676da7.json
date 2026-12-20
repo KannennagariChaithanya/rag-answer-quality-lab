@@ -1,0 +1,45 @@
+{
+  "provider": "groq",
+  "model": "openai/gpt-oss-120b",
+  "schema": {
+    "type": "object",
+    "properties": {
+      "claims": {
+        "type": "array",
+        "items": {
+          "type": "object",
+          "properties": {
+            "claim": {
+              "type": "string"
+            },
+            "reason": {
+              "type": "string"
+            },
+            "supported": {
+              "type": "boolean"
+            }
+          },
+          "required": [
+            "claim",
+            "reason",
+            "supported"
+          ],
+          "additionalProperties": false
+        }
+      }
+    },
+    "required": [
+      "claims"
+    ],
+    "additionalProperties": false
+  },
+  "system": "You check whether an answer is supported by the passages it was written from.\nSplit the answer into separate factual claims, each understandable on its own. For each claim, give a short reason, then set \"supported\" to true only if the passages state it or it follows directly from them (simple arithmetic is fine).\nA claim is unsupported if the passages are about a different country, group of people or situation than the claim. Judge only against the passages, not your own knowledge.",
+  "user": "Passages:\n\n[1] Growth and Development Fund > FAQ > Can I use the G&D Fund to arrange training for my entire team?\nNo. The G&D Fund is designed for individual career development, and team-wide training should be budgeted outside the G&D Fund.\n### How can I track my G&D spend?\nIf you want to know how much of your G&D Fund remains for the calendar year, reach out through the #learninganddevelopment slack channel.\n\n[2] Global Travel and Expense Policy > 4. PROCEDURES > CRO Organization Guidelines > Personal Bookings\n- In Navan, you have the ability to book Personal trips.\n- Note that when selecting this option, a personal credit card will be required at time of booking.\n- Personal trips will not have the option to be added to the GitLab invoice.\n### 4.1 NON-TRAVEL RELATED EXPENSES\n#### Books (Audio/E-Books included)\n- Books are reimbursable if used to optimize your job position.\n- Limit is set to $60/year.\nExpense Type / Navan Policy Category: Books, dues & subscriptions\n\n[3] Growth and Development Fund > Types of Growth and Development reimbursements > Programming books\nBooks related to programming, software development, and technical skills that support career development at GitLab can be reimbursed through the G&D Fund.\n### Coaching\nGitLab is currently contracted with SoundingBoard Coaching and we have a direct relationship with the vendor.\nCoaching through the G&D Fund is available to team members at the Manager level and above.\nIf you are seeking coaching, we strongly encourage you to use SoundingBoard Coaching. Because GitLab has a direct relationship with SoundingBoard, you will not need to put the cost on your personal credit card. The charge can be routed directly to the appropriate cost center.\n\n[4] Time Off Types > Flexible Paid Time Off (PTO) > Overview\n- We strongly recommend taking at least two consecutive weeks of time off and at minimum 25 days total throughout the year.\n### PTO Protocols (Planning and Coordination)\n- Discuss planned time off with your manager first and provide as much notice as possible, but at least twice as many days as your planned time off (e.g., 6 business days notice for 3 days off).\n- Coordinate with your team and stakeholders, especially during popular holiday periods.\n- Managers will evaluate PTO requests against team deliverables and business needs.\n\n[5] PTY LTD Benefits > Time Away & Leave Policies > Annual Leave\n- Full-time team members are entitled to 4 weeks paid annual leave in accordance with the Fair Work Act 2009 (Cth) per year of continuous service. This amount will be pro-rated for part-time team members by reference to the team member's ordinary hours of work.\n- Annual leave accrues progressively and accumulates from year to year.\n\nQuestion: How much can I spend on books per year?\n\nAnswer to check: Books are reimbursable if used to optimize your job position, with a limit set to $60 per year.",
+  "date": "2026-12-20T10:24:51.750Z",
+  "reply": {
+    "text": "{\"claims\":[{\"claim\":\"Books are reimbursable if used to optimize your job position.\",\"reason\":\"Passage 2 explicitly states that books are reimbursable if used to optimize your job position.\",\"supported\":true},{\"claim\":\"The limit is $60 per year.\",\"reason\":\"Passage 2 explicitly states the limit is set to $60/year.\",\"supported\":true}]}",
+    "finish": "stop",
+    "inputTokens": 922,
+    "outputTokens": 335
+  }
+}

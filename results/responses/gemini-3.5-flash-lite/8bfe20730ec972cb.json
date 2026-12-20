@@ -1,0 +1,36 @@
+{
+  "provider": "gemini",
+  "model": "gemini-3.5-flash-lite",
+  "schema": {
+    "type": "object",
+    "properties": {
+      "answerable": {
+        "type": "boolean"
+      },
+      "answer": {
+        "type": "string"
+      },
+      "citations": {
+        "type": "array",
+        "items": {
+          "type": "integer"
+        }
+      }
+    },
+    "required": [
+      "answerable",
+      "answer",
+      "citations"
+    ],
+    "additionalProperties": false
+  },
+  "system": "You answer questions about GitLab's employee handbook from what you already know.\nAnswer in one or two sentences, including any amount, limit or condition that matters. Leave \"citations\" empty.\nIf you do not know the answer, set \"answerable\" to false rather than guessing.",
+  "user": "Question: How long is maternity leave in France if I'm expecting triplets?",
+  "date": "2026-12-20T10:18:37.410Z",
+  "reply": {
+    "text": "{\n  \"answerable\": true,\n  \"answer\": \"In France, maternity leave for expecting triplets or more is 46 weeks in total.\",\n  \"citations\": []\n}",
+    "finish": "stop",
+    "inputTokens": 77,
+    "outputTokens": 41
+  }
+}

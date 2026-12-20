@@ -1,0 +1,36 @@
+{
+  "provider": "gemini",
+  "model": "gemini-3.5-flash-lite",
+  "schema": {
+    "type": "object",
+    "properties": {
+      "answerable": {
+        "type": "boolean"
+      },
+      "answer": {
+        "type": "string"
+      },
+      "citations": {
+        "type": "array",
+        "items": {
+          "type": "integer"
+        }
+      }
+    },
+    "required": [
+      "answerable",
+      "answer",
+      "citations"
+    ],
+    "additionalProperties": false
+  },
+  "system": "You answer questions about GitLab's employee handbook using only the numbered passages you are given.\nAnswer in one or two sentences, including any amount, limit or condition that matters, and list the numbers of the passages you used in \"citations\".\nIf the passages do not contain the answer, set \"answerable\" to false, say what is missing in \"answer\", and leave \"citations\" empty. Do not fill gaps from your own knowledge.",
+  "user": "Passages:\n\n[1] Global Travel and Expense Policy > 4. PROCEDURES > Meals: Company Provided while Traveling\n- Tips are acceptable up to 20% and should be detailed accordingly in the description box. This should be included in the final price to stay within the Policy limits. For US team members, cash tips under $50 do not need a receipt.\n- Please also add a description for the trip/reason for travel.\n- All expenses must be approved by your manager.\nExpense Type / Navan Policy Category: Traveling: meals for myself\n\n[2] Navan Purchasing Card > 1. POLICY\nTo ensure good financial management and sound corporate governance, cards are only provided to team members under their name, and with the request/approval of the Direct Manager and Director, Accounts Payable's final approval. These approvals are documented in an issue for tracking purposes. Purchasing cards or card numbers are not to be shared among other GitLab team members.\n## 2. General Guidelines\n- All card charges require a receipt, with exception of US team members in which receipts are required for\nanything over $50. Receipts must be uploaded into Navan within 30 days of the transaction date.\n\n[3] Navan Purchasing Card > 7. PROCEDURES > 7.1 Card Holder Responsibility\n- The Cardholder must complete and submit all transactions on or before the last day of the current month.\n- If a team member is missing a receipt, a Missing Receipt Affidavit must be completed and attached to the expense when submitted. When attaching the receipt affidavit, the team member should attach the document as a PDF.\n### 7.2 Payment\n- Navan will send invoices for these transactions (included with the normal expense transactions) on the 15th of each month for each entity.\n\n[4] Navan Purchasing Card > 2. General Guidelines\n- If a card holder is missing a receipt, a Missing Receipt Affidavit will need to be completed and attached to the expense. Note: Missing Receipt Affidavit should be attached as a PDF.\n- Ensure to use the appropriate Expense type for proper allocation. If the expense type is not on the list, you may use the \"Other\" category and add any supporting details in the description field.\n- If applicable, add expense tags under \"Classifications\" to the related purchase. Common expense tag examples include company wide events, marketing campaigns and professional service engagements.\n- Non-Permissible items will be flagged upon charge. Please ensure to use the card for permissible items only.\n\n[5] Navan Purchasing Card > 7. PROCEDURES\n- Navan Purchasing Cards are limited to team members in certain positions that require a card for the purchase of low value goods and services. These cards are not for company wide use. Cards must be requested via an issue and approved by the Finance leadership team.\n### 7.1 Card Holder Responsibility\n- Cardholders are responsible for all supporting documents.\n- Receipts for all purchases by the card holder must be fully legible and indicate the description of goods or services, total purchase amount, and taxes.\n- All transactions made through Navan Purchasing Card must have a receipt attached and coded with the appropriate expense type, classification and description.\n\nQuestion: I'm in the US and bought something for $40. Do I need a receipt if I paid myself, and if I used the Navan purchasing card?",
+  "date": "2026-12-20T10:35:16.664Z",
+  "reply": {
+    "text": "{\n  \"answerable\": true,\n  \"answer\": \"For US team members, cash tips under $50 do not need a receipt when traveling, and receipts for Navan Purchasing Card charges are only required for amounts over $50.\",\n  \"citations\": [1, 2]\n}",
+    "finish": "stop",
+    "inputTokens": 802,
+    "outputTokens": 65
+  }
+}

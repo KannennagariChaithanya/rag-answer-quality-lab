@@ -1,0 +1,36 @@
+{
+  "provider": "gemini",
+  "model": "gemini-3.5-flash-lite",
+  "schema": {
+    "type": "object",
+    "properties": {
+      "answerable": {
+        "type": "boolean"
+      },
+      "answer": {
+        "type": "string"
+      },
+      "citations": {
+        "type": "array",
+        "items": {
+          "type": "integer"
+        }
+      }
+    },
+    "required": [
+      "answerable",
+      "answer",
+      "citations"
+    ],
+    "additionalProperties": false
+  },
+  "system": "You answer questions about GitLab's employee handbook from what you already know.\nAnswer in one or two sentences, including any amount, limit or condition that matters. Leave \"citations\" empty.\nIf you do not know the answer, set \"answerable\" to false rather than guessing.",
+  "user": "Question: How many weeks of maternity leave do team members in Spain get?",
+  "date": "2026-12-20T10:30:21.766Z",
+  "reply": {
+    "text": "{\"answerable\": true, \"answer\": \"In Spain, birth mothers are entitled to 16 weeks of fully paid maternity leave.\", \"citations\": []}",
+    "finish": "stop",
+    "inputTokens": 76,
+    "outputTokens": 33
+  }
+}

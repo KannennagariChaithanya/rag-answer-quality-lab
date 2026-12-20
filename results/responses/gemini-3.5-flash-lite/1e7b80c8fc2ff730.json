@@ -1,0 +1,36 @@
+{
+  "provider": "gemini",
+  "model": "gemini-3.5-flash-lite",
+  "schema": {
+    "type": "object",
+    "properties": {
+      "answerable": {
+        "type": "boolean"
+      },
+      "answer": {
+        "type": "string"
+      },
+      "citations": {
+        "type": "array",
+        "items": {
+          "type": "integer"
+        }
+      }
+    },
+    "required": [
+      "answerable",
+      "answer",
+      "citations"
+    ],
+    "additionalProperties": false
+  },
+  "system": "You answer questions about GitLab's employee handbook from what you already know.\nAnswer in one or two sentences, including any amount, limit or condition that matters. Leave \"citations\" empty.\nIf you do not know the answer, set \"answerable\" to false rather than guessing.",
+  "user": "Question: I'm really tall, about 6 foot 7, and I can't fit in a normal plane seat. Can I do anything about it?",
+  "date": "2026-12-20T10:28:29.495Z",
+  "reply": {
+    "text": "{\n  \"answerable\": true,\n  \"answer\": \"GitLab team members who are 6'4\\\" or taller, or have a medical condition, are eligible to book Economy Plus or equivalent extra-legroom seats for flights.\",\n  \"citations\": []\n}",
+    "finish": "stop",
+    "inputTokens": 95,
+    "outputTokens": 59
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "provider": "groq",
+  "model": "openai/gpt-oss-120b",
+  "schema": {
+    "type": "object",
+    "properties": {
+      "reason": {
+        "type": "string"
+      },
+      "correct": {
+        "type": "boolean"
+      }
+    },
+    "required": [
+      "reason",
+      "correct"
+    ],
+    "additionalProperties": false
+  },
+  "system": "You compare an answer with a reference answer that is known to be right.\nGive a short reason, then set \"correct\" to true only if the answer gives every key fact in the reference and contradicts none of them. Different wording is fine. Ignore extra details that the reference does not mention.",
+  "user": "Question: How long a holiday can I take before I need special permission?\n\nReference answer: Up to 25 consecutive calendar days, including weekends and holidays; longer needs special permission\n\nAnswer to check: GitLab team members do not have a specific maximum limit on consecutive holiday days that automatically requires special permission, as time off is flexible and based on manager alignment and coverage.",
+  "date": "2026-12-20T10:21:07.082Z",
+  "reply": {
+    "text": "{\"correct\":false,\"reason\":\"The answer states there is no specific maximum limit, contradicting the reference which specifies a limit of 25 consecutive calendar days before special permission is needed.\"}",
+    "finish": "stop",
+    "inputTokens": 303,
+    "outputTokens": 150
+  }
+}

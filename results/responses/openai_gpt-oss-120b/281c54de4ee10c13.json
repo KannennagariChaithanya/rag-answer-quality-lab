@@ -1,0 +1,29 @@
+{
+  "provider": "groq",
+  "model": "openai/gpt-oss-120b",
+  "schema": {
+    "type": "object",
+    "properties": {
+      "reason": {
+        "type": "string"
+      },
+      "correct": {
+        "type": "boolean"
+      }
+    },
+    "required": [
+      "reason",
+      "correct"
+    ],
+    "additionalProperties": false
+  },
+  "system": "You compare an answer with a reference answer that is known to be right.\nGive a short reason, then set \"correct\" to true only if the answer gives every key fact in the reference and contradicts none of them. Different wording is fine. Ignore extra details that the reference does not mention.",
+  "user": "Question: My country's full allowance is 12 public holidays. I joined with 146 days left in the year. How many public holidays do I get this year?\n\nReference answer: 5 days (12 x 146/365 = 4.8, rounded up)\n\nAnswer to check: Your public holiday balance is 5 days, calculated using the formula (146 ÷ 365) × 12, which equals 4.80 and is rounded up to the nearest whole day since the decimal is .5 or above.",
+  "date": "2026-12-20T10:26:30.485Z",
+  "reply": {
+    "text": "{\"correct\":true,\"reason\":\"The answer gives the same result (5 days) and uses the same calculation (12 × 146/365 = 4.8 rounded up), matching the reference without contradiction.\"}",
+    "finish": "stop",
+    "inputTokens": 336,
+    "outputTokens": 213
+  }
+}

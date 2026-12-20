@@ -1,0 +1,36 @@
+{
+  "provider": "gemini",
+  "model": "gemini-3.5-flash-lite",
+  "schema": {
+    "type": "object",
+    "properties": {
+      "answerable": {
+        "type": "boolean"
+      },
+      "answer": {
+        "type": "string"
+      },
+      "citations": {
+        "type": "array",
+        "items": {
+          "type": "integer"
+        }
+      }
+    },
+    "required": [
+      "answerable",
+      "answer",
+      "citations"
+    ],
+    "additionalProperties": false
+  },
+  "system": "You answer questions about GitLab's employee handbook using only the numbered passages you are given.\nAnswer in one or two sentences, including any amount, limit or condition that matters, and list the numbers of the passages you used in \"citations\".\nIf the passages do not contain the answer, set \"answerable\" to false, say what is missing in \"answer\", and leave \"citations\" empty. Do not fill gaps from your own knowledge.",
+  "user": "Passages:\n\n[1] Global Travel and Expense Policy > Approved Office Supplies List > Phone Service\n- If itemized bill is not available, then the costs will only be reimbursed for the element relating to Phone Service, i.e. if you pay for tv, internet and phone, the invoice should be divided by 3/# of services and we will pay this value only.\n- Only the employee's portion of a family plan is reimbursable. For family plans, always identify the line you are requesting payment for. Claim the actual cost of that specific line (up to the policy limit), not the full policy limit.\n- Actual cell phone, phone accessories, and monthly hardware costs are not reimbursable.\n\n[2] Global Travel and Expense Policy > Approved WFH Equipment List > Internet\n- If an itemized bill is not available, costs will only be reimbursed for the element relating to Internet Access, i.e. if you pay for tv, internet and phone, the invoice should be divided by 3/# of services and we will pay this value only.\n- No hardware costs for internet service is reclaimable. This includes routers, extenders/boosters, etc.\n\n[3] Global Travel and Expense Policy > Approved WFH Equipment List > Internet\n- If co-working space is used together with a combination of working from home, we will allow the reimbursement of the internet cost for where you spend most of your time. i.e. if you expense a co-working space for a full month then internet for home cannot be expensed. If you expense co-work for a few days in a month then home internet can be expensed in full.\n- Team members for GitLab GmbH (Germany) should refer to this page for their country's specific guidelines of this expense.\nExpense Type / Navan Policy Category: Internet access\n\n[4] Global Travel and Expense Policy > 4. PROCEDURES > 4.1 NON-TRAVEL RELATED EXPENSES > Co-Working Space - Monthly\n- If co-working space is used together with a combination of working from home, we will allow the reimbursement of the internet cost for where you spend most of your time. i.e. if you expense a co-working space for a full month then internet for home cannot be expensed. If you expense co-work for a few days in a month then home internet can be expensed in full.\n- Expense Type / Navan Policy Category: Co-working Space - Monthly\n- GL Code NON-COGS: 6076 - Coworking Space\n\n[5] GitLab BV (Netherlands) Benefits > Additional Benefits and Programs > Bike to Work Scheme\n1. Email payroll@savvy-group.eu with bike choice\n2. HR Savvy prepares contract addendum\n3. Cost deducted from gross salary for tax benefit\nImportant Details\n* For bikes over EUR 2,000, difference deducted from net salary\n* Tax benefit only applies to first EUR 2,000\n### Internet Support\nSupport for your home internet costs as part of our remote work setup.\nHow to Access\n* See Global Travel and Expense Policy - Internet section\n\nQuestion: What is the limit for expensing my home internet bill?",
+  "date": "2026-12-20T10:33:35.692Z",
+  "reply": {
+    "text": "{\n  \"answerable\": false,\n  \"answer\": \"The provided passages do not specify a monetary limit for expensing a home internet bill.\",\n  \"citations\": []\n}",
+    "finish": "stop",
+    "inputTokens": 770,
+    "outputTokens": 40
+  }
+}

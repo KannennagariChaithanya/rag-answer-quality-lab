@@ -1,0 +1,36 @@
+{
+  "provider": "gemini",
+  "model": "gemini-3.5-flash-lite",
+  "schema": {
+    "type": "object",
+    "properties": {
+      "answerable": {
+        "type": "boolean"
+      },
+      "answer": {
+        "type": "string"
+      },
+      "citations": {
+        "type": "array",
+        "items": {
+          "type": "integer"
+        }
+      }
+    },
+    "required": [
+      "answerable",
+      "answer",
+      "citations"
+    ],
+    "additionalProperties": false
+  },
+  "system": "You answer questions about GitLab's employee handbook using only the numbered passages you are given.\nAnswer in one or two sentences, including any amount, limit or condition that matters, and list the numbers of the passages you used in \"citations\".\nIf the passages do not contain the answer, set \"answerable\" to false, say what is missing in \"answer\", and leave \"citations\" empty. Do not fill gaps from your own knowledge.",
+  "user": "Passages:\n\n[1] Global Travel and Expense Policy > 4. PROCEDURES > Hotels\n- However, the lodging policy in Navan is set up as a “Dynamic Policy” which calculates a fair market price for every search based on travel dates and destinations. This allows for some room in price in case the $300 USD limit is really not applicable to that area. And similar to airfare, any purchases that are over 20% of the Dynamic Policy will be flagged for further review by your manager.\n- Always choose the refundable room booking unless the only available option is a non refundable room.\n- The exception is the Corporate Events hotel room blocks organized by the internal team or if the conference hotel room block has better pricing than Navan.\n\n[2] Global Travel and Expense Policy > 4. PROCEDURES > Hotels > Self Stay Incentive Policy\n- If you decide to stay with friends or family instead of a hotel / Airbnb for a business trip, you may expense up to a $50 appropriate host/hostess gift. You will need to attach the invoice verifying the gift purchased to your Navan expense submission. (Cash is not allowed for tax purposes).\nExpense Type / Navan Policy Category: Lodging\n\n[3] Global Travel and Expense Policy > 4. PROCEDURES > Transportation/Parking\n- Parking, Tolls, Taxi, Uber pertaining to travel to/from GitLab events, clients, or conferences is acceptable. Team Members are not permitted to expense both fuel/EV charging fees and mileage.\n- Please use our Corporate Uber account whenever possible. To sign up for our Uber program, please send a message to the Travel and Expense team through Compass.\n- Full Description of Trip should be stated in the Description box.\n- Ground Transportation at $300 limit per round trip and $150 limit for single trip.\n- Parking and tolls at $150 limit per day.\n\n[4] Global Travel and Expense Policy > 4. PROCEDURES > Hotels > Booking accommodations through Airbnb\n- To be booked on the AIRBNB platform. Same restrictions in amount applies as the hotel expense.\n- Booking through Airbnb is permitted if it is cheaper than a hotel stay for your trip\n- Team Member to submit a manual expense in Navan using expense type \"Lodging\" and attach the receipt/invoice.\n#### Self Stay Incentive Policy\n\n[5] Sponsored Travel > Other Billable Expenses\nIf it is required to have a fixed contract price for sponsored travel, estimate the cost of other billable expenses such as parking, tolls, transportation to and from airport, internet services in hotel or flights, and other expenses that might be necessary to complete the contract successfully.\nFor any policy not covered in this policy please refer to Travel\n{.h3}\n\nQuestion: What's the nightly price limit for a hotel on a business trip?",
+  "date": "2026-12-20T10:33:29.175Z",
+  "reply": {
+    "text": "{\n  \"answerable\": true,\n  \"answer\": \"The limit for hotel lodging is $300 USD, though Navan uses a Dynamic Policy that calculates fair market price and allows purchases up to 20% over the Dynamic Policy limit to be flagged for manager review.\",\n  \"citations\": [\n    1\n  ]\n}",
+    "finish": "stop",
+    "inputTokens": 688,
+    "outputTokens": 74
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "provider": "gemini",
+  "model": "gemini-3.5-flash-lite",
+  "schema": {
+    "type": "object",
+    "properties": {
+      "answerable": {
+        "type": "boolean"
+      },
+      "answer": {
+        "type": "string"
+      },
+      "citations": {
+        "type": "array",
+        "items": {
+          "type": "integer"
+        }
+      }
+    },
+    "required": [
+      "answerable",
+      "answer",
+      "citations"
+    ],
+    "additionalProperties": false
+  },
+  "system": "You answer questions about GitLab's employee handbook using only the numbered passages you are given.\nAnswer in one or two sentences, including any amount, limit or condition that matters, and list the numbers of the passages you used in \"citations\".\nIf the passages do not contain the answer, set \"answerable\" to false, say what is missing in \"answer\", and leave \"citations\" empty. Do not fill gaps from your own knowledge.",
+  "user": "Passages:\n\n[1] GitLab Korea Limited Benefits > Health & Wellbeing > Annual Health Checkup (Korea)\n- Login issues or phone booking: VitaBridge Customer Support, 1533-0505 (Mon-Fri 7:00-18:00, Sat 7:00-12:30, closed Sundays and public holidays). Have your mobile number, employee ID, and company code ready.\n## Retirement Planning\n### National Pension Scheme\nAll GitLab Korea team members are automatically enrolled in Korea's National Pension Scheme as part of the Social Security Program, providing foundational retirement security.\nCoverage & Key Features\n- Mandatory enrollment for all team members\n- Contributions shared between employer and employee\n\n[2] GitLab PTY Ltd. Benefits - New Zealand > Health & Wellbeing > Medical Coverage\n- Administration Resources for Total Rewards & Payroll\n## Financial Security\n### KiwiSaver (Pension)\nNew Zealand's retirement savings scheme designed to build your financial security, with GitLab contributing on top of your salary to support your long-term financial wellbeing.\nHow Your KiwiSaver Works\nGitLab's Contribution:\n- Rate: 3% of your base salary (paid on top of your salary)\n- Automatic enrollment: You're automatically enrolled but can opt out within first 56 days\nYour Contribution Options:\n\n[3] New Hires, Celebrations and Significant Life Events > Celebrations > Team Member Birthdays\nGitLab encourages team members to take a day of vacation on their special day in alignment with our Paid Time Off Policy. If your celebration happens to fall over a weekend please be sure to take an alternate day such as the Friday prior or the Monday after.\n### Team Member Retirement\nRetirement marks the end of decades of working life and is a significant life event. Celebrating a team member's retirement is an opportunity to acknowledge their career and express appreciation for their contributions. You may organize a virtual farewell gathering or an E-Card where team members can share memories and express best wishes as they embark on this new chapter.\n\n[4] GitLab PTY Ltd. Benefits - New Zealand > Time Away & Leave Policies > Additional Leave Types\n- Team members must designate this time off as `Out Sick` in Workday.\nFor more information regarding Leave without Pay, please review the Employment New Zealand's website.\nLong Service Leave\nWhile not a legal requirement, long service leave may be negotiated between a team member and GitLab as additional entitlements under their employment agreement.\n- This leave runs concurrently with GitLab PTO. Team members must designate this time off as `Paid Time Off` in Workday.\n\n[5] Equity Compensation > Employee Stock Purchase Plan (\"ESPP\") > Eligibility Requirements\n- GITLAB CANADA CORP. (Canada)\n- GitLab GmbH (Germany)\n- GitLab B.V. (Netherlands/Belgium/Finland)\n- GitLab Inc. (US)\n- GitLab Federal, LLC (US)\n- GitLab UK Limited (United Kingdom)\n- GITLAB PTY LTD (Australia/New Zealand)\n- GITLAB IRELAND LIMITED (Ireland)\n- GitLab France S.A.S. (France) - as of 2025-06-01\n\nQuestion: How do GitLab's retirement contributions compare between Australia and New Zealand?",
+  "date": "2026-12-20T10:24:51.140Z",
+  "reply": {
+    "text": "{\n  \"answerable\": false,\n  \"answer\": \"The provided passages do not contain information about GitLab's retirement contributions for Australia, making a comparison impossible.\",\n  \"citations\": []\n}",
+    "finish": "stop",
+    "inputTokens": 783,
+    "outputTokens": 44
+  }
+}

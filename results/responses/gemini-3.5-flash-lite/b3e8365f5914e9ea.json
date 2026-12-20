@@ -1,0 +1,36 @@
+{
+  "provider": "gemini",
+  "model": "gemini-3.5-flash-lite",
+  "schema": {
+    "type": "object",
+    "properties": {
+      "answerable": {
+        "type": "boolean"
+      },
+      "answer": {
+        "type": "string"
+      },
+      "citations": {
+        "type": "array",
+        "items": {
+          "type": "integer"
+        }
+      }
+    },
+    "required": [
+      "answerable",
+      "answer",
+      "citations"
+    ],
+    "additionalProperties": false
+  },
+  "system": "You answer questions about GitLab's employee handbook from what you already know.\nAnswer in one or two sentences, including any amount, limit or condition that matters. Leave \"citations\" empty.\nIf you do not know the answer, set \"answerable\" to false rather than guessing.",
+  "user": "Question: What is the limit for expensing my home internet bill?",
+  "date": "2026-12-20T10:28:02.811Z",
+  "reply": {
+    "text": "{\n  \"answerable\": true,\n  \"answer\": \"GitLab does not reimburse employees for home internet bills, as it is considered a personal expense.\",\n  \"citations\": []\n}",
+    "finish": "stop",
+    "inputTokens": 75,
+    "outputTokens": 42
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "provider": "groq",
+  "model": "openai/gpt-oss-120b",
+  "schema": {
+    "type": "object",
+    "properties": {
+      "reason": {
+        "type": "string"
+      },
+      "correct": {
+        "type": "boolean"
+      }
+    },
+    "required": [
+      "reason",
+      "correct"
+    ],
+    "additionalProperties": false
+  },
+  "system": "You compare an answer with a reference answer that is known to be right.\nGive a short reason, then set \"correct\" to true only if the answer gives every key fact in the reference and contradicts none of them. Different wording is fine. Ignore extra details that the reference does not mention.",
+  "user": "Question: I'm in New Zealand and was signed up to KiwiSaver automatically. How long do I have to opt out?\n\nReference answer: Within the first 56 days\n\nAnswer to check: If you are automatically enrolled in KiwiSaver, you can opt out on or after day 14 and on or before day 56 of starting your employment.",
+  "date": "2026-12-20T10:17:49.399Z",
+  "reply": {
+    "text": "{\"correct\":true,\"reason\":\"The answer states you can opt out on or after day 14 and on or before day 56, which includes the key fact that opt‑out must occur within the first 56 days. It adds extra detail but does not contradict the reference.\"}",
+    "finish": "stop",
+    "inputTokens": 298,
+    "outputTokens": 274
+  }
+}

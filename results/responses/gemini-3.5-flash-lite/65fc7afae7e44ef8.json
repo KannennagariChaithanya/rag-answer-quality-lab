@@ -1,0 +1,36 @@
+{
+  "provider": "gemini",
+  "model": "gemini-3.5-flash-lite",
+  "schema": {
+    "type": "object",
+    "properties": {
+      "answerable": {
+        "type": "boolean"
+      },
+      "answer": {
+        "type": "string"
+      },
+      "citations": {
+        "type": "array",
+        "items": {
+          "type": "integer"
+        }
+      }
+    },
+    "required": [
+      "answerable",
+      "answer",
+      "citations"
+    ],
+    "additionalProperties": false
+  },
+  "system": "You answer questions about GitLab's employee handbook using only the numbered passages you are given.\nAnswer in one or two sentences, including any amount, limit or condition that matters, and list the numbers of the passages you used in \"citations\".\nIf the passages do not contain the answer, set \"answerable\" to false, say what is missing in \"answer\", and leave \"citations\" empty. Do not fill gaps from your own knowledge.",
+  "user": "Passages:\n\n[1] Growth and Development Fund > Links and resources\n- Submit a new G&D request in Compass\n- Tax Impacts of Different Growth & Development Benefits\n\n[2] Growth and Development Fund > Process > Step 2 - Submit your request in Compass\nCreate a new Growth & Development Fund request in Compass using the appropriate request path for your opportunity type.\nYour request should be submitted at least 30 days in advance of the beginning of your experience when possible.\nBe prepared to provide information such as:\n- the type of opportunity\n- provider or vendor details\n- program or event name\n- relevant dates\n- total cost\n- whether the request includes any travel considerations\n- how the opportunity supports your development goals\n\n[3] Growth and Development Fund > Types of Growth and Development reimbursements > Coaching\nIf you would prefer to use a different coaching vendor, please note that in your request so the team can review it as part of the approval process.\nCoaching requests should still follow the current eligibility requirements and any program-specific guidance documented on this page.\n### Professional dues and memberships\nProfessional development memberships or dues relevant to your growth and development may be reimbursed.\n\n[4] Growth and Development Fund > Types of Growth and Development reimbursements > Parentaly\nParentaly costs $2,700 and is funded through your G&D allowance. However, unlike most G&D opportunities, you do not pay upfront and apply for reimbursement. GitLab pays Parentaly directly on your behalf - you simply sign up after your G&D Compass request has been approved.\nWe recommend signing up at least 2-3 months before your leave begins to get the full benefit of the program, though sign-ups are accepted at any point in your leave journey, including when you're returning to work.\n\n[5] Growth and Development Fund > Process\nHere is the step-by-step process for submitting and completing a G&D request using Compass.\n### Step 1 - Have a growth conversation\nStart by having a growth conversation with your manager to discuss the learning opportunity.\nUse this conversation to align on:\n- the opportunity itself\n- timing and workload impact\n- how the request supports your role, career goals, or Individual Growth Plan\n- whether there are any department budget implications related to travel\nAll G&D applications require manager approval, so requests should come out of an ongoing development conversation rather than as a surprise.\n\nQuestion: Who has to approve a $4,000 Growth and Development request?",
+  "date": "2026-12-20T10:24:50.433Z",
+  "reply": {
+    "text": "{\n  \"answerable\": false,\n  \"answer\": \"The provided passages do not specify who must approve a $4,000 Growth and Development request, though they state that all G&D applications require manager approval.\",\n  \"citations\": [5]\n}",
+    "finish": "stop",
+    "inputTokens": 619,
+    "outputTokens": 59
+  }
+}

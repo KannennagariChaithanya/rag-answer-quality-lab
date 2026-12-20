@@ -1,0 +1,36 @@
+{
+  "provider": "gemini",
+  "model": "gemini-3.5-flash-lite",
+  "schema": {
+    "type": "object",
+    "properties": {
+      "answerable": {
+        "type": "boolean"
+      },
+      "answer": {
+        "type": "string"
+      },
+      "citations": {
+        "type": "array",
+        "items": {
+          "type": "integer"
+        }
+      }
+    },
+    "required": [
+      "answerable",
+      "answer",
+      "citations"
+    ],
+    "additionalProperties": false
+  },
+  "system": "You answer questions about GitLab's employee handbook from what you already know.\nAnswer in one or two sentences, including any amount, limit or condition that matters. Leave \"citations\" empty.\nIf you do not know the answer, set \"answerable\" to false rather than guessing.",
+  "user": "Question: Which country's team members get the bigger monthly healthcare allowance, Belgium or the Netherlands, and by how much?",
+  "date": "2026-12-20T10:20:08.765Z",
+  "reply": {
+    "text": "{\n  \"answerable\": false,\n  \"answer\": \"\",\n  \"citations\": []\n}",
+    "finish": "stop",
+    "inputTokens": 86,
+    "outputTokens": 23
+  }
+}

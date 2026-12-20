@@ -1,0 +1,36 @@
+{
+  "provider": "gemini",
+  "model": "gemini-3.5-flash-lite",
+  "schema": {
+    "type": "object",
+    "properties": {
+      "answerable": {
+        "type": "boolean"
+      },
+      "answer": {
+        "type": "string"
+      },
+      "citations": {
+        "type": "array",
+        "items": {
+          "type": "integer"
+        }
+      }
+    },
+    "required": [
+      "answerable",
+      "answer",
+      "citations"
+    ],
+    "additionalProperties": false
+  },
+  "system": "You answer questions about GitLab's employee handbook using only the numbered passages you are given.\nAnswer in one or two sentences, including any amount, limit or condition that matters, and list the numbers of the passages you used in \"citations\".\nIf the passages do not contain the answer, set \"answerable\" to false, say what is missing in \"answer\", and leave \"citations\" empty. Do not fill gaps from your own knowledge.",
+  "user": "Passages:\n\n[1] Modern Health > Important Details\nBenefit Reset & Usage\n- Benefits reset annually on March 20\n- Unused sessions do not roll over\n- Sessions can be shared with family members (each counts toward your total)\n- 24-hour cancellation policy applies\n- Remember: GitLab PTO policy and non-linear workday structure support you in making time for mental health appointments\nGlobal Availability\n- Platform available in English and Spanish worldwide\n- Therapy matching available in-app for: US, Canada, Mexico, Costa Rica, France, India, South Korea, Japan, Australia, Ireland, and UK\n- Care team provides personalized matching for other locations\n- Most languages supported through direct provider coordination\n\n[2] General & Entity Specific Benefits & Information > Company Wide Benefits - Available to All Team Members > Health & Wellness > Modern Health - Mental Health Support\nMental health support that's there when you need it most. Our comprehensive program offers therapy sessions with licensed professionals, career and personal coaching, and wellness resources designed to support your wellbeing through all of life's ups and downs.\nModern Health Details\nCoverage: Available to all team members and their dependents worldwide\nKey Features:\n- See everything Modern Health offers on the Modern Health Handbook page\n- One-on-one therapy sessions with licensed therapists\n- Professional coaching for personal and career development\n- Self-guided courses and wellness resources\n- Family support including dependent coverage\n\n[3] Modern Health > Eligibility\n- All GitLab team members from day one\n- Eligible family members including:\n- Spouse or legal/domestic partner\n- Children up to age 27\n- Partner's children up to age 27\n## Key Features\nProfessional Support That Fits Your Needs\n- 6 complimentary coaching sessions per year for personal and professional growth\n- 6 complimentary therapy sessions per year with licensed mental health professionals\n- Unlimited digital wellness programs including guided meditations and self-paced courses\n- Live group sessions (Circles) led by Modern Health professionals\n- 24/7 access to curated content and resources\n\n[4] Modern Health > Mental Wellness Support\nGitLab provides comprehensive mental wellness support through Modern Health to help you navigate life's challenges with confidence. Whether you're managing everyday stress, working through career transitions, or supporting your family's wellbeing, our partnership gives you access to professional coaching, therapy, and digital wellness resources designed to support you at every stage of life.\nLearn More About Modern Health\nIntroducing Modern Health from Modern Health on Vimeo.\n- Information session for detailed guidance\n\n[5] Modern Health > Contact Information\nQuestions About Your Benefits\n- Modern Health Support: help@joinmodernhealth.com\n- GitLab Benefits Team: Compass\nPrivacy & Confidentiality Your privacy matters. GitLab does not receive individual usage data or know whether you're using Modern Health services. All conversations with coaches and therapists are confidential, with standard exceptions for safety concerns as required by law.\nTake Your First Step Mental wellness support designed to help you thrive. Register today and take the wellbeing assessment to get matched with the right resources for your needs.\n*Important: This summary provides key information about your Modern Health benefits. Complete terms and program details are available through the Modern Health platform and official program materials.*\n\nQuestion: On what date do my Modern Health sessions reset?",
+  "date": "2026-12-20T10:24:49.538Z",
+  "reply": {
+    "text": "{\n  \"answerable\": true,\n  \"answer\": \"Modern Health benefits reset annually on March 20, and unused sessions do not roll over.\",\n  \"citations\": [1]\n}",
+    "finish": "stop",
+    "inputTokens": 782,
+    "outputTokens": 44
+  }
+}

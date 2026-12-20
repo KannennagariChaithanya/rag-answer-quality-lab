@@ -1,0 +1,29 @@
+{
+  "provider": "groq",
+  "model": "openai/gpt-oss-120b",
+  "schema": {
+    "type": "object",
+    "properties": {
+      "reason": {
+        "type": "string"
+      },
+      "correct": {
+        "type": "boolean"
+      }
+    },
+    "required": [
+      "reason",
+      "correct"
+    ],
+    "additionalProperties": false
+  },
+  "system": "You compare an answer with a reference answer that is known to be right.\nGive a short reason, then set \"correct\" to true only if the answer gives every key fact in the reference and contradicts none of them. Different wording is fine. Ignore extra details that the reference does not mention.",
+  "user": "Question: I'm flying 9 hours abroad to meet a customer. It's my only international trip this quarter. Can I book business class?\n\nReference answer: No. Business class needs 3 or more international trips a quarter on flights of 8+ hours. They can book the next class up from standard economy, below business\n\nAnswer to check: You can book business class for international flights that exceed 8 hours of continuous travel, provided it is your only international trip in that quarter and you get prior approval.",
+  "date": "2026-12-20T10:27:21.471Z",
+  "reply": {
+    "text": "{\"correct\":false,\"reason\":\"The answer says you can book business class for a single 9‑hour international trip, but the reference states business class requires 3 or more international trips per quarter on flights of 8+ hours. The answer contradicts the reference policy.\"}",
+    "finish": "stop",
+    "inputTokens": 331,
+    "outputTokens": 231
+  }
+}

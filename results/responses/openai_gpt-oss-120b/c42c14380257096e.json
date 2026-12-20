@@ -1,0 +1,29 @@
+{
+  "provider": "groq",
+  "model": "openai/gpt-oss-120b",
+  "schema": {
+    "type": "object",
+    "properties": {
+      "reason": {
+        "type": "string"
+      },
+      "correct": {
+        "type": "boolean"
+      }
+    },
+    "required": [
+      "reason",
+      "correct"
+    ],
+    "additionalProperties": false
+  },
+  "system": "You compare an answer with a reference answer that is known to be right.\nGive a short reason, then set \"correct\" to true only if the answer gives every key fact in the reference and contradicts none of them. Different wording is fine. Ignore extra details that the reference does not mention.",
+  "user": "Question: How long a holiday can I take before I need special permission?\n\nReference answer: Up to 25 consecutive calendar days, including weekends and holidays; longer needs special permission\n\nAnswer to check: Special permission is required from your Manager, People Business Partner, and the Absence Management Team for time off exceeding 25 consecutive calendar days, including weekends and holidays.",
+  "date": "2026-12-20T10:20:13.483Z",
+  "reply": {
+    "text": "{\"correct\":true,\"reason\":\"The answer states that special permission is required for time off exceeding 25 consecutive calendar days, matching the reference's rule that longer than 25 days needs permission, and it does not contradict any key facts.\"}",
+    "finish": "stop",
+    "inputTokens": 302,
+    "outputTokens": 179
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "provider": "gemini",
+  "model": "gemini-3.5-flash-lite",
+  "schema": {
+    "type": "object",
+    "properties": {
+      "answerable": {
+        "type": "boolean"
+      },
+      "answer": {
+        "type": "string"
+      },
+      "citations": {
+        "type": "array",
+        "items": {
+          "type": "integer"
+        }
+      }
+    },
+    "required": [
+      "answerable",
+      "answer",
+      "citations"
+    ],
+    "additionalProperties": false
+  },
+  "system": "You answer questions about GitLab's employee handbook using only the numbered passages you are given.\nAnswer in one or two sentences, including any amount, limit or condition that matters, and list the numbers of the passages you used in \"citations\".\nIf the passages do not contain the answer, set \"answerable\" to false, say what is missing in \"answer\", and leave \"citations\" empty. Do not fill gaps from your own knowledge.",
+  "user": "Passages:\n\n[1] Leave Types > GitLab Parental Leave > Eligibility, Entitlement and Planning Your Leave\n- You may take your Parental Leave all at once or split it into up to three segments. Read more here about how you should communicate and prepare for planned time away.\n- When calculating leave dates, GitLab uses a 1/7 formula (1 week = 7 days), meaning if you return on a Monday, your leave ends on Sunday.\n- If your Parental Leave falls within the 4 scheduled Family and Friends Days, your parental leave will be extended by 4 days.\n- *FAQ: What happens with public holidays while I'm on Parental Leave?*\n\n[2] GitLab LTD (UK) Benefits > Financial Security > Pension Scheme\n5. Scottish Widows receive the pension file around 6th of each month and will process all joiners/changes/leavers accordingly.\n6. New joiners should expect to receive their welcome pack in the mail within 14 working days after Scottish Widows receives the pension file.\n7. When a team member joins the scheme they will be sent a welcome pack in the post stating that they are now a scheme member, it will also have their login details. Team members can login to access their own personal fund and can make adjustments as they see fit.\n\n[3] Incentives at GitLab > GitLab Ultimate with Duo Enterprise\nIf you have questions about this process or don't see this upgrade after 2 hours (after having checked using the steps above), please contact IT via the Compass app in Slack (type \"Compass\" in the top search bar to find it) or it-help@gitlab.com.\nAdditionally, GitLab team members can request a single seat Ultimate plan group with Duo Enterprise for a single group on their personal account (the same account used for the Ultimate tier request above) by using the `GitlabCom_Licensed_Demo_Group_Request` issue template.\n\n[4] Time Off Types > Sick Time > Pay While on Sick Leave of Absence\n*FAQ: I’m in a Sales role and receive commission. How is that impacted while on Sick Leave?*\n- For information about attainment, quota, or commissions while on non-parental leave, this policy found in the internal handbook may help. If this doesn't answer your questions or you have specific questions about your scenario, please submit a Compass ticket to the sales commission team directly, as they administer the Sales Incentives policies that apply to commission eligible team members on a leave of absence.\n\n[5] Time Off Types > Caregiver Sick Time > Pay While on Caregiver Sick Leave of Absence\n*FAQ: I’m in a Sales role and receive commission. How is that impacted while on Caregiver Sick Leave?*\n- For information about attainment, quota, or commissions while on non-parental leave, this policy found in the internal handbook may help. If this doesn't answer your questions or you have specific questions about your scenario, please submit a Compass ticket to the sales commission team directly, as they administer the Sales Incentives policies that apply to commission eligible team members on a leave of absence.\n\nQuestion: I'm really tall, about 6 foot 7, and I can't fit in a normal plane seat. Can I do anything about it?",
+  "date": "2026-12-20T10:33:36.321Z",
+  "reply": {
+    "text": "{\n  \"answerable\": false,\n  \"answer\": \"The provided passages do not contain information about accommodations for height or plane seats.\",\n  \"citations\": []\n}",
+    "finish": "stop",
+    "inputTokens": 782,
+    "outputTokens": 38
+  }
+}

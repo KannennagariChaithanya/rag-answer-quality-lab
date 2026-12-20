@@ -1,0 +1,29 @@
+{
+  "provider": "groq",
+  "model": "openai/gpt-oss-120b",
+  "schema": {
+    "type": "object",
+    "properties": {
+      "reason": {
+        "type": "string"
+      },
+      "correct": {
+        "type": "boolean"
+      }
+    },
+    "required": [
+      "reason",
+      "correct"
+    ],
+    "additionalProperties": false
+  },
+  "system": "You compare an answer with a reference answer that is known to be right.\nGive a short reason, then set \"correct\" to true only if the answer gives every key fact in the reference and contradicts none of them. Different wording is fine. Ignore extra details that the reference does not mention.",
+  "user": "Question: How much is the monthly healthcare allowance for team members in Belgium?\n\nReference answer: €70 gross per month\n\nAnswer to check: Team members in Belgium receive a monthly healthcare allowance of €70.",
+  "date": "2026-12-20T10:24:48.959Z",
+  "reply": {
+    "text": "{\"correct\":true,\"reason\":\"The answer states the allowance is €70 per month, matching the reference amount; it does not contradict the reference and includes all key facts.\"}",
+    "finish": "stop",
+    "inputTokens": 270,
+    "outputTokens": 140
+  }
+}

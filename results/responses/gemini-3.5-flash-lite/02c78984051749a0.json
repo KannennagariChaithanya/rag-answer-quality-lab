@@ -1,0 +1,36 @@
+{
+  "provider": "gemini",
+  "model": "gemini-3.5-flash-lite",
+  "schema": {
+    "type": "object",
+    "properties": {
+      "answerable": {
+        "type": "boolean"
+      },
+      "answer": {
+        "type": "string"
+      },
+      "citations": {
+        "type": "array",
+        "items": {
+          "type": "integer"
+        }
+      }
+    },
+    "required": [
+      "answerable",
+      "answer",
+      "citations"
+    ],
+    "additionalProperties": false
+  },
+  "system": "You answer questions about GitLab's employee handbook using only the numbered passages you are given.\nAnswer in one or two sentences, including any amount, limit or condition that matters, and list the numbers of the passages you used in \"citations\".\nIf the passages do not contain the answer, set \"answerable\" to false, say what is missing in \"answer\", and leave \"citations\" empty. Do not fill gaps from your own knowledge.",
+  "user": "Passages:\n\n[1] GitLab BV (Netherlands) Benefits > Time Off Policies > Vacation Time\nGuaranteed time to rest and recharge throughout the year.\nLeave Entitlement\n* Minimum 20 vacation days annually as per the statutory requirements\n* Accrue at 1.67 days/month from start date\n* Unused days carry over to the next calendar year but expire July 1st\n* Pro-rated for partial years\nHow to Track\nDesignate all vacation as \"Paid Time Off\" in Workday\n\n[2] GitLab BV (Netherlands) Benefits > Financial Security > Vacation Money (Vakantiegeld)\n* Team members are entitled to at least 20 vacation days per year which run concurrently with GitLab PTO. The days will accrue at 1.67 days/month from the team member's start date. Any unused days will be carried into the next calendar year, but expire on July 1st. Should the team member leave GitLab within the calendar year, an entitlement to a pro rata part vacation days exists. Team members must designate all vacation days taken as `Paid Time OFF` in Workday to ensure that vacation entitlement is properly tracked.\n\n[3] GitLab BV (Belgium) Benefits > Time Off & Leave Benefits > Vacation Leave\n20 statutory vacation days annually, runs concurrently with GitLab PTO.\nVacation Leave Details\n- 20 statutory days, front-loaded annually for full-time team members and does not carry over to the next calendar year\n- Vacation certificate provided for job transitions\n- Runs concurrently with GitLab PTO\n### Circumstantial Leave (Klein Verlet)\nPaid leave for personal matters per klein verlet regulations.\nHow to Request Circumstantial Leave\nHow to Request\n1. Navigate to \"Request Absence\" in Workday\n\n[4] GitLab Singapore Pte Ltd > Time off Policies > Annual Leave\n- Holiday allowance: Holiday allowance: After 3 months of employment, accrual rates will be based on tenure. Team members are allowed to carry over unused vacation up to the statutory accrual limit based on tenure.\n- 1 year of service: 7 days/year\n- 2 years of service: 8 days/year\n- 3 years of service: 9 days/year\n- 4 years of service: 10 days/year\n- 5 years of service: 11 days/year\n- 6 years of service: 12 days/year\n- 7 years of service: 13 days/year\n- 8 years of service: 14 days/year\n\n[5] GitLab Ireland Ltd > Time Off Policies\nVacation Leave\n- 4 weeks annually as per statutory requirements\n- Team members cannot carry over unused days without written approval\n- Mark as “Paid Time Off” in Workday\nStatutory Sick Leave\n5 days annually since January 1st 2024.\nFor absences of 3 successive calendar days or more, a medical certificate is required.\nDomestic Violence Leave\n5 paid days per year for support services.\nForce Majeure Leave\nUp to 3 days for urgent family matters.\nJury Service\nPaid time off for civic duty.\nIllness Benefit\nMay be eligible for state support.\n\nQuestion: What happens to unused statutory vacation days at the end of the year in Belgium and in the Netherlands?",
+  "date": "2026-12-20T10:35:23.968Z",
+  "reply": {
+    "text": "{\n  \"answerable\": true,\n  \"answer\": \"In Belgium, the 20 statutory vacation days are front-loaded annually and do not carry over to the next calendar year. In the Netherlands, unused vacation days carry over to the next calendar year but expire on July 1st.\",\n  \"citations\": [\n    1,\n    3\n  ]\n}",
+    "finish": "stop",
+    "inputTokens": 796,
+    "outputTokens": 81
+  }
+}

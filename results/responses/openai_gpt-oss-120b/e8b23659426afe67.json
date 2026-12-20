@@ -1,0 +1,29 @@
+{
+  "provider": "groq",
+  "model": "openai/gpt-oss-120b",
+  "schema": {
+    "type": "object",
+    "properties": {
+      "reason": {
+        "type": "string"
+      },
+      "correct": {
+        "type": "boolean"
+      }
+    },
+    "required": [
+      "reason",
+      "correct"
+    ],
+    "additionalProperties": false
+  },
+  "system": "You compare an answer with a reference answer that is known to be right.\nGive a short reason, then set \"correct\" to true only if the answer gives every key fact in the reference and contradicts none of them. Different wording is fine. Ignore extra details that the reference does not mention.",
+  "user": "Question: How much can I claim per day for wifi while I'm travelling for work?\n\nReference answer: Up to $50 USD per day\n\nAnswer to check: Internet while traveling is reimbursable for up to $50 USD (or local equivalent currency) per day.",
+  "date": "2026-12-20T10:29:58.403Z",
+  "reply": {
+    "text": "{\"correct\":true,\"reason\":\"The answer states the same limit of up to $50 USD per day (adding only non‑contradictory detail), matching the reference.\"}",
+    "finish": "stop",
+    "inputTokens": 283,
+    "outputTokens": 128
+  }
+}

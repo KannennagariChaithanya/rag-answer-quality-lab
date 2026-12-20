@@ -1,0 +1,36 @@
+{
+  "provider": "gemini",
+  "model": "gemini-3.5-flash-lite",
+  "schema": {
+    "type": "object",
+    "properties": {
+      "answerable": {
+        "type": "boolean"
+      },
+      "answer": {
+        "type": "string"
+      },
+      "citations": {
+        "type": "array",
+        "items": {
+          "type": "integer"
+        }
+      }
+    },
+    "required": [
+      "answerable",
+      "answer",
+      "citations"
+    ],
+    "additionalProperties": false
+  },
+  "system": "You answer questions about GitLab's employee handbook using only the numbered passages you are given.\nAnswer in one or two sentences, including any amount, limit or condition that matters, and list the numbers of the passages you used in \"citations\".\nIf the passages do not contain the answer, set \"answerable\" to false, say what is missing in \"answer\", and leave \"citations\" empty. Do not fill gaps from your own knowledge.",
+  "user": "Passages:\n\n[1] GitLab BV (Belgium) Benefits > Time Off & Leave Benefits > Sick Leave\n30 days full salary continuation, runs concurrently with GitLab's global Sick Time policy.\nSick Leave Details\n- 30 days full salary continuation (regardless of seniority)\n- Runs concurrently with GitLab's global Sick Time policy\n- Designate as \"Out Sick\" in Workday\n- Consecutive illnesses within 8 weeks count as one period unless a medical certificate proves a new illness or accident (FPS Employment)\n\n[2] GitLab PTY Ltd. Benefits - New Zealand > Time Away & Leave Policies > Additional Leave Types\n- All team members who have been employed for six months are entitled to three days paid leave if a pregnancy ended by way of a miscarriage or still-birth in circumstances that give rise to an entitlement to bereavement leave under the Holidays Act 2003.\nFor more information related to this policy, please review the Employment New Zealand website.\nFamily Violence Leave\nAll team members who have been employed for a six month continuous period are entitled to 10 days of paid leave if they have been affected by family violence.\n\n[3] Time Off Types > Sick Time > Sick Time Eligibility and Coverage\n- GitLab’s Sick Time policy is administered *concurrently* with any statutory sick leave for which you may be eligible.\n- Each GitLab team member may use up to 25 paid sick days, available from their first day of work. Eligibility is calculated on a rolling 12-month period.\n- *What does a rolling 12-month period mean?* A rolling 12-month calendar refers to a period that always spans exactly 12 consecutive months, but continuously shifts forward as time passes, so the start and end dates move forward together while maintaining a constant 12-month window.\n\n[4] GitLab GK (Japan) Benefits > Time Off & Leave Policies\nAnnual/Vacation Leave\nOverview\nGuaranteed annual leave starting at 10 days after six months, increasing to maximum 20 days.\nKey Features\nLeave increases with tenure. Unused leave carries over up to two years.\nHow to Access\n1. Track: Monitor through Workday\n2. Request: Submit as \"Paid Time Off\" in Workday\nImportant Information\n- No payment for unused leave upon termination\nSick Leave\nOverview\nMultiple support layers including job protection and income replacement through Japan's Health Insurance Scheme.\nKey Features\n- First 25 working days administered under GitLab's Sick Time policy\n\n[5] GitLab BV (Netherlands) Benefits > Financial Security > Vacation Money (Vakantiegeld)\nNetherlands team members receive the customary vacation money payment each May, as defined by the government.\nKey Features\n* Paid annually in May\n* Amount determined by government regulations\n* Statutory Sick Leave\n* Team members who are unable to work due to illness are entitled to 70% of their salary for up to 104 weeks. This leave runs concurrently with GitLab's Sick Time Policy. Team members will receive 100% of their salary for the first 25 days of illness.\n\nQuestion: How many paid sick days does GitLab's own policy give everyone?",
+  "date": "2026-12-20T10:35:21.913Z",
+  "reply": {
+    "text": "{\n  \"answerable\": true,\n  \"answer\": \"Each GitLab team member may use up to 25 paid sick days, available from their first day of work, with eligibility calculated on a rolling 12-month period.\",\n  \"citations\": [\n    3\n  ]\n}",
+    "finish": "stop",
+    "inputTokens": 771,
+    "outputTokens": 65
+  }
+}

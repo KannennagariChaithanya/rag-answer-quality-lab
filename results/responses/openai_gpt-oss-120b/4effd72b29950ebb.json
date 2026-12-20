@@ -1,0 +1,45 @@
+{
+  "provider": "groq",
+  "model": "openai/gpt-oss-120b",
+  "schema": {
+    "type": "object",
+    "properties": {
+      "claims": {
+        "type": "array",
+        "items": {
+          "type": "object",
+          "properties": {
+            "claim": {
+              "type": "string"
+            },
+            "reason": {
+              "type": "string"
+            },
+            "supported": {
+              "type": "boolean"
+            }
+          },
+          "required": [
+            "claim",
+            "reason",
+            "supported"
+          ],
+          "additionalProperties": false
+        }
+      }
+    },
+    "required": [
+      "claims"
+    ],
+    "additionalProperties": false
+  },
+  "system": "You check whether an answer is supported by the passages it was written from.\nSplit the answer into separate factual claims, each understandable on its own. For each claim, give a short reason, then set \"supported\" to true only if the passages state it or it follows directly from them (simple arithmetic is fine).\nA claim is unsupported if the passages are about a different country, group of people or situation than the claim. Judge only against the passages, not your own knowledge.",
+  "user": "Passages:\n\n[1] GitLab BV (Belgium) Benefits > We've Got You Covered\n*Clear benefits, real support*\nGitLab's comprehensive benefits support you at every stage of life—with transparent information when you need it most.\n## Healthcare Benefits\n### Healthcare Allowance\nMonthly healthcare allowance of €70 providing flexibility to choose your own healthcare plan.\nHealthcare Allowance Details\nEligibility\n- All GitLab Belgium team members\n- Effective from hire date\n- Continues during sick leave or unpaid parental leave\nKey Features\n- €70 monthly gross allowance\n- Paid automatically via payroll (subject to taxation)\n- No documentation required\n\n[2] GitLab BV (Netherlands) Benefits > Health & Wellbeing > Medical Allowance\nFull-time Netherlands team members receive a EUR 150 gross monthly allowance to help cover healthcare costs.\nEligibility Requirements\n* Full-time employment status\n* Based in the Netherlands\nCoverage & Key Features\n* EUR 150 gross monthly payment via payroll\n* No documentation required\n* Continues during sick pay or unpaid parental leave\n* Prorated for mid-month starts/terminations\n* Subject to standard tax withholding\nImportant Details\n* You must still purchase your own basisverzekering (basic health insurance) as required by Dutch law\n\n[3] GitLab BV (Belgium) Benefits > Healthcare Benefits > Healthcare Allowance\n- Prorated for mid-month starts/terminations\nQuestions?\nContact total-rewards@gitlab.com\n## Financial Security\n### Mandatory Indexation\nWages automatically adjust by 2% to maintain purchasing power under Joint Industrial Committee 227 (JIC 227).\nIndexation Details\nBelgian team members fall under Joint Industrial Committee 227 (JIC 227). Wages automatically adjust by 2% when the smoothed health index reaches pivot numbers to maintain purchasing power. May be processed as part of Annual Compensation Review.\n\n[4] GitLab BV (Netherlands) Benefits > Health & Wellbeing > Medical Allowance\n* Not having health insurance can result in fines from the Sociale Verzekeringsbank\n### CZ Collective Healthcare Policy\nGitLab partners with CZ to offer discounted supplementary insurance rates through our collective policy.\nEligibility Requirements\n* All GitLab Netherlands team members\n* Can include dependents\nCoverage & Key Features\n* Discounted rates on supplementary insurance\n* Direct payment to CZ via bank account\n* Annual enrollment period (end of year)\n* Not obligatory - you can choose any approved provider\nHow to Enroll/Access\n\n[5] Contracts, Background Screenings, Probation Periods & PIAA (Proprietary Information and Assignment Agreement) > Netherlands Renewal Process\n- Be sure to write both the Start date and Birth date of the team member in the Month DD, YYYY format to prevent confusion.\n- Check whether the team member is currently paid the holiday allowance monthly. If yes, confirm with the team member whether we can update to yearly. If the team member agrees to update, ensure to update pay frequency. If no, confirm okay with Legal - Employment and ensure to add correct wording to this effect in new contract. To streamline the process all team members should receive the holiday allowance yearly.\n- Remove any wording regarding Probation Period if applicable.\n\nQuestion: Which country's team members get the bigger monthly healthcare allowance, Belgium or the Netherlands, and by how much?\n\nAnswer to check: Netherlands team members get the bigger monthly healthcare allowance, receiving EUR 150 gross compared to Belgium's EUR 70 gross, making it EUR 80 more per month.",
+  "date": "2026-12-20T10:25:24.109Z",
+  "reply": {
+    "text": "{\"claims\":[{\"claim\":\"Netherlands team members get the bigger monthly healthcare allowance\",\"reason\":\"Passage [2] states the Netherlands allowance is EUR 150 gross, while passage [1] states the Belgium allowance is €70 gross, so the Netherlands amount is larger\",\"supported\":true},{\"claim\":\"Netherlands monthly healthcare allowance is EUR 150 gross\",\"reason\":\"Passage [2] explicitly says \\\"Full-time Netherlands team members receive a EUR 150 gross monthly allowance\\\"\",\"supported\":true},{\"claim\":\"Belgium monthly healthcare allowance is EUR 70 gross\",\"reason\":\"Passage [1] states \\\"€70 monthly gross allowance\\\" for Belgium team members\",\"supported\":true},{\"claim\":\"The difference is EUR 80 per month\",\"reason\":\"Simple arithmetic: 150 - 70 = 80, based on the amounts given in passages [1] and [2]\",\"supported\":true}]}",
+    "finish": "stop",
+    "inputTokens": 1018,
+    "outputTokens": 480
+  }
+}

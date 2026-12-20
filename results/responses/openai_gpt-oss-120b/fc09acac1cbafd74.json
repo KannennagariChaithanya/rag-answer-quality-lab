@@ -1,0 +1,45 @@
+{
+  "provider": "groq",
+  "model": "openai/gpt-oss-120b",
+  "schema": {
+    "type": "object",
+    "properties": {
+      "claims": {
+        "type": "array",
+        "items": {
+          "type": "object",
+          "properties": {
+            "claim": {
+              "type": "string"
+            },
+            "reason": {
+              "type": "string"
+            },
+            "supported": {
+              "type": "boolean"
+            }
+          },
+          "required": [
+            "claim",
+            "reason",
+            "supported"
+          ],
+          "additionalProperties": false
+        }
+      }
+    },
+    "required": [
+      "claims"
+    ],
+    "additionalProperties": false
+  },
+  "system": "You check whether an answer is supported by the passages it was written from.\nSplit the answer into separate factual claims, each understandable on its own. For each claim, give a short reason, then set \"supported\" to true only if the passages state it or it follows directly from them (simple arithmetic is fine).\nA claim is unsupported if the passages are about a different country, group of people or situation than the claim. Judge only against the passages, not your own knowledge.",
+  "user": "Passages:\n\n[1] GitLab France S.A.S. > Growing Family Leaves > Maternity Leave\nEligibility Requirements\n- All pregnant team members\n- Coverage begins from hire date\n- Must submit leave request 30 days in advance\nLeave Entitlement\n- First or second child: 16 weeks (6 weeks before birth, 10 weeks after)\n- Third child: 26 weeks (8 weeks before birth, 18 weeks after)\n- Twins: 34 weeks (12 weeks before birth, 22 weeks after)\n- Triplets or more: 46 weeks (24 weeks before birth, 22 weeks after)\n- GitLab supplements social security benefits to provide 100% salary for first 16 weeks\n- Review eligibility for social security benefits\n\n[2] GitLab France S.A.S. > Growing Family Leaves > Paternity Leave\n4. Provide required documentation to leaves@gitlab.com\n### Additional Birth Leave (congé supplémentaire de naissance)\nEffective 1 July 2026 — Applies to children born or adopted on or after 1 January 2026. After exhausting their statutory Maternity, Paternity, or Adoption Leave, eligible team members may take Additional Birth Leave to continue caring for their new child.\nEligibility Requirements\n- All team members who have exhausted their statutory Maternity, Paternity, or Adoption Leave for a child born or adopted on or after 1 January 2026\n- No minimum length of service requirement\nLeave Entitlement\n\n[3] GitLab France S.A.S. > Health & Wellbeing > Life Insurance and Disability\n- Short-term and Long-term Disability protection\n- 100% employer-paid premiums\n- View complete plan details and policy documents\nHow to Enroll/Access\n- GitLab France S.A.S. team members can review statutory requirements for paid time off in relation to vacation.\n- GitLab France S.A.S. team members should be aware of their applicable leave categories and can review the requirements for logging time away from work and the suggested order for using leave balances. (*_internally accessible only_)\n\n[4] GitLab France S.A.S. > Growing Family Leaves > Maternity Leave\nHow to Apply\n1. Submit \"Parental Leave\" request in Workday at least 30 days before leave start date\n2. Review GitLab's Parental Leave policy\n3. Apply for social security benefits as applicable\n4. Provide required documentation to leaves@gitlab.com\n### Paternity Leave\nEligibility Requirements\n- All team members after birth of child\n- Includes births to spouse, common-law partner, or PACS partner\n- Must submit leave request 30 days in advance\nLeave Entilement\n- Total leave: 28 days (35 days for multiple births)\n\n[5] GitLab France S.A.S. > Health & Wellbeing > Supplementary Medical Insurance\nGitLab provides comprehensive supplementary medical insurance through AXA Health Insurance to enhance your healthcare coverage beyond the French social security system. This valuable coverage includes medical, vision, dental, and maternity benefits designed to support your health and wellness needs.\nEligibility Requirements\n- All GitLab France S.A.S. team members\n- Coverage begins from your hire date\n- Spouse and children eligible for dependent coverage\nCoverage & Key Features\n- 100% employer-paid coverage for team members\n- 66% employer contribution for dependent premiums\n- Comprehensive medical, vision, and dental coverage\n- Maternity and preventive care benefits\n\nQuestion: How long is maternity leave in France if I'm expecting triplets?\n\nAnswer to check: For triplets or more, the maternity leave entitlement is 46 weeks, consisting of 24 weeks before birth and 22 weeks after.",
+  "date": "2026-12-20T10:24:47.230Z",
+  "reply": {
+    "text": "{\"claims\":[{\"claim\":\"For triplets or more, the maternity leave entitlement is 46 weeks, consisting of 24 weeks before birth and 22 weeks after.\",\"reason\":\"Passage [1] states \\\"Triplets or more: 46 weeks (24 weeks before birth, 22 weeks after)\\\" which directly matches the claim.\",\"supported\":true}]}",
+    "finish": "stop",
+    "inputTokens": 1054,
+    "outputTokens": 234
+  }
+}

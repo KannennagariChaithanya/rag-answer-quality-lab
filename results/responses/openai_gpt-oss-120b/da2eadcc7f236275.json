@@ -1,0 +1,45 @@
+{
+  "provider": "groq",
+  "model": "openai/gpt-oss-120b",
+  "schema": {
+    "type": "object",
+    "properties": {
+      "claims": {
+        "type": "array",
+        "items": {
+          "type": "object",
+          "properties": {
+            "claim": {
+              "type": "string"
+            },
+            "reason": {
+              "type": "string"
+            },
+            "supported": {
+              "type": "boolean"
+            }
+          },
+          "required": [
+            "claim",
+            "reason",
+            "supported"
+          ],
+          "additionalProperties": false
+        }
+      }
+    },
+    "required": [
+      "claims"
+    ],
+    "additionalProperties": false
+  },
+  "system": "You check whether an answer is supported by the passages it was written from.\nSplit the answer into separate factual claims, each understandable on its own. For each claim, give a short reason, then set \"supported\" to true only if the passages state it or it follows directly from them (simple arithmetic is fine).\nA claim is unsupported if the passages are about a different country, group of people or situation than the claim. Judge only against the passages, not your own knowledge.",
+  "user": "Passages:\n\n[1] GitLab PTY Ltd. Benefits - New Zealand > Health & Wellbeing > Medical Coverage\n- Administration Resources for Total Rewards & Payroll\n## Financial Security\n### KiwiSaver (Pension)\nNew Zealand's retirement savings scheme designed to build your financial security, with GitLab contributing on top of your salary to support your long-term financial wellbeing.\nHow Your KiwiSaver Works\nGitLab's Contribution:\n- Rate: 3% of your base salary (paid on top of your salary)\n- Automatic enrollment: You're automatically enrolled but can opt out within first 56 days\nYour Contribution Options:\n\n[2] GitLab PTY Ltd. Benefits - New Zealand > Financial Security > KiwiSaver (Pension)\n- Rates: Choose 3%, 4%, 6%, 8%, or 10% of before-tax pay\n- Default: 3% if no rate selected\n- Deduction: Taken from your before-tax pay by GitLab\nOpting Out: If you wish to opt out of KiwiSaver, follow the process on IRD website within your first 56 days of employment.\n\n[3] GitLab PTY Ltd. Benefits - New Zealand > Financial Security > KiwiSaver (Pension)\nNote: Both employee and employer KiwiSaver contributions are calculated as a percentage of gross pay and shown on the payslip. However, ESCT (Employer Superannuation Contribution Tax) is applied to the employer contribution; that tax treatment can make the employer line look lower on the payslip or in the KiwiSaver transaction history.\n### Life Insurance Information\nGitLab does not plan at this time to offer Life Insurance benefits because New Zealanders can access government payments and services to help if they get ill, injured or have a disability.\nAvailable Support\n\n[4] GitLab PTY Ltd. Benefits - New Zealand > Financial Security > Life Insurance Information\nNew Zealanders can access government payments and services for illness, injury, or disability support.\nMany New Zealanders choose to access life insurance through their KiwiSaver provider or other personal arrangements.\n## Engineering-Specific Benefits\n### On-Call Support (Engineering Only)\nCompliance with New Zealand employment law for on-call work, including required compensation for public holiday work and overtime situations.\nOn-Call Support Key Details\n\n[5] GitLab LTD (UK) Benefits > Financial Security > Pension Scheme\nIf you decide to opt out of the scheme you can do this within one month of the enrollment date by following the instructions in the information from Scottish Widows. The Opt Out deadlines are:\n- You have four weeks from when the Scottish Widows welcome letter is dated.\n- If you do opt out by this date, any contributions that have already been taken from your pay will be returned to you and you’ll be treated as if you had never joined the pension scheme.\n\nQuestion: I'm in New Zealand and was signed up to KiwiSaver automatically. How long do I have to opt out?\n\nAnswer to check: You can opt out of the KiwiSaver scheme within your first 56 days of employment by following the process on the IRD website.",
+  "date": "2026-12-20T10:24:49.598Z",
+  "reply": {
+    "text": "{\"claims\":[{\"claim\":\"You can opt out of the KiwiSaver scheme within your first 56 days of employment by following the process on the IRD website.\",\"reason\":\"Passages [1] and [2] state that automatic enrollment can be opted out within the first 56 days and that the opt‑out process is done via the IRD website.\",\"supported\":true}]}",
+    "finish": "stop",
+    "inputTokens": 928,
+    "outputTokens": 295
+  }
+}

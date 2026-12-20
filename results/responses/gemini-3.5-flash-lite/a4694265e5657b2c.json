@@ -1,0 +1,36 @@
+{
+  "provider": "gemini",
+  "model": "gemini-3.5-flash-lite",
+  "schema": {
+    "type": "object",
+    "properties": {
+      "answerable": {
+        "type": "boolean"
+      },
+      "answer": {
+        "type": "string"
+      },
+      "citations": {
+        "type": "array",
+        "items": {
+          "type": "integer"
+        }
+      }
+    },
+    "required": [
+      "answerable",
+      "answer",
+      "citations"
+    ],
+    "additionalProperties": false
+  },
+  "system": "You answer questions about GitLab's employee handbook using only the numbered passages you are given.\nAnswer in one or two sentences, including any amount, limit or condition that matters, and list the numbers of the passages you used in \"citations\".\nIf the passages do not contain the answer, set \"answerable\" to false, say what is missing in \"answer\", and leave \"citations\" empty. Do not fill gaps from your own knowledge.",
+  "user": "Passages:\n\n[1] PTY LTD Benefits > Health & Wellbeing > Medical Coverage\n- Corporate Extras: Choose from 60%, 70%, 80%, or 90% coverage levels\n- No waiting periods for most extras services (GitLab employees benefit)\nPlan Flexibility:\n- Mix and match one hospital plan with one extras option\n- Customize coverage to suit your individual and family needs\n- Full plan details available through the GitLab BUPA portal\nCoverage Documents:\n- BUPA Hospital Plan Highlights\n- BUPA Extra Options Highlights\nEligibility & GitLab Financial Support\nWho's Covered:\n- All Australian team members (effective July 27, 2023)\n\n[2] GitLab Canada Corp > Quick Reference > Important Links\n- ManuLife Portal\n- Canada Life RRSP\n- GitLab PTO Handbook\n- GitLab Parental Leave Policy\n### New Team Member Checklist\n- [ ] Choose coverage level and email total-rewards@gitlab.com\n- [ ] Register for ManuLife when invitation arrives\n- [ ] Set up RRSP at mycanadalifeatwork.com\n- [ ] Designate beneficiaries for life insurance and RRSP\n- [ ] Download ManuLife mobile app\n- [ ] Review provincial leave entitlements\n\n[3] Global Travel and Expense Policy > 4. PROCEDURES > Mileage\n- Please include a reason for the trip in the description box.\n- Team Members cannot claim both mileage and Electric Vehicle charging fees.\n#### How Mileage Rates are Based\n- The mileage rate is based on your legal entity's mileage rates for the current year. These will be updated yearly for tax compliance.\n- However, for the following entities (due to limited visibility online), the default rate is set at $.50/mile… so please update the rate on your mileage if needed to match your local compliance laws: GitLab IT BV, GitLab Korea and GitLab Japan.\n\n[4] GitLab Canada Corp > Financial Security & Retirement > Registered Retirement Savings Plan (RRSP) > Important Notes\n- Contribution changes allowed anytime (1-2 payroll cycles to reflect)\n- You're responsible for tracking personal RRSP contribution limits\n- Bonus and Commission contributions: If you'd like to direct your bonus or commission payments to your RRSP, you can submit a request through Compass before payroll cutoff. Please note:\n- Ahead of company-wide bonus payouts, Payroll will notify enrolled RRSP team members that a bonus is approaching and will provide a deadline by which requests must be submitted.\n- Bonus and Commission contributions must be made in full — partial contributions are not permitted.\n\n[5] Global Travel and Expense Policy > 4. PROCEDURES > Meals: Company Provided while Traveling\n- Meals while traveling on Company business are reimbursable, up to $120 USD (or local equivalent currency) per day.\n- Each Team Member must submit their own receipts for reimbursement, so ensure to separate billing when going to meals with groups of Team Members. If this is not practicable to do due to the group size, then the most senior Team Member present should pay the bill and submit for reimbursement. Non compliant spend will be forwarded to the most senior person for approval in Navan.\n- To be used for team activities and food/beverages associated with travel on Company business. Refer to our Travel Handbook Page.\n\nQuestion: What is the most GitLab will match in a Canadian team member's RRSP each year?",
+  "date": "2026-12-20T10:33:26.604Z",
+  "reply": {
+    "text": "{\n  \"answerable\": false,\n  \"answer\": \"The provided passages do not contain information about whether GitLab matches contributions to a Canadian team member's RRSP or what the maximum match amount would be.\",\n  \"citations\": []\n}",
+    "finish": "stop",
+    "inputTokens": 807,
+    "outputTokens": 53
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "provider": "groq",
+  "model": "openai/gpt-oss-120b",
+  "schema": {
+    "type": "object",
+    "properties": {
+      "reason": {
+        "type": "string"
+      },
+      "correct": {
+        "type": "boolean"
+      }
+    },
+    "required": [
+      "reason",
+      "correct"
+    ],
+    "additionalProperties": false
+  },
+  "system": "You compare an answer with a reference answer that is known to be right.\nGive a short reason, then set \"correct\" to true only if the answer gives every key fact in the reference and contradicts none of them. Different wording is fine. Ignore extra details that the reference does not mention.",
+  "user": "Question: What's the nightly price limit for a hotel on a business trip?\n\nReference answer: $300 USD per night including tax, for a standard room\n\nAnswer to check: Hotel stays are reimbursable up to $300 USD (or equivalent local currency) inclusive of tax per night for standard rooms, with a 7 day booking lead time.",
+  "date": "2026-12-20T10:29:00.820Z",
+  "reply": {
+    "text": "{\"correct\":true,\"reason\":\"The answer states the limit is $300 USD per night, inclusive of tax, for standard rooms, matching all key facts from the reference and adds no contradictory information.\"}",
+    "finish": "stop",
+    "inputTokens": 299,
+    "outputTokens": 178
+  }
+}

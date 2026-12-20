@@ -1,0 +1,29 @@
+{
+  "provider": "groq",
+  "model": "openai/gpt-oss-120b",
+  "schema": {
+    "type": "object",
+    "properties": {
+      "reason": {
+        "type": "string"
+      },
+      "correct": {
+        "type": "boolean"
+      }
+    },
+    "required": [
+      "reason",
+      "correct"
+    ],
+    "additionalProperties": false
+  },
+  "system": "You compare an answer with a reference answer that is known to be right.\nGive a short reason, then set \"correct\" to true only if the answer gives every key fact in the reference and contradicts none of them. Different wording is fine. Ignore extra details that the reference does not mention.",
+  "user": "Question: Who has to approve a $4,000 Growth and Development request?\n\nReference answer: Your manager and a VP\n\nAnswer to check: A Growth and Development expense of $4,000 requires approval from your manager and the People Success team (or appropriate budget holder).",
+  "date": "2026-12-20T10:20:28.699Z",
+  "reply": {
+    "text": "{\"correct\":false,\"reason\":\"The answer includes manager approval but replaces the required VP with the People Success team/budget holder, which contradicts the reference that specifies a VP.\"}",
+    "finish": "stop",
+    "inputTokens": 284,
+    "outputTokens": 122
+  }
+}

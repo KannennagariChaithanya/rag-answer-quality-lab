@@ -1,0 +1,36 @@
+{
+  "provider": "gemini",
+  "model": "gemini-3.5-flash-lite",
+  "schema": {
+    "type": "object",
+    "properties": {
+      "answerable": {
+        "type": "boolean"
+      },
+      "answer": {
+        "type": "string"
+      },
+      "citations": {
+        "type": "array",
+        "items": {
+          "type": "integer"
+        }
+      }
+    },
+    "required": [
+      "answerable",
+      "answer",
+      "citations"
+    ],
+    "additionalProperties": false
+  },
+  "system": "You answer questions about GitLab's employee handbook from what you already know.\nAnswer in one or two sentences, including any amount, limit or condition that matters. Leave \"citations\" empty.\nIf you do not know the answer, set \"answerable\" to false rather than guessing.",
+  "user": "Question: Who has to approve a $4,000 Growth and Development request?",
+  "date": "2026-12-20T10:20:03.638Z",
+  "reply": {
+    "text": "{\n  \"answerable\": true,\n  \"answer\": \"A Growth and Development expense of $4,000 requires approval from your manager and the People Success team (or appropriate budget holder).\",\n  \"citations\": []\n}",
+    "finish": "stop",
+    "inputTokens": 79,
+    "outputTokens": 52
+  }
+}

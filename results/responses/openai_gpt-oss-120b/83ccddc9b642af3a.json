@@ -1,0 +1,29 @@
+{
+  "provider": "groq",
+  "model": "openai/gpt-oss-120b",
+  "schema": {
+    "type": "object",
+    "properties": {
+      "reason": {
+        "type": "string"
+      },
+      "correct": {
+        "type": "boolean"
+      }
+    },
+    "required": [
+      "reason",
+      "correct"
+    ],
+    "additionalProperties": false
+  },
+  "system": "You compare an answer with a reference answer that is known to be right.\nGive a short reason, then set \"correct\" to true only if the answer gives every key fact in the reference and contradicts none of them. Different wording is fine. Ignore extra details that the reference does not mention.",
+  "user": "Question: Who has to approve a $4,000 Growth and Development request?\n\nReference answer: Your manager and a VP\n\nAnswer to check: A Growth and Development request of $4,000 requires approval from both the manager and the VP, as requests between $1,000.01 and $10,000 fall into that approval tier.",
+  "date": "2026-12-20T10:19:20.220Z",
+  "reply": {
+    "text": "{\"correct\":true,\"reason\":\"The answer states that a $4,000 request needs approval from both the manager and the VP, which matches the reference’s key facts.\"}",
+    "finish": "stop",
+    "inputTokens": 298,
+    "outputTokens": 135
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "provider": "gemini",
+  "model": "gemini-3.5-flash-lite",
+  "schema": {
+    "type": "object",
+    "properties": {
+      "answerable": {
+        "type": "boolean"
+      },
+      "answer": {
+        "type": "string"
+      },
+      "citations": {
+        "type": "array",
+        "items": {
+          "type": "integer"
+        }
+      }
+    },
+    "required": [
+      "answerable",
+      "answer",
+      "citations"
+    ],
+    "additionalProperties": false
+  },
+  "system": "You answer questions about GitLab's employee handbook using only the numbered passages you are given.\nAnswer in one or two sentences, including any amount, limit or condition that matters, and list the numbers of the passages you used in \"citations\".\nIf the passages do not contain the answer, set \"answerable\" to false, say what is missing in \"answer\", and leave \"citations\" empty. Do not fill gaps from your own knowledge.",
+  "user": "Passages:\n\n[1] GitLab GK (Japan) Benefits > Time Off & Leave Policies\n- Additional paid time can be administered under:\n- Accrued vacation (optional)\n- 60% salary from Japan's government Health Insurance Scheme\n- Per GitLab's work rules, team members with less than 5 years of service are entitled to 3 months of job protected leave\nHow to Access\n1. Report: Mark \"Out Sick\" in Workday\n2. Extended Leave: For 5+ days, follow Communicating Illness-Related Leave process\n- Sick Leaves beyond 25 working days: Team members to apply here\nOther Protected Leave\nMenstrual Leave: Unpaid leave when menstruation significantly impacts work ability.\n\n[2] GitLab GK (Japan) Benefits > Time Off & Leave Policies\nCivil Rights Leave: Unpaid time for voting, jury service, and other civil duties.\n## Getting Started & Support\nQuestions & Support\nBenefits Questions: Contact Compass\nLeave Coordination: Work with your manager and People Operations. Use Workday for requests.\nGovernment Applications: Most benefits require direct government application. Total Rewards provides guidance.\nImportant Reminders\n- Many benefits managed through Japan's statutory systems\n- Keep records for reimbursement\n- Coordinate extended leave with your manager\n- Benefits may change with government policy updates\nWe've Got You Covered\n\n[3] GitLab GK (Japan) Benefits > Time Off & Leave Policies\nAnnual/Vacation Leave\nOverview\nGuaranteed annual leave starting at 10 days after six months, increasing to maximum 20 days.\nKey Features\nLeave increases with tenure. Unused leave carries over up to two years.\nHow to Access\n1. Track: Monitor through Workday\n2. Request: Submit as \"Paid Time Off\" in Workday\nImportant Information\n- No payment for unused leave upon termination\nSick Leave\nOverview\nMultiple support layers including job protection and income replacement through Japan's Health Insurance Scheme.\nKey Features\n- First 25 working days administered under GitLab's Sick Time policy\n\n[4] GitLab GK (Japan) Benefits > Family & Life Transition Support\n2. Apply: Submit allowance application\n3. Coordinate: Arrange role coverage\nImportant Information\n- May coordinate with GitLab Parental Leave if eligible\nAdditional Family Support\nChild Nursing Care Leave: Up to 5 days (1 child) or 10 days (2+ children). Runs with GitLab PTO.\nFamily Care Leave: Up to 10 days annually for sick/injured family members. Runs with GitLab PTO.\nNursing Care Leave: Up to 93 days for family member nursing care, with potential government allowance.\n\n[5] GitLab Canada Corp > Managing Life Changes\nAdding Dependents\nLife Events: If you experience a qualifying life event, you have 31 days from the date of the event to request updates to your benefits coverage. Qualifying life events may include marriage, the birth or adoption of a child, or a change in a dependent's eligibility.\nTo review your options and request a change, please contact the Total Rewards team within the 31-day window.\n\nQuestion: How many days of marriage leave do team members in Japan get?",
+  "date": "2026-12-20T10:24:53.459Z",
+  "reply": {
+    "text": "{\n  \"answerable\": false,\n  \"answer\": \"The provided passages do not contain information about marriage leave for team members in Japan.\",\n  \"citations\": []\n}",
+    "finish": "stop",
+    "inputTokens": 763,
+    "outputTokens": 39
+  }
+}

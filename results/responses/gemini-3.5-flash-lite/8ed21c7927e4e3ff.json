@@ -1,0 +1,36 @@
+{
+  "provider": "gemini",
+  "model": "gemini-3.5-flash-lite",
+  "schema": {
+    "type": "object",
+    "properties": {
+      "answerable": {
+        "type": "boolean"
+      },
+      "answer": {
+        "type": "string"
+      },
+      "citations": {
+        "type": "array",
+        "items": {
+          "type": "integer"
+        }
+      }
+    },
+    "required": [
+      "answerable",
+      "answer",
+      "citations"
+    ],
+    "additionalProperties": false
+  },
+  "system": "You answer questions about GitLab's employee handbook using only the numbered passages you are given.\nAnswer in one or two sentences, including any amount, limit or condition that matters, and list the numbers of the passages you used in \"citations\".\nIf the passages do not contain the answer, set \"answerable\" to false, say what is missing in \"answer\", and leave \"citations\" empty. Do not fill gaps from your own knowledge.",
+  "user": "Passages:\n\n[1] Individual Use Software > Individual Use Software Overview\nIndividual use software is characterized as software essential for executing job responsibilities and that is distinct from the existing tools and platforms already owned or accessible to your team.\nAn individual's annual expenditure on Individual Use software should not surpass $5,000. Should the cost of your software exceed this threshold, or if multiple people on your team need access, please follow the Procurement process for submitting a new purchase request. Note that all software purchases charged to either personal or corporate credit cards will be DENIED for reimbursement. You must follow the process below to cover your software purchases, which will be paid via Navan virtual card once all necessary approvals are obtained and documented.\n\n[2] Individual Use Software > What Happens When I Request Individual Use Software?\n- After you have purchased your software with the virtual credit card, please forward a copy of your receipt to ap@gitlab.com as confirmation if there are no other contracts or backup documents.\n*If you have any questions, please reach out to the Procurement team via the #Procurement Slack channel.*\n\n[3] Individual Use Software > I Need Individual Use Software- Where Do I Start?\n- Note that commonly requested Individual Use Software is documented within the Pre-Approved Individual Use Software and Freeware listing and is subject to expedited Security approval. This should be requested using the above-linked Google form.\nPlease consider whether one of our existing vendors may be able to service your needs before pursuing the usage of a new vendor. Where possible it is preferable to add users to existing agreements that have already been screened and approved as this can save GitLab money, decrease GitLab's threat landscape, and expedite access to the tools you need.\n\n[4] Individual Use Software > What Happens When I Request Individual Use Software?\n- Upon receipt, the Procurement team will open a GitLab Issue based on your responses and will route for the necessary approvals, including your manager, Security, and Privacy. Once the Issue is opened, please attach any relevant contracts, backups, or documents.\n- Reviews may take several weeks, depending on the level of risk involved with your software of choice, the depth of review needed, and vendor responsiveness.\n- Once all necessary parties have approved your software request, the Procurement team will issue you a virtual one-time use credit card via email to purchase the approved software license at the approved price.\n\n[5] Growth and Development Fund > Types of Growth and Development reimbursements > Programming books\nBooks related to programming, software development, and technical skills that support career development at GitLab can be reimbursed through the G&D Fund.\n### Coaching\nGitLab is currently contracted with SoundingBoard Coaching and we have a direct relationship with the vendor.\nCoaching through the G&D Fund is available to team members at the Manager level and above.\nIf you are seeking coaching, we strongly encourage you to use SoundingBoard Coaching. Because GitLab has a direct relationship with SoundingBoard, you will not need to put the cost on your personal credit card. The charge can be routed directly to the appropriate cost center.\n\nQuestion: How much software can I buy on my own credit card before I need approval?",
+  "date": "2026-12-20T10:35:23.892Z",
+  "reply": {
+    "text": "{\n  \"answerable\": true,\n  \"answer\": \"All software purchases charged to either personal or corporate credit cards will be denied for reimbursement.\",\n  \"citations\": [\n    1\n  ]\n}",
+    "finish": "stop",
+    "inputTokens": 754,
+    "outputTokens": 46
+  }
+}

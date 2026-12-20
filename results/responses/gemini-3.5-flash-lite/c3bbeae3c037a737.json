@@ -1,0 +1,36 @@
+{
+  "provider": "gemini",
+  "model": "gemini-3.5-flash-lite",
+  "schema": {
+    "type": "object",
+    "properties": {
+      "answerable": {
+        "type": "boolean"
+      },
+      "answer": {
+        "type": "string"
+      },
+      "citations": {
+        "type": "array",
+        "items": {
+          "type": "integer"
+        }
+      }
+    },
+    "required": [
+      "answerable",
+      "answer",
+      "citations"
+    ],
+    "additionalProperties": false
+  },
+  "system": "You answer questions about GitLab's employee handbook from what you already know.\nAnswer in one or two sentences, including any amount, limit or condition that matters. Leave \"citations\" empty.\nIf you do not know the answer, set \"answerable\" to false rather than guessing.",
+  "user": "Question: My country's full allowance is 12 public holidays. I joined with 146 days left in the year. How many public holidays do I get this year?",
+  "date": "2026-12-20T10:26:29.530Z",
+  "reply": {
+    "text": "{\n  \"answerable\": true,\n  \"answer\": \"Team members receive a pro-rated amount of public holidays based on the number of days remaining in the year when they join, calculated as the fraction of days left divided by 365, multiplied by the country's full allowance.\",\n  \"citations\": []\n}",
+    "finish": "stop",
+    "inputTokens": 99,
+    "outputTokens": 71
+  }
+}

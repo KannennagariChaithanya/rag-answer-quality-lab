@@ -1,0 +1,29 @@
+{
+  "provider": "groq",
+  "model": "openai/gpt-oss-120b",
+  "schema": {
+    "type": "object",
+    "properties": {
+      "reason": {
+        "type": "string"
+      },
+      "correct": {
+        "type": "boolean"
+      }
+    },
+    "required": [
+      "reason",
+      "correct"
+    ],
+    "additionalProperties": false
+  },
+  "system": "You compare an answer with a reference answer that is known to be right.\nGive a short reason, then set \"correct\" to true only if the answer gives every key fact in the reference and contradicts none of them. Different wording is fine. Ignore extra details that the reference does not mention.",
+  "user": "Question: How do GitLab's retirement contributions compare between Australia and New Zealand?\n\nReference answer: Australia 12% of total salary (superannuation); New Zealand 3% of base salary (KiwiSaver)\n\nAnswer to check: In Australia, GitLab contributes 12% of the total salary to superannuation (effective July 1, 2025), while in New Zealand, GitLab contributes 3% of the base salary to KiwiSaver.",
+  "date": "2026-12-20T10:21:45.751Z",
+  "reply": {
+    "text": "{\"correct\":true,\"reason\":\"The answer states the same percentages and salary bases as the reference (12% of total salary in Australia, 3% of base salary in New Zealand) and adds no contradictory information.\"}",
+    "finish": "stop",
+    "inputTokens": 323,
+    "outputTokens": 175
+  }
+}

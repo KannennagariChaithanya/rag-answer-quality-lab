@@ -1,0 +1,36 @@
+{
+  "provider": "gemini",
+  "model": "gemini-3.5-flash-lite",
+  "schema": {
+    "type": "object",
+    "properties": {
+      "answerable": {
+        "type": "boolean"
+      },
+      "answer": {
+        "type": "string"
+      },
+      "citations": {
+        "type": "array",
+        "items": {
+          "type": "integer"
+        }
+      }
+    },
+    "required": [
+      "answerable",
+      "answer",
+      "citations"
+    ],
+    "additionalProperties": false
+  },
+  "system": "You answer questions about GitLab's employee handbook using only the numbered passages you are given.\nAnswer in one or two sentences, including any amount, limit or condition that matters, and list the numbers of the passages you used in \"citations\".\nIf the passages do not contain the answer, set \"answerable\" to false, say what is missing in \"answer\", and leave \"citations\" empty. Do not fill gaps from your own knowledge.",
+  "user": "Passages:\n\n[1] Global Travel and Expense Policy > 4. PROCEDURES > Car Rental > Additional Car Rental Guidelines\n- Physical Damage - Collision Damage Waiver\n- Purchase the Collision Damage Waiver or Physical Damage Coverage offered by the rental agency when traveling outside the US and Canada.\nIn the event of an accident resulting in damage to the rental car, the Non-US rental agency will charge the credit card used to make the reservation with an estimated amount of repair costs if insurance is not purchased. If this happens, GitLab does not purchase Foreign Corporate Hired Auto Physical Damage Coverage to reimburse for damages.\nExpense Type / Navan Policy Category: Rental cars\n\n[2] Global Travel and Expense Policy > 4. PROCEDURES > Car Rental > Additional Car Rental Guidelines\nDo Not purchase the Collision Damage Waiver offered at the rental counter. GitLab purchases coverage for damage to rented vehicles. If travel to Mexico is required, purchase the liability insurance for Mexico offered at the rental counter. You should verify that the rental agreement clearly states that the vehicle may be driven into Mexico and liability coverage will apply.\nCountries other than the US and Canada:\n- Third Party Liability\n- Purchase the liability insurance offered at the rental counter when traveling outside the US and Canada. Automobile Bodily Injury and Property Damage Liability insurance are required by law in almost every country. Please verify this coverage is included with the rental agreement.\n\n[3] Global Travel and Expense Policy > 4. PROCEDURES > Car Rental > Additional Car Rental Guidelines\nPurchase the liability offered at the rental counter if there are Non-US Team Members renting autos in the US or Canada. While workers' compensation would protect an injured US Team Member, other passengers may have the right to sue. To ensure that GitLab has protection when a Non-US Team Member invites another person into the car we recommend the purchase of this insurance when offered at the rental counter.\nB. Physical Damage - Collision Damage Waiver\n\n[4] Sponsored Travel > Booking Sponsored Travel > Meals and Incidental Expenses (M&IE)\nRates can be found on the U.S. Department of State M&IE Rates web page.\n### Flights and Transportation (Uber or Car Rental)\nPlanning flights far in advance can help you get cheaper fares when booking. For example, you can set alerts when there is a significant drop in price for your travel destination.\n- Google Flights - Great for comparing flights\n- Kayak - Great for comparing car rentals\n\n[5] Global Travel and Expense Policy > 4. PROCEDURES > Travel (Other) > Travel Dates - Days before and after\nThe company will cover all work-related travel expenses. This includes lodging and meals during the part of the trip that is work-related. Depending on the distance of your travel, it can also include one day before and one day after the work related business. For example, if you are attending a 3 day conference in a jet lag-inducing location, the company will cover your lodging and meals those 3 days as well as one day before and one day after.\n\nQuestion: I'm hiring a car on a work trip to Germany. Should I pay for the damage cover at the desk?",
+  "date": "2026-12-20T10:35:13.201Z",
+  "reply": {
+    "text": "{\n  \"answerable\": true,\n  \"answer\": \"When traveling outside the US and Canada, you must purchase the Collision Damage Waiver or Physical Damage Coverage offered by the rental agency.\",\n  \"citations\": [1]\n}",
+    "finish": "stop",
+    "inputTokens": 746,
+    "outputTokens": 50
+  }
+}

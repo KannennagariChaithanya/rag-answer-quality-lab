@@ -1,0 +1,36 @@
+{
+  "provider": "gemini",
+  "model": "gemini-3.5-flash-lite",
+  "schema": {
+    "type": "object",
+    "properties": {
+      "answerable": {
+        "type": "boolean"
+      },
+      "answer": {
+        "type": "string"
+      },
+      "citations": {
+        "type": "array",
+        "items": {
+          "type": "integer"
+        }
+      }
+    },
+    "required": [
+      "answerable",
+      "answer",
+      "citations"
+    ],
+    "additionalProperties": false
+  },
+  "system": "You answer questions about GitLab's employee handbook using only the numbered passages you are given.\nAnswer in one or two sentences, including any amount, limit or condition that matters, and list the numbers of the passages you used in \"citations\".\nIf the passages do not contain the answer, set \"answerable\" to false, say what is missing in \"answer\", and leave \"citations\" empty. Do not fill gaps from your own knowledge.",
+  "user": "Passages:\n\n[1] Global Travel and Expense Policy > 4. PROCEDURES > 4.1 NON-TRAVEL RELATED EXPENSES > Co-Working Space - Monthly\n- Coworking space is reimbursable for monthly space and one-off days during business travel. Pre-Approval is needed prior to submitting claims.\n- $700.00 Limit per month.\n- The space should be located within a commutable distance (+-50km) of the Team Member's primary residence in their country of employment, with exception to One-off days (day passes) if the Team Member is traveling for business. This is for tax reasons.\n\n[2] Global Travel and Expense Policy > 4. PROCEDURES > 4.1 NON-TRAVEL RELATED EXPENSES > Co-Working Space - Monthly\n- GL Code COGS: 5076 - Coworking Space COGS\n#### Co-Working Space - Daily Office Pass\n- Up to 5 One-off Days in a calendar month related to co-working space do not require Manager or Finance approval.\n- $100.00 Limit per day\n- All other Applicable Rules are the same as monthly above.\n- Expense Type / Navan Policy Category: Co-working Space - Daily Office Pass\n- GL Code NON-COGS: 6076 - Coworking Space\n\n[3] Time Off Types > Caregiver Sick Time > Caregiver Sick Time Eligibility and Coverage\n- Each GitLab team member may use up to 25 paid caregiver sick days, available from their first day of work. Eligibility is calculated on a rolling 12-month period.\n- *What does a rolling 12-month period mean?* A rolling 12-month calendar refers to a period that always spans exactly 12 consecutive months, but continuously shifts forward as time passes, so the start and end dates move forward together while maintaining a constant 12-month window.\n\n[4] Time Off Types > Sick Time > Sick Time Eligibility and Coverage\n- GitLab’s Sick Time policy is administered *concurrently* with any statutory sick leave for which you may be eligible.\n- Each GitLab team member may use up to 25 paid sick days, available from their first day of work. Eligibility is calculated on a rolling 12-month period.\n- *What does a rolling 12-month period mean?* A rolling 12-month calendar refers to a period that always spans exactly 12 consecutive months, but continuously shifts forward as time passes, so the start and end dates move forward together while maintaining a constant 12-month window.\n\n[5] Time Away Philosophy > Workday: Single Source of Truth for Absence > Overview\nIt’s expected that you provide your manager and team members who may expect to work with you with as much advance notice as possible about your planned time off. When requesting paid time off, provide at least twice as many days of advance notice as the duration of your planned absence. For example, a 3-day absence requires at least 6 business days of advance notice.\nFor Workday questions, please use the Compass portal.\n\nQuestion: How many one-off coworking day passes can I use in a month without asking my manager?",
+  "date": "2026-12-20T10:34:01.627Z",
+  "reply": {
+    "text": "{\n  \"answerable\": true,\n  \"answer\": \"You can use up to 5 one-off days in a calendar month for a co-working space without requiring Manager or Finance approval.\",\n  \"citations\": [2]\n}",
+    "finish": "stop",
+    "inputTokens": 785,
+    "outputTokens": 53
+  }
+}

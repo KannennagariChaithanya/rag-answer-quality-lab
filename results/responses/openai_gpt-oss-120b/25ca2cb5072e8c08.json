@@ -1,0 +1,29 @@
+{
+  "provider": "groq",
+  "model": "openai/gpt-oss-120b",
+  "schema": {
+    "type": "object",
+    "properties": {
+      "reason": {
+        "type": "string"
+      },
+      "correct": {
+        "type": "boolean"
+      }
+    },
+    "required": [
+      "reason",
+      "correct"
+    ],
+    "additionalProperties": false
+  },
+  "system": "You compare an answer with a reference answer that is known to be right.\nGive a short reason, then set \"correct\" to true only if the answer gives every key fact in the reference and contradicts none of them. Different wording is fine. Ignore extra details that the reference does not mention.",
+  "user": "Question: How much does GitLab pay towards healthcare costs each month for full-time team members in the Netherlands?\n\nReference answer: EUR 150 gross per month\n\nAnswer to check: Full-time team members based in the Netherlands receive a EUR 150 gross monthly allowance to help cover healthcare costs.",
+  "date": "2026-12-20T10:26:25.074Z",
+  "reply": {
+    "text": "{\"correct\":true,\"reason\":\"The answer states a EUR 150 gross monthly allowance for healthcare costs, which matches the reference's EUR 150 gross per month and contains no contradictions.\"}",
+    "finish": "stop",
+    "inputTokens": 287,
+    "outputTokens": 118
+  }
+}

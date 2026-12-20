@@ -1,0 +1,29 @@
+{
+  "provider": "groq",
+  "model": "openai/gpt-oss-120b",
+  "schema": {
+    "type": "object",
+    "properties": {
+      "reason": {
+        "type": "string"
+      },
+      "correct": {
+        "type": "boolean"
+      }
+    },
+    "required": [
+      "reason",
+      "correct"
+    ],
+    "additionalProperties": false
+  },
+  "system": "You compare an answer with a reference answer that is known to be right.\nGive a short reason, then set \"correct\" to true only if the answer gives every key fact in the reference and contradicts none of them. Different wording is fine. Ignore extra details that the reference does not mention.",
+  "user": "Question: What is the limit for expensing my home internet bill?\n\nReference answer: $100; anything above is not reimbursed\n\nAnswer to check: GitLab does not reimburse employees for home internet bills, as it is considered a personal expense.",
+  "date": "2026-12-20T10:28:44.262Z",
+  "reply": {
+    "text": "{\"correct\":false,\"reason\":\"The answer contradicts the reference; the reference states a $100 reimbursement limit, whereas the answer claims no reimbursement at all.\"}",
+    "finish": "stop",
+    "inputTokens": 279,
+    "outputTokens": 155
+  }
+}

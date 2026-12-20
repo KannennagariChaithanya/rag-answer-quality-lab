@@ -1,0 +1,29 @@
+{
+  "provider": "groq",
+  "model": "openai/gpt-oss-120b",
+  "schema": {
+    "type": "object",
+    "properties": {
+      "reason": {
+        "type": "string"
+      },
+      "correct": {
+        "type": "boolean"
+      }
+    },
+    "required": [
+      "reason",
+      "correct"
+    ],
+    "additionalProperties": false
+  },
+  "system": "You compare an answer with a reference answer that is known to be right.\nGive a short reason, then set \"correct\" to true only if the answer gives every key fact in the reference and contradicts none of them. Different wording is fine. Ignore extra details that the reference does not mention.",
+  "user": "Question: How many days of maternity leave do team members in Korea get for twins?\n\nReference answer: 120 calendar days\n\nAnswer to check: Team members in Korea are eligible for 120 days of maternity leave when giving birth to twins.",
+  "date": "2026-12-20T10:28:04.244Z",
+  "reply": {
+    "text": "{\"correct\":true,\"reason\":\"The answer states 120 days of maternity leave for twins, matching the reference's 120 calendar days and contains no contradictions.\"}",
+    "finish": "stop",
+    "inputTokens": 277,
+    "outputTokens": 121
+  }
+}

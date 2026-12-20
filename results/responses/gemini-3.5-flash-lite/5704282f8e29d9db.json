@@ -1,0 +1,36 @@
+{
+  "provider": "gemini",
+  "model": "gemini-3.5-flash-lite",
+  "schema": {
+    "type": "object",
+    "properties": {
+      "answerable": {
+        "type": "boolean"
+      },
+      "answer": {
+        "type": "string"
+      },
+      "citations": {
+        "type": "array",
+        "items": {
+          "type": "integer"
+        }
+      }
+    },
+    "required": [
+      "answerable",
+      "answer",
+      "citations"
+    ],
+    "additionalProperties": false
+  },
+  "system": "You answer questions about GitLab's employee handbook using only the numbered passages you are given.\nAnswer in one or two sentences, including any amount, limit or condition that matters, and list the numbers of the passages you used in \"citations\".\nIf the passages do not contain the answer, set \"answerable\" to false, say what is missing in \"answer\", and leave \"citations\" empty. Do not fill gaps from your own knowledge.",
+  "user": "Passages:\n\n[1] Incentives at GitLab > Compensation for Acting and Interim Roles > Examples of the Interim Bonus Calculations below\n* Senior Engineer has a base salary of $125,000. She has taken on the interim role of Engineering Mgr for 3 months (Jan-March) which is a total of 90 days. The bonus for this interim role would be `($125,000/365) x .10 x 90 = $3,082.19`\n\n[2] Incentives at GitLab > Compensation for Acting and Interim Roles > Calculation of Interim Bonus\nThe formula for the bonus recognizes the length of time that the team member is playing the interim role. Payment of the one time bonus would occur at the completion of the interim role. The bonus would be calculated using the following formula:\nThe greater value of the standard discretionary bonus amount ($1,000 at the current exchange rate) OR the following calculation:\nFor team members on a base salary compensation plan, your bonus will be an additional 10% of your salary for the duration of the interim role period. The calculation is as follows:\n\n[3] Incentives at GitLab > Compensation for Acting and Interim Roles > Examples of the Interim Bonus Calculations below\n* Finance Business Partner has a base salary of $100,000. He has taken on an interim role covering multiple teams while his coworker is on leave for 4.5 weeks which is a total of 31 days. The bonus for this interim role would be `($100,000/365) x .10 x 31 = $849.32` so we would round up for this bonus and process as a discretionary award.\n\n[4] Incentives at GitLab > Compensation for Acting and Interim Roles > Calculation of Interim Bonus\n* `(Annual Base Salary in Local Currency/365) x .10 (10%) x # of Calendar Days in the Interim Role`\nFor team members on an OTE (On Target Earnings) compensation plan in Go-to-Market roles, interim compensation will generally be based on results achieved by the interim team in the interim period:\n* Interim leaders will dotted-line manage the new team, meaning they will not assume direct management of the team in Workday, but will instead act as a temporary leader. As such, quotas will not change during the interim period.\n* When interim managing a lateral team:\n\n[5] Incentives at GitLab > Compensation for Acting and Interim Roles > Calculation of Interim Bonus\n* All people managers in GTM roles are candidates for interim management assignments, outside of members of the CRO or CMO leadership teams, i.e. direct reports of the CRO or CMO\n* Total bonus payments for GTM team members in an interim management role shall not exceed $50,000 USD for a single interim leadership assignment\nThe interim bonus should be calculated based on the team member's salary during the interim period, not the salary after the interim period. If your compensation changes during the interim period (for example, relocation, country conversion, etc.), we will calculate the interim bonus based on the pay rate of each calendar day.\n\nQuestion: I'm on a $73,000 base salary and covered an interim manager role for 100 calendar days. What bonus should I expect?",
+  "date": "2026-12-20T10:33:33.360Z",
+  "reply": {
+    "text": "{\n  \"answerable\": true,\n  \"answer\": \"Your interim bonus would be calculated as ($73,000/365) x .10 x 100, which equals $2,000.00.\",\n  \"citations\": [\n    2,\n    4\n  ]\n}",
+    "finish": "stop",
+    "inputTokens": 809,
+    "outputTokens": 74
+  }
+}

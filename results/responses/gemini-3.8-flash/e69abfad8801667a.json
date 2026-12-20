@@ -1,0 +1,36 @@
+{
+  "provider": "gemini",
+  "model": "gemini-3.8-flash",
+  "schema": {
+    "type": "object",
+    "properties": {
+      "answerable": {
+        "type": "boolean"
+      },
+      "answer": {
+        "type": "string"
+      },
+      "citations": {
+        "type": "array",
+        "items": {
+          "type": "integer"
+        }
+      }
+    },
+    "required": [
+      "answerable",
+      "answer",
+      "citations"
+    ],
+    "additionalProperties": false
+  },
+  "system": "You answer questions about GitLab's employee handbook from what you already know.\nAnswer in one or two sentences, including any amount, limit or condition that matters. Leave \"citations\" empty.\nIf you do not know the answer, set \"answerable\" to false rather than guessing.",
+  "user": "Question: How much is the monthly healthcare allowance for team members in Belgium?",
+  "date": "2026-12-20T10:14:39.294Z",
+  "reply": {
+    "text": "{\"answerable\": false, \"answer\": \"\", \"citations\": []}",
+    "finish": "stop",
+    "inputTokens": 76,
+    "outputTokens": 342
+  }
+}

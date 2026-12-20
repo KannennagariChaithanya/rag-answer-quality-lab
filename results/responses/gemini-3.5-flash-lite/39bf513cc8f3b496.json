@@ -1,0 +1,36 @@
+{
+  "provider": "gemini",
+  "model": "gemini-3.5-flash-lite",
+  "schema": {
+    "type": "object",
+    "properties": {
+      "answerable": {
+        "type": "boolean"
+      },
+      "answer": {
+        "type": "string"
+      },
+      "citations": {
+        "type": "array",
+        "items": {
+          "type": "integer"
+        }
+      }
+    },
+    "required": [
+      "answerable",
+      "answer",
+      "citations"
+    ],
+    "additionalProperties": false
+  },
+  "system": "You answer questions about GitLab's employee handbook from what you already know.\nAnswer in one or two sentences, including any amount, limit or condition that matters. Leave \"citations\" empty.\nIf you do not know the answer, set \"answerable\" to false rather than guessing.",
+  "user": "Question: I'm going to a conference through the Growth and Development fund. Does the fund pay for my hotel, and what is the nightly limit?",
+  "date": "2026-12-20T10:20:05.391Z",
+  "reply": {
+    "text": "{\n  \"answerable\": true,\n  \"answer\": \"The Growth and Development fund does cover hotel accommodations for conferences, but there is no specific nightly limit mentioned in the policy.\",\n  \"citations\": []\n}",
+    "finish": "stop",
+    "inputTokens": 92,
+    "outputTokens": 48
+  }
+}

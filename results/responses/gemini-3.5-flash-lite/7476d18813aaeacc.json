@@ -1,0 +1,36 @@
+{
+  "provider": "gemini",
+  "model": "gemini-3.5-flash-lite",
+  "schema": {
+    "type": "object",
+    "properties": {
+      "answerable": {
+        "type": "boolean"
+      },
+      "answer": {
+        "type": "string"
+      },
+      "citations": {
+        "type": "array",
+        "items": {
+          "type": "integer"
+        }
+      }
+    },
+    "required": [
+      "answerable",
+      "answer",
+      "citations"
+    ],
+    "additionalProperties": false
+  },
+  "system": "You answer questions about GitLab's employee handbook using only the numbered passages you are given.\nAnswer in one or two sentences, including any amount, limit or condition that matters, and list the numbers of the passages you used in \"citations\".\nIf the passages do not contain the answer, set \"answerable\" to false, say what is missing in \"answer\", and leave \"citations\" empty. Do not fill gaps from your own knowledge.",
+  "user": "Passages:\n\n[1] GitLab BV (Netherlands) Benefits > Health & Wellbeing > Medical Allowance\nFull-time Netherlands team members receive a EUR 150 gross monthly allowance to help cover healthcare costs.\nEligibility Requirements\n* Full-time employment status\n* Based in the Netherlands\nCoverage & Key Features\n* EUR 150 gross monthly payment via payroll\n* No documentation required\n* Continues during sick pay or unpaid parental leave\n* Prorated for mid-month starts/terminations\n* Subject to standard tax withholding\nImportant Details\n* You must still purchase your own basisverzekering (basic health insurance) as required by Dutch law\n\n[2] GitLab LTD (UK) Benefits > Health & Wellbeing > AXA PPP Medical Insurance\nPlease allow 7-10 working days for confirmation from AXA PPP. Team members who join the plan prior to the 24th of the month will have the BIK and deductions reported in full for that month, team members who join after the 24th of the will see deductions and BIK reporting begin the following month.\nImportant Dates & Benefit Taxability\n- Enrollment deadline: 24th of each month for coverage starting the following month\n- This is a taxable benefit—you'll pay Benefits in Kind (BIK) tax on the coverage value\nMedical Premiums and Benefit In Kind Reporting\n\n[3] GitLab BV (Netherlands) Benefits > Health & Wellbeing > CZ Collective Healthcare Policy\n* Review enrollment instructions in the Netherlands CZ Collective Policy document\n* Visit the GitLab CZ page\n* Contact CZ directly at 088 555 7777 for questions\nImportant Dates\n* Team members can enroll in the plans during the enrollment period at the end of each year\n* Team members must cancel their old insurance before January 1 and enroll in new insurance before February 1. The coverage will be retroactive to January 1\n* For more details, review the Changing Health Insurance page on the Netherlands Government Website\n\n[4] Global Travel and Expense Policy > Approved WFH Equipment List > Internet\n- Monthly service charges for the internet are reimbursable, but GitLab will not reimburse for any initial setup, equipment, change fees, or monthly insurance charges.\n- Please expense internet costs monthly, reflecting current charges only (even if you pay by a different cadence).\n- For Team Members in the Netherlands:\n- If you have not already completed the form as part of onboarding with our Netherlands payroll provider, fill in and sign the Regeling Internet Thuis form and send it to the HRSavvy team at payroll@savvy-group.eu. Please do not expense your Internet costs via Navan - these will be rejected.\n\n[5] PTY LTD Benefits > Time Away & Leave Policies > Parental Leave\n- the amount of any deductions made from each payment.\nPay slips for Parental Leave payments:\n- Team members who get Australian Government Parental Leave Pay have to be given a pay slip for each payment. The pay slip must specify that the payments are Parental Leave Pay under the Australian Government Paid Parental Leave Scheme.\n- Ordinary pay slip requirements apply to pay slips given to team members getting government-funded Parental Leave Pay.\n\nQuestion: How much does GitLab pay towards healthcare costs each month for full-time team members in the Netherlands?",
+  "date": "2026-12-20T10:33:26.350Z",
+  "reply": {
+    "text": "{\n  \"answerable\": true,\n  \"answer\": \"Full-time Netherlands team members receive a EUR 150 gross monthly allowance to help cover healthcare costs, paid via payroll subject to standard tax withholding.\",\n  \"citations\": [\n    1\n  ]\n}",
+    "finish": "stop",
+    "inputTokens": 780,
+    "outputTokens": 60
+  }
+}

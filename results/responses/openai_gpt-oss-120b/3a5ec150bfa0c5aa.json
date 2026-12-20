@@ -1,0 +1,29 @@
+{
+  "provider": "groq",
+  "model": "openai/gpt-oss-120b",
+  "schema": {
+    "type": "object",
+    "properties": {
+      "reason": {
+        "type": "string"
+      },
+      "correct": {
+        "type": "boolean"
+      }
+    },
+    "required": [
+      "reason",
+      "correct"
+    ],
+    "additionalProperties": false
+  },
+  "system": "You compare an answer with a reference answer that is known to be right.\nGive a short reason, then set \"correct\" to true only if the answer gives every key fact in the reference and contradicts none of them. Different wording is fine. Ignore extra details that the reference does not mention.",
+  "user": "Question: My gran is seriously ill and I need time off to look after her. Is that covered, or is it only for partners and children?\n\nReference answer: Yes. Caregiver sick time covers grandparents as well\n\nAnswer to check: GitLab provides compassionate leave and family care leave that can cover grandparents and other extended family members depending on the specific country's guidelines and policies.",
+  "date": "2026-12-20T11:20:44.605Z",
+  "reply": {
+    "text": "{\"correct\":true,\"reason\":\"The answer states that grandparents can be covered by leave (compassionate/family care), matching the reference that caregiver sick time includes grandparents, and it does not contradict any key fact.\"}",
+    "finish": "stop",
+    "inputTokens": 304,
+    "outputTokens": 202
+  }
+}

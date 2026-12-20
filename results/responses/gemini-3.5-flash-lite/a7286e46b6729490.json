@@ -1,0 +1,36 @@
+{
+  "provider": "gemini",
+  "model": "gemini-3.5-flash-lite",
+  "schema": {
+    "type": "object",
+    "properties": {
+      "answerable": {
+        "type": "boolean"
+      },
+      "answer": {
+        "type": "string"
+      },
+      "citations": {
+        "type": "array",
+        "items": {
+          "type": "integer"
+        }
+      }
+    },
+    "required": [
+      "answerable",
+      "answer",
+      "citations"
+    ],
+    "additionalProperties": false
+  },
+  "system": "You answer questions about GitLab's employee handbook using only the numbered passages you are given.\nAnswer in one or two sentences, including any amount, limit or condition that matters, and list the numbers of the passages you used in \"citations\".\nIf the passages do not contain the answer, set \"answerable\" to false, say what is missing in \"answer\", and leave \"citations\" empty. Do not fill gaps from your own knowledge.",
+  "user": "Passages:\n\n[1] Relocation > Relocation / Address Change > Long-Term Relocation > Long-Term Relocation Definition\nYou would find that companies in the area pay at a locally competitive rate.\nNow, let's say the company did have a site in your new location and they offered the flexibility to transfer. If they did not have a similar position open, you would have to either apply for a different open position in the same company or resign and apply externally (back to the realization that other companies will pay at a locally competitive rate). If you were lucky enough that they did have a similar role in the new location, a transfer would come with a pay rate based on the local market to ensure equity across all incumbents (people in the job) by location.\n\n[2] Leave Types > Military Leave > Reinstatement\n- Leaves of less than 31 days: The team member must report to work on the first regularly scheduled work period following the completion of military service; no application is required.\n- Leaves of more than 31 days but less than 180 days: The team member must apply for reinstatement within 14 days after completion of military service.\n- Leaves of more than 180 days: The team member must apply for reinstatement no more than 90 days after completion of military service.\n\n[3] Leave Types > Military Leave\n- If any team member believes that they have been subjected to discrimination or retaliation in violation of this policy, immediately contact Team Member Relations for assistance.\nTeam Members may be eligible for statutory leave under their own country’s Military Leave policies. GitLab’s Military Leave policy is intended to supplement statutory military leave entitlements provided by the country where team members work.\n### For leaves 31 days or less\n- No changes will be made to the team member’s job, pay, or benefits and team members will be eligible to return to their next working shift after their military service ends.\n\n[4] PTY LTD Benefits > Time Away & Leave Policies > Other Leave Types\n- Team members are entitled to \"make-up pay\" for the first 10 days of jury selection and jury duty. GitLab will supplement the difference between the amount that the team member has been paid and their ordinary pay to ensure that the team member receives 100% of their salary for the first 10 days of jury duty/selection.\n- This leave runs concurrently with GitLab PTO. Team members must select `Military Leave` under the `Leaves` dropdown menu in Workday to ensure that statutory entitlements are properly tracked.\n\n[5] Leave Types > Military Leave > How to Apply for Military Leave\n- For any questions about how to initiate a military leave or requests for reinstatement, please contact the Absence Management team by submitting a Compass ticket. For GitLab Inc or GitLab Federal team members, please additionally review the Military Leave policy.\n## Sick Leave\nSick absences that are 6 days or longer are considered a leave of absence. You can read more about this here.\n\nQuestion: I was on military duty for 200 days. How long do I have to apply to get my job back?",
+  "date": "2026-12-20T10:35:12.279Z",
+  "reply": {
+    "text": "{\n  \"answerable\": true,\n  \"answer\": \"For military leaves of more than 180 days, you must apply for reinstatement no more than 90 days after the completion of your military service.\",\n  \"citations\": [\n    2\n  ]\n}",
+    "finish": "stop",
+    "inputTokens": 749,
+    "outputTokens": 61
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "provider": "gemini",
+  "model": "gemini-3.5-flash-lite",
+  "schema": {
+    "type": "object",
+    "properties": {
+      "answerable": {
+        "type": "boolean"
+      },
+      "answer": {
+        "type": "string"
+      },
+      "citations": {
+        "type": "array",
+        "items": {
+          "type": "integer"
+        }
+      }
+    },
+    "required": [
+      "answerable",
+      "answer",
+      "citations"
+    ],
+    "additionalProperties": false
+  },
+  "system": "You answer questions about GitLab's employee handbook using only the numbered passages you are given.\nAnswer in one or two sentences, including any amount, limit or condition that matters, and list the numbers of the passages you used in \"citations\".\nIf the passages do not contain the answer, set \"answerable\" to false, say what is missing in \"answer\", and leave \"citations\" empty. Do not fill gaps from your own knowledge.",
+  "user": "Passages:\n\n[1] GitLab Singapore Pte Ltd > Financial Security > Retirement Planning\nSingapore's Central Provident Fund (CPF) provides comprehensive retirement security. While GitLab doesn't offer supplementary private pension benefits, the CPF system ensures your long-term financial wellbeing. Learn more at cpf.gov.sg.\n## Growing Family Leaves\nGitLab Singapore combines statutory leave with our global parental leave policy to provide comprehensive support for growing families.\n\n[2] PTY LTD Benefits > Financial Security > Superannuation (Retirement Savings)\n- Additional benefit: Paid on top of your salary (not deducted from it)\n- Frequency: Payments made per pay period\nYour Super Fund:\n- Contributions paid directly to your nominated super fund\n- Freedom to choose any compliant Australian super fund\n- Contributions continue building your retirement savings automatically\nSalary Sacrifice Option\nBoost Your Retirement Savings: Make additional pre-tax contributions to superannuation, potentially reducing your taxable income while building your retirement savings.\nHow It Works:\n- Choose a percentage or amount of pre-tax salary to contribute\n\n[3] GitLab Singapore Pte Ltd > Health & Wellbeing > Annual Health Screening\nGitLab provides all Singapore team members with an annual Executive Health Screening (Premium Scan) through Fullerton Health. This comprehensive screening helps you stay on top of your health with preventive care.\nWhat's Included\n- Executive Health Screening at any Fullerton Health location in Singapore\n- Direct billing to GitLab (not CPF payable)\n- Option to add tests or upgrade at your own cost\n- Benefit renews each calendar year\nHow to Book Your Screening\n- Visit the Fullerton Health Website\n- Click \"Sign Up\" and complete your information\n\n[4] GitLab LTD (UK) Benefits > Financial Security > Pension Scheme\n- GitLab: 4% of basic salary\n- As your contribution is a percentage of your pay, the amounts will automatically increase or decrease in accordance with your basic pay. These contributions will be taken from your pay and will include tax relief.\n\n[5] GitLab Singapore Pte Ltd > Growing Family Leaves > Paternity Leave\nLearn more about eligibility at the Ministry of Manpower website.\n### Shared Parental Leave\nTeam members whose child's date of birth, Estimated Delivery Date (EDD), or Formal Intent to Adopt Date (FIAD) is on or after 1 April 2026 are eligible for 10 weeks of government-paid SPL, in addition to the existing Maternity and Paternity Leave entitlements above.\n- 10 weeks shared between both parents (5 weeks each by default; reallocation available via the LifeSG portal)\n- Fully government-paid, capped at SGD 2,500 per week including CPF contributions\n\nQuestion: What percentage of salary does GitLab contribute to CPF in Singapore?",
+  "date": "2026-12-20T10:35:24.976Z",
+  "reply": {
+    "text": "{\n  \"answerable\": false,\n  \"answer\": \"The provided passages do not mention any percentage of salary that GitLab contributes to CPF in Singapore.\",\n  \"citations\": []\n}",
+    "finish": "stop",
+    "inputTokens": 663,
+    "outputTokens": 41
+  }
+}

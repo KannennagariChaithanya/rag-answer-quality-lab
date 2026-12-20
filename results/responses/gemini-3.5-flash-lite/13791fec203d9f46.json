@@ -1,0 +1,36 @@
+{
+  "provider": "gemini",
+  "model": "gemini-3.5-flash-lite",
+  "schema": {
+    "type": "object",
+    "properties": {
+      "answerable": {
+        "type": "boolean"
+      },
+      "answer": {
+        "type": "string"
+      },
+      "citations": {
+        "type": "array",
+        "items": {
+          "type": "integer"
+        }
+      }
+    },
+    "required": [
+      "answerable",
+      "answer",
+      "citations"
+    ],
+    "additionalProperties": false
+  },
+  "system": "You answer questions about GitLab's employee handbook using only the numbered passages you are given.\nAnswer in one or two sentences, including any amount, limit or condition that matters, and list the numbers of the passages you used in \"citations\".\nIf the passages do not contain the answer, set \"answerable\" to false, say what is missing in \"answer\", and leave \"citations\" empty. Do not fill gaps from your own knowledge.",
+  "user": "Passages:\n\n[1] Time Off Types > Flexible Paid Time Off (PTO) > Overview\n- GitLab does not set a specific limit on the amount of PTO a team member can take per year. However, for time off exceeding 25 consecutive calendar days (including weekends and holidays), special permission is required from your Manager, People Business Partner, and the Absence Management Team at leaves@gitlab.com.\n- All team members are encouraged to take adequate time off to recharge.\n- Team members are not allowed to substitute PTO for sick time. If taking time off for medical needs or sick time, whether physical or mental-health-related, please follow our Sick Time Policy.\n\n[2] Time Off Types > Public Holiday > Overview\nAs a company that prides itself on a family & friends first approach no one is expected to attend calls on days they are not working or out of the office for an official public holiday. We encourage all team members to take time off for public holidays. As a company that values Diversity, Inclusion & Belonging, public holidays will not be pre-loaded to Workday, instead team members have the flexibility to elect different dates and celebrate what’s important to them, as long as they do not exceed the balance in Workday. This means YOU CAN CHOOSE the public holidays you want to take.\n- All team members will see a public holiday accrual balance in Workday.\n\n[3] Time Away Philosophy > Workday: Single Source of Truth for Absence > Time Off by Deel Features\n- Automatic Status Updates: Sets OOO status in Slack and activates \"Do Not Disturb\" settings (requires individual permission setup).\n- Important: This will not auto-decline all meetings on your Google Calendar.\n- Roles and Task Handoffs: Assign responsibilities to co-workers during absence. Accepted roles appear in Slack away messages.\n- Important: Request permission before assigning a #channel to a role to avoid creating excessive notifications.\n- Monthly PTO Reminders: Optional subscription to monthly prompts encouraging you to plan time off.\n- Sent on the first working day of each month.\n\n[4] Time Off Types > Public Holiday > Frequently Asked Public Holiday Questions\n- All team members will see public holiday balance accrual in Workday. If you encounter an error when trying to submit a Public Holiday it is likely because you have met that limit. If you’d still like to have that day off, please utilize GitLab’s Flexible PTO policy.\n- Public Holidays will be listed in Workday with a length of 1 day. You cannot take partial public holidays.\n*I am a new hire. How has my public holiday balance been determined?*\nWhen team members join mid-year, their public holiday balance is pro-rated based on their hire date using the following formula, where permitted by local law:\n\n[5] Equity Compensation > Questions about your stock plan or retail account > US Employees with Incentive Stock Options (ISOs)\nIn the US, how your ISOs are taxed can depend on when you exercise, how long you hold the shares, and when you sell. Exercising ISOs can also trigger the Alternative Minimum Tax (AMT), even if you don’t sell any shares. Some holders may also qualify for special treatment such as Qualified Small Business Stock (QSBS). GitLab doesn’t say whether any particular treatment applies to you. Because these rules are complicated and can change, please talk to your tax advisor before you act.\n\nQuestion: How long a holiday can I take before I need special permission?",
+  "date": "2026-12-20T10:24:56.114Z",
+  "reply": {
+    "text": "{\n  \"answerable\": false,\n  \"answer\": \"The provided passages do not specify the maximum length of a holiday you can take before needing special permission; they only mention that taking Flexible PTO exceeding 25 consecutive calendar days requires special permission.\",\n  \"citations\": []\n}",
+    "finish": "stop",
+    "inputTokens": 827,
+    "outputTokens": 61
+  }
+}

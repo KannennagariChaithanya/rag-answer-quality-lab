@@ -1,0 +1,36 @@
+{
+  "provider": "gemini",
+  "model": "gemini-3.8-flash",
+  "schema": {
+    "type": "object",
+    "properties": {
+      "answerable": {
+        "type": "boolean"
+      },
+      "answer": {
+        "type": "string"
+      },
+      "citations": {
+        "type": "array",
+        "items": {
+          "type": "integer"
+        }
+      }
+    },
+    "required": [
+      "answerable",
+      "answer",
+      "citations"
+    ],
+    "additionalProperties": false
+  },
+  "system": "You answer questions about GitLab's employee handbook using only the numbered passages you are given.\nAnswer in one or two sentences, including any amount, limit or condition that matters, and list the numbers of the passages you used in \"citations\".\nIf the passages do not contain the answer, set \"answerable\" to false, say what is missing in \"answer\", and leave \"citations\" empty. Do not fill gaps from your own knowledge.",
+  "user": "Passages:\n\n[1] Global Travel and Expense Policy > 4. PROCEDURES > CRO Organization Guidelines > Personal Bookings\n- In Navan, you have the ability to book Personal trips.\n- Note that when selecting this option, a personal credit card will be required at time of booking.\n- Personal trips will not have the option to be added to the GitLab invoice.\n### 4.1 NON-TRAVEL RELATED EXPENSES\n#### Books (Audio/E-Books included)\n- Books are reimbursable if used to optimize your job position.\n- Limit is set to $60/year.\nExpense Type / Navan Policy Category: Books, dues & subscriptions\n#### Business Cards\n- Business cards are ordered from Moo as per the instructions provided by the People Operations team.\n- To be ordered via Moo, attach a receipt from Moo. Refer to the Ordering Business Cards handbook page.\n- Limit is set at $150 per quarter.\n- Expenses higher than this limit require manager's approval via email. The email should be attached to the expense transaction as an additional receipt.\nExpense Type / Navan Policy Category: Office Supplies\n\n[2] Growth and Development Fund > FAQ > Does budget rollover?\nNo. Unspent G&D budgets do not roll over from one year to the next.\n### Can spare budget be shared with other team members?\nNo. G&D budgets are individual and cannot be shared across team members.\n### Can I pay for one opportunity over multiple years?\nYes. If an opportunity spans more than one year, costs can be distributed across multiple years, but you still cannot exceed $10,000 expensed per year.\n## Links and resources\n- Submit a new G&D request in Compass\n- Tax Impacts of Different Growth & Development Benefits\n\n[3] Spending Company Money > Ways to spend company money\n1. Individual expenses that meet the expense policy on your personal credit card: Please see our Global Travel and Expense Policy to see what we will reimburse and how to get reimbursement.\n1. Individual expenses using a virtual card: Please see our Global Travel and Expense Policy.\n1. Individual expenses using a Navan physical card. Please see our Navan Physical Card Policy.\n1. Company expenses using a Coupa virtual card: Coupa Virtual Card.\n1. Company expenses using a purchase order: Please see our Procurement Process (PO).\n\n[4] Global Travel and Expense Policy > 3. General Guidelines\n- When filling in the description box , we ask for you to enter details of the expense so anyone looking at the line on a report can tell immediately (without the need of looking at the receipt) what the expense relates to and why it is claimed.\n- Please fill in the description box with details like : Items Purchased/Claimed, Period service relates to, Trip Details this claim relates to, Reason for trip, Clients Name, etc. If left blank, the expense will be bounced back to the team member to complete this portion.\n- The maximum monthly limit to be reimbursed is $10K USD (or local currency equivalent). Once this limit has been reached, all expense items will need to be approved by the A/P team and the line manager in Navan. This limit may be increased for Team Members whose positions require more spend (eg. Field Marketing), but the increase request needs to be submitted via an issue for approval by the VP or higher in the Accounting Organization. Due to the nature of their roles, E-Group members have a maximum monthly limit to be reimbursed of $20K USD before additional approvals are required.\n- Expenditures related to client entertainment or marketing must be necessary, prudent, and job-related.\n- Expenses that span longer than a month must be submitted on a monthly basis (eg. Although you paid for a year upfront for the internet, you must divide the total by 12 months and submit the cost monthly).\n- Personal credits and gift cards: GitLab will reimburse only the actual out-of-pocket amount paid by the employee. If personal credits, gift cards, rewards points, or other discounts are applied to a business purchase, reimbursement will be limited to the net amount charged to the employee's personal payment method.\n\n[5] Global Travel and Expense Policy > 4. PROCEDURES > 4.1 NON-TRAVEL RELATED EXPENSES > Co-Working Space - Monthly\n- Travel to and from the co-working space, parking, meals, beverages, access cards, insurance and other additional expenses in a co-working facility are not reimbursable. Only the rent for the space is reimbursable.\n- If co-working space is used together with a combination of working from home, we will allow the reimbursement of the internet cost for where you spend most of your time. i.e. if you expense a co-working space for a full month then internet for home cannot be expensed. If you expense co-work for a few days in a month then home internet can be expensed in full.\n- Expense Type / Navan Policy Category: Co-working Space - Monthly\n- GL Code NON-COGS: 6076 - Coworking Space\n- GL Code COGS: 5076 - Coworking Space COGS\n#### Co-Working Space - Daily Office Pass\n- Up to 5 One-off Days in a calendar month related to co-working space do not require Manager or Finance approval.\n- $100.00 Limit per day\n- All other Applicable Rules are the same as monthly above.\n- Expense Type / Navan Policy Category: Co-working Space - Daily Office Pass\n- GL Code NON-COGS: 6076 - Coworking Space\n- GL Code COGS: 5076 - Coworking Space COGS\n\nQuestion: How much can I spend on books per year?",
+  "date": "2026-12-20T10:16:39.377Z",
+  "reply": {
+    "text": "{\n  \"answerable\": true,\n  \"answer\": \"You can spend up to $60 per year on reimbursable books (including audio and e-books), provided they are used to optimize your job position.\",\n  \"citations\": [1]\n}",
+    "finish": "stop",
+    "inputTokens": 1328,
+    "outputTokens": 188
+  }
+}

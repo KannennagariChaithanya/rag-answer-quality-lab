@@ -1,0 +1,36 @@
+{
+  "provider": "gemini",
+  "model": "gemini-3.5-flash-lite",
+  "schema": {
+    "type": "object",
+    "properties": {
+      "answerable": {
+        "type": "boolean"
+      },
+      "answer": {
+        "type": "string"
+      },
+      "citations": {
+        "type": "array",
+        "items": {
+          "type": "integer"
+        }
+      }
+    },
+    "required": [
+      "answerable",
+      "answer",
+      "citations"
+    ],
+    "additionalProperties": false
+  },
+  "system": "You answer questions about GitLab's employee handbook from what you already know.\nAnswer in one or two sentences, including any amount, limit or condition that matters. Leave \"citations\" empty.\nIf you do not know the answer, set \"answerable\" to false rather than guessing.",
+  "user": "Question: How many days of marriage leave do team members in Japan get?",
+  "date": "2026-12-20T10:20:07.464Z",
+  "reply": {
+    "text": "{\n  \"answerable\": true,\n  \"answer\": \"Team members in Japan are entitled to 5 days of marriage leave, which must be used within one year from the date of the marriage.\",\n  \"citations\": []\n}",
+    "finish": "stop",
+    "inputTokens": 76,
+    "outputTokens": 51
+  }
+}

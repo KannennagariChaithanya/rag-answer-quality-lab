@@ -1,0 +1,36 @@
+{
+  "provider": "gemini",
+  "model": "gemini-3.5-flash-lite",
+  "schema": {
+    "type": "object",
+    "properties": {
+      "answerable": {
+        "type": "boolean"
+      },
+      "answer": {
+        "type": "string"
+      },
+      "citations": {
+        "type": "array",
+        "items": {
+          "type": "integer"
+        }
+      }
+    },
+    "required": [
+      "answerable",
+      "answer",
+      "citations"
+    ],
+    "additionalProperties": false
+  },
+  "system": "You answer questions about GitLab's employee handbook using only the numbered passages you are given.\nAnswer in one or two sentences, including any amount, limit or condition that matters, and list the numbers of the passages you used in \"citations\".\nIf the passages do not contain the answer, set \"answerable\" to false, say what is missing in \"answer\", and leave \"citations\" empty. Do not fill gaps from your own knowledge.",
+  "user": "Passages:\n\n[1] Time Off Types > Public Holiday > Frequently Asked Public Holiday Questions\n- (Days remaining in the calendar year ÷ 365) × Full-year public holiday entitlement\nThe result is rounded to the nearest whole day — up if the decimal is .5 or above, down if below .5.\nFor example, if your country's full-year entitlement is 10 days and you joined with 92 days remaining in the year, your balance would be 10 × (92 ÷ 365) = 2.52, rounded up to 3 days.\n*I still have questions related to public holidays and/or how to categorize my time off, who can I ask?* Please submit your question to the People Operations team via Compass.\n\n[2] Time Off Types > Public Holiday > Overview\n*Note* *: Contractors of GitLab GSI (previously IT BV) are eligible for general benefits but not entity-specific benefits (including public holidays). However, GitLab has chosen to provide a standardized allocation of 12 public holidays as part of our commitment to supporting all team members. The 12-day allocation matches the weighted average of public holidays globally across countries where team members are employed by GitLab.\n\n[3] Time Off Types > Public Holiday > General List of Public Holidays\nFor a general list of public holidays by country, follow these steps:\n1. Go to the timeanddate.com\n1. Select ‘Holidays Worldwide’ from the Calendar dropdown menu.\n1. Select your country of residence\n1. Change the dropdown from ‘All holidays and national observances’ to ‘Public Holidays’\n### How to Enter Public Holidays in Workday\n1. You can enter Public Holidays directly into the Workday app, or through the Workday Slack integration.\n\n[4] GitLab Singapore Pte Ltd > Time off Policies > Annual Leave\n- Holiday allowance: Holiday allowance: After 3 months of employment, accrual rates will be based on tenure. Team members are allowed to carry over unused vacation up to the statutory accrual limit based on tenure.\n- 1 year of service: 7 days/year\n- 2 years of service: 8 days/year\n- 3 years of service: 9 days/year\n- 4 years of service: 10 days/year\n- 5 years of service: 11 days/year\n- 6 years of service: 12 days/year\n- 7 years of service: 13 days/year\n- 8 years of service: 14 days/year\n\n[5] GitLab BV (Belgium) Benefits > Time Off & Leave Benefits > Belgium Public Holiday Schedule\nPursuant to Article 13 of the law on paid public holidays, employers are obliged to inform employees of the observance of holidays granted in lieu of public holidays which fall on a Sunday or another day of inactivity. You can find the Holiday and Observance schedule for Team Members in Belgium.\nGitLab is providing you with flexibility to choose when you'd like to take these replacement days throughout the calendar year.\n\nQuestion: My country's full allowance is 12 public holidays. I joined with 146 days left in the year. How many public holidays do I get this year?",
+  "date": "2026-12-20T10:33:28.481Z",
+  "reply": {
+    "text": "{\n  \"answerable\": true,\n  \"answer\": \"Your public holiday balance is calculated as (146 ÷ 365) × 12, which equals 4.80, and is rounded up to 5 days since the decimal is .5 or above.\",\n  \"citations\": [1]\n}",
+    "finish": "stop",
+    "inputTokens": 787,
+    "outputTokens": 72
+  }
+}

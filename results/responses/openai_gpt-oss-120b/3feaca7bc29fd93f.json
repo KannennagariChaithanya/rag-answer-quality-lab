@@ -1,0 +1,45 @@
+{
+  "provider": "groq",
+  "model": "openai/gpt-oss-120b",
+  "schema": {
+    "type": "object",
+    "properties": {
+      "claims": {
+        "type": "array",
+        "items": {
+          "type": "object",
+          "properties": {
+            "claim": {
+              "type": "string"
+            },
+            "reason": {
+              "type": "string"
+            },
+            "supported": {
+              "type": "boolean"
+            }
+          },
+          "required": [
+            "claim",
+            "reason",
+            "supported"
+          ],
+          "additionalProperties": false
+        }
+      }
+    },
+    "required": [
+      "claims"
+    ],
+    "additionalProperties": false
+  },
+  "system": "You check whether an answer is supported by the passages it was written from.\nSplit the answer into separate factual claims, each understandable on its own. For each claim, give a short reason, then set \"supported\" to true only if the passages state it or it follows directly from them (simple arithmetic is fine).\nA claim is unsupported if the passages are about a different country, group of people or situation than the claim. Judge only against the passages, not your own knowledge.",
+  "user": "Passages:\n\n[1] GitLab Ireland Ltd > Financial Security > Income Protection (Disability Coverage)\nFull-time team members receive disability coverage providing 66% of base salary (less social welfare) to age 65.\nIreland's statutory sick leave policy offers a floor level of protection and does not interfere with existing, more favorable, sick pay schemes such as GitLab's Sick Time policy. When allowed by law, GitLab's Sick Leave policy will run concurrently with this leave policy.\n- 66% of base salary coverage\n- 13-week deferred period\n- Coverage to age 65\n- Claim form\n- Early intervention services\nHow to File a Claim\nGitLab will reach out to you within your first month of absence to initiate the Income Application Process, should your absence be extended and go beyond 13+ weeks.\n### Additional Aviva Benefits\nValuable extras through your benefits provider:\n- Best Doctors second medical opinion service\n- Up to 15% discount on Aviva general insurance\n- Free travel insurance with combined Car & Home coverage\n- Insurance discount details\n\n[2] GitLab LTD (UK) Benefits > Financial Security > Income Protection\nProvides 66% of your base salary if you cannot work due to illness or injury, plus vocational rehabilitation support.\nEligibility Requirements\n- All team members aged 16 to State Pension Age\n- After State Pension Age, team members are enrolled in an Extended Cover Policy up to age 70.\n- Automatic enrollment upon hire\nCoverage & Key Features\n- 66% of base salary after 13 weeks absence\n- Vocational rehabilitation consultants to support your return to work\n- Holistic wellbeing and absence management services\n- View the Unum Employee Guide to Claims\nHow to Access\n- The Leaves team will reach out at week 6 of absence to initiate the claim process\n- If you have questions before then, contact the Leaves team via Compass\n- Payments made like regular salary with standard tax deductions\nMedical Underwriting\n- The automatic cover threshold for the Group Income Protection policy is 66.6% of salary.\n- Underwriting: Based on the current non-medical limit of £155,000, the base salary threshold above which medical underwriting is required is £232,732 (i.e., £155,000 ÷ 66.6%).\n- Higher salaries require medical assessment for additional coverage\n\n[3] GitLab LTD (UK) Benefits > Time Off Policies > Annual Leave\nTime to recharge and refresh.\nLeave Entitlement\n- 28 days total (20 days annual leave + 8 public holidays) as per the statutory requirements\n- Accrues from start date\n- Pro-rated for part-time team members\nHow to Report\n- Select \"Paid Time Off\" in Workday for vacation days\n### Sick Leave\nSupport when you're unwell.\nLeave Entitlement\nEffective 6 April 2026, two significant changes apply to Statutory Sick Pay eligibility and payment.\n- SSP is paid from the first full day of sickness. The previous three unpaid waiting days no longer apply.\n- The Lower Earnings Limit no longer applies, so team members qualify for SSP whatever they earn. SSP is the current statutory weekly rate, gov.uk or 80% of the team member's average weekly earnings, whichever is lower.\n- Statutory Sick Pay for up to 28 weeks\n- Runs concurrently with GitLab Sick Time\nHow to Report\n- 4-7 days absence: Complete self-certification form\n- 7+ days absence: Provide fit note to leaves@gitlab.com\n- Select \"Out Sick\" in Workday\n\n[4] GitLab France S.A.S. > Time Off Policies > Paid Time Off (Vacation)\n- Team members should be aware of their applicable leave categories and can review logging requirements for logging time away from work and the suggested order for using leave balances (internal access only)\nHow to Request Time Off\n- Submit request in Workday via Slack by following these time-off logging instructions\nImportant Details\n- RTT tracked separately from standard PTO\nContact Information\n- Policy questions: leaves@gitlab.com\n- Payslip balance questions: nonuspayroll@gitlab.com\n### Sick Leave Policy\nWhen illness strikes, GitLab provides comprehensive sick leave support through a combination of French social security benefits and company salary supplementation, ensuring financial stability during health challenges.\nEligibility Requirements\nFirst 6 months of sick leave:\n- 150 hours worked in prior 3 months, OR\n- Salary of 1,015 times hourly SMIC in prior 6 months\nBeyond 6 months:\n- 12 months of social security contributions\n- 600 hours worked in prior 12 months, OR\n- Income of 2,030 times hourly SMIC in prior 12 months\nCoverage & Key Features\n- Up to 6 months sick leave (extendable based on eligibility)\n- GitLab supplements social security to provide 100% salary for first 25 working days\n- After 25 days: Social security benefit of 50% daily wage, up to the current statutory daily maximum (Service-Public)\n- Review current sick time policies\nHow to Report Sick Leave\n1. Notify GitLab within 48 hours via \"Out Sick\" in Workday\n2. Send sheet no. 3 from physician to leaves@gitlab.com\n\n[5] GitLab BV (Netherlands) Benefits > Growing Families Leaves > Long-Term Care Leave\nExtended leave for serious, life-threatening illness of child, partner, or parent.\nLeave Entitlement\n* Up to 6x your weekly hours per year (e.g., 240 hours for full-time)\n* Unpaid, but runs concurrently with PTO (100% pay for first 25 days)\nHow to Access\n* Notify manager and leaves@gitlab.com as soon as possible\n## Time Off Policies\n### Sick Leave Support\nComprehensive coverage when you're unable to work due to illness.\nLeave Entitlement\n* 100% salary for first 25 days\n* 70% salary continuation for up to 104 weeks total\n* GitLab complies with Dutch local laws regarding sick leave. Local laws override any leave policy we have in the benefit of the team members\nHow to Report\n* Select \"Out Sick\" in Workday\nEmployees of GitLab B.V. have further rights and responsibilities regarding sick time based on Dutch law, as written into their employment contracts:\n* Team members must notify their manager of any sick leave needed.\n* Team members must then enter the sick time via Workday as aligned above.\n* If the sick leave extends 8 days it should be reported to the Absence Management team via leaves@gitlab.com by the Manager and team member (if able).\n* If team members are reporting multiple instances of sick leave in a 28 day timeframe, if this happens, it will be considered the same sickness. Please reach out to the Absence Management team.\n* Once the Absence Management team has been notified of the sick time they will inform HRSavvy.\n\nQuestion: In the UK, how long must I be off sick before income protection starts, and what share of salary does it pay?\n\nAnswer to check: In the UK, income protection provides 66% of your base salary after 13 weeks of absence.",
+  "date": "2026-12-20T10:27:08.252Z",
+  "reply": {
+    "text": "{\"claims\":[{\"claim\":\"In the UK, income protection provides 66% of your base salary after 13 weeks of absence.\",\"reason\":\"Passage [2] states that the UK income protection coverage is 66% of base salary after 13 weeks of absence.\",\"supported\":true}]}",
+    "finish": "stop",
+    "inputTokens": 1790,
+    "outputTokens": 288
+  }
+}

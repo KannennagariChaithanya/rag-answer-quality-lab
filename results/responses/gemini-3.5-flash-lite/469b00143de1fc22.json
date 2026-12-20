@@ -1,0 +1,36 @@
+{
+  "provider": "gemini",
+  "model": "gemini-3.5-flash-lite",
+  "schema": {
+    "type": "object",
+    "properties": {
+      "answerable": {
+        "type": "boolean"
+      },
+      "answer": {
+        "type": "string"
+      },
+      "citations": {
+        "type": "array",
+        "items": {
+          "type": "integer"
+        }
+      }
+    },
+    "required": [
+      "answerable",
+      "answer",
+      "citations"
+    ],
+    "additionalProperties": false
+  },
+  "system": "You answer questions about GitLab's employee handbook from what you already know.\nAnswer in one or two sentences, including any amount, limit or condition that matters. Leave \"citations\" empty.\nIf you do not know the answer, set \"answerable\" to false rather than guessing.",
+  "user": "Question: I'm in the US and bought something for $40. Do I need a receipt if I paid myself, and if I used the Navan purchasing card?",
+  "date": "2026-12-20T10:28:30.637Z",
+  "reply": {
+    "text": "{\n  \"answerable\": true,\n  \"answer\": \"For expenses under $50, a receipt is generally not required if you paid out of pocket, but itemized receipts are required for all transactions made using a corporate Navan purchasing card regardless of the amount.\",\n  \"citations\": []\n}",
+    "finish": "stop",
+    "inputTokens": 97,
+    "outputTokens": 65
+  }
+}

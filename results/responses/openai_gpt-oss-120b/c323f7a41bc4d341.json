@@ -1,0 +1,29 @@
+{
+  "provider": "groq",
+  "model": "openai/gpt-oss-120b",
+  "schema": {
+    "type": "object",
+    "properties": {
+      "reason": {
+        "type": "string"
+      },
+      "correct": {
+        "type": "boolean"
+      }
+    },
+    "required": [
+      "reason",
+      "correct"
+    ],
+    "additionalProperties": false
+  },
+  "system": "You compare an answer with a reference answer that is known to be right.\nGive a short reason, then set \"correct\" to true only if the answer gives every key fact in the reference and contradicts none of them. Different wording is fine. Ignore extra details that the reference does not mention.",
+  "user": "Question: How long is maternity leave in France if I'm expecting triplets?\n\nReference answer: 46 weeks: 24 before the birth and 22 after\n\nAnswer to check: In France, maternity leave for expecting triplets or more is 46 weeks in total.",
+  "date": "2026-12-20T10:18:41.814Z",
+  "reply": {
+    "text": "{\"correct\":true,\"reason\":\"The answer states the maternity leave is 46 weeks, matching the reference's total duration; it does not contradict any details.\"}",
+    "finish": "stop",
+    "inputTokens": 283,
+    "outputTokens": 138
+  }
+}

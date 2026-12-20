@@ -1,0 +1,36 @@
+{
+  "provider": "gemini",
+  "model": "gemini-3.5-flash-lite",
+  "schema": {
+    "type": "object",
+    "properties": {
+      "answerable": {
+        "type": "boolean"
+      },
+      "answer": {
+        "type": "string"
+      },
+      "citations": {
+        "type": "array",
+        "items": {
+          "type": "integer"
+        }
+      }
+    },
+    "required": [
+      "answerable",
+      "answer",
+      "citations"
+    ],
+    "additionalProperties": false
+  },
+  "system": "You answer questions about GitLab's employee handbook using only the numbered passages you are given.\nAnswer in one or two sentences, including any amount, limit or condition that matters, and list the numbers of the passages you used in \"citations\".\nIf the passages do not contain the answer, set \"answerable\" to false, say what is missing in \"answer\", and leave \"citations\" empty. Do not fill gaps from your own knowledge.",
+  "user": "Passages:\n\n[1] GitLab BV (Belgium) Benefits > We've Got You Covered\n*Clear benefits, real support*\nGitLab's comprehensive benefits support you at every stage of life—with transparent information when you need it most.\n## Healthcare Benefits\n### Healthcare Allowance\nMonthly healthcare allowance of €70 providing flexibility to choose your own healthcare plan.\nHealthcare Allowance Details\nEligibility\n- All GitLab Belgium team members\n- Effective from hire date\n- Continues during sick leave or unpaid parental leave\nKey Features\n- €70 monthly gross allowance\n- Paid automatically via payroll (subject to taxation)\n- No documentation required\n\n[2] GitLab BV (Netherlands) Benefits > Health & Wellbeing > Medical Allowance\nFull-time Netherlands team members receive a EUR 150 gross monthly allowance to help cover healthcare costs.\nEligibility Requirements\n* Full-time employment status\n* Based in the Netherlands\nCoverage & Key Features\n* EUR 150 gross monthly payment via payroll\n* No documentation required\n* Continues during sick pay or unpaid parental leave\n* Prorated for mid-month starts/terminations\n* Subject to standard tax withholding\nImportant Details\n* You must still purchase your own basisverzekering (basic health insurance) as required by Dutch law\n\n[3] GitLab BV (Belgium) Benefits > Healthcare Benefits > Healthcare Allowance\n- Prorated for mid-month starts/terminations\nQuestions?\nContact total-rewards@gitlab.com\n## Financial Security\n### Mandatory Indexation\nWages automatically adjust by 2% to maintain purchasing power under Joint Industrial Committee 227 (JIC 227).\nIndexation Details\nBelgian team members fall under Joint Industrial Committee 227 (JIC 227). Wages automatically adjust by 2% when the smoothed health index reaches pivot numbers to maintain purchasing power. May be processed as part of Annual Compensation Review.\n\n[4] GitLab BV (Netherlands) Benefits > Health & Wellbeing > Medical Allowance\n* Not having health insurance can result in fines from the Sociale Verzekeringsbank\n### CZ Collective Healthcare Policy\nGitLab partners with CZ to offer discounted supplementary insurance rates through our collective policy.\nEligibility Requirements\n* All GitLab Netherlands team members\n* Can include dependents\nCoverage & Key Features\n* Discounted rates on supplementary insurance\n* Direct payment to CZ via bank account\n* Annual enrollment period (end of year)\n* Not obligatory - you can choose any approved provider\nHow to Enroll/Access\n\n[5] Contracts, Background Screenings, Probation Periods & PIAA (Proprietary Information and Assignment Agreement) > Netherlands Renewal Process\n- Be sure to write both the Start date and Birth date of the team member in the Month DD, YYYY format to prevent confusion.\n- Check whether the team member is currently paid the holiday allowance monthly. If yes, confirm with the team member whether we can update to yearly. If the team member agrees to update, ensure to update pay frequency. If no, confirm okay with Legal - Employment and ensure to add correct wording to this effect in new contract. To streamline the process all team members should receive the holiday allowance yearly.\n- Remove any wording regarding Probation Period if applicable.\n\nQuestion: How much is the monthly healthcare allowance for team members in Germany?",
+  "date": "2026-12-20T10:35:32.444Z",
+  "reply": {
+    "text": "{\n  \"answerable\": false,\n  \"answer\": \"The provided passages do not contain information about the monthly healthcare allowance for team members in Germany.\",\n  \"citations\": []\n}",
+    "finish": "stop",
+    "inputTokens": 783,
+    "outputTokens": 41
+  }
+}

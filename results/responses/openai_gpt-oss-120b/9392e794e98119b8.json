@@ -1,0 +1,45 @@
+{
+  "provider": "groq",
+  "model": "openai/gpt-oss-120b",
+  "schema": {
+    "type": "object",
+    "properties": {
+      "claims": {
+        "type": "array",
+        "items": {
+          "type": "object",
+          "properties": {
+            "claim": {
+              "type": "string"
+            },
+            "reason": {
+              "type": "string"
+            },
+            "supported": {
+              "type": "boolean"
+            }
+          },
+          "required": [
+            "claim",
+            "reason",
+            "supported"
+          ],
+          "additionalProperties": false
+        }
+      }
+    },
+    "required": [
+      "claims"
+    ],
+    "additionalProperties": false
+  },
+  "system": "You check whether an answer is supported by the passages it was written from.\nSplit the answer into separate factual claims, each understandable on its own. For each claim, give a short reason, then set \"supported\" to true only if the passages state it or it follows directly from them (simple arithmetic is fine).\nA claim is unsupported if the passages are about a different country, group of people or situation than the claim. Judge only against the passages, not your own knowledge.",
+  "user": "Passages:\n\n[1] Growth and Development Fund\nThe Growth and Development (G&D) Fund supports GitLab team members in pursuing approved learning experiences that strengthen their skills, support career growth, and contribute to high performing teams. Team members can be reimbursed for up to $10,000 per calendar year for eligible growth experiences, provided they meet all eligibility requirements.\nWe've recently updated the G&D process, and are moving away from using issues for G&D submissions, all requests going forward should be submitted via Compass.\nHere's a quick summary of the changes:\n- All new G&D requests must be submitted through Compass.\n\n[2] Growth and Development Fund > Types of Growth and Development reimbursements\nPlease review the reimbursement section above before proceeding.\n### Conferences and live workshops\nConference registration fees are eligible for G&D reimbursement.\nTravel, lodging, and meals must be expensed separately following the existing travel expense policy.\n### Academic study\nFor academic courses relevant to your GitLab career development goals, the G&D Fund can be used to cover tuition and enrollment.\nTo be eligible, the course must:\n- be from an accredited college or university\n- result in a final grade equivalent to a \"B\" or higher\n\n[3] Growth and Development Fund > Types of Growth and Development reimbursements > Academic study\nAdditional fees related to books, travel, and supplies are not covered under this category.\nA final grade report or transcript is required for reimbursement.\n### Professional development, certifications, and courses\nCertifications, licenses, and shorter non-academic courses that are relevant to your development may be reimbursed through the G&D Fund.\nA final grade report or satisfactory certificate of completion is required for reimbursement.\n\n[4] Growth and Development Fund > Types of Growth and Development reimbursements > Programming books\nBooks related to programming, software development, and technical skills that support career development at GitLab can be reimbursed through the G&D Fund.\n### Coaching\nGitLab is currently contracted with SoundingBoard Coaching and we have a direct relationship with the vendor.\nCoaching through the G&D Fund is available to team members at the Manager level and above.\nIf you are seeking coaching, we strongly encourage you to use SoundingBoard Coaching. Because GitLab has a direct relationship with SoundingBoard, you will not need to put the cost on your personal credit card. The charge can be routed directly to the appropriate cost center.\n\n[5] Growth and Development Fund\nIf you already have a G&D GitLab issue open and it is already in progress or moving through approval, there is no need to resubmit it. Existing GitLab issue-based requests can continue through completion under the prior process.\nReach out to the Talent Development team if you require any assistance with submitting your request.\n## Eligibility\nTo use the Growth and Development Fund, applicants must be full-time GitLab employees who meet performance expectations in their role and are not on leave status.\n\nQuestion: I'm going to a conference through the Growth and Development fund. Does the fund pay for my hotel, and what is the nightly limit?\n\nAnswer to check: No, travel, lodging, and meals must be expensed separately following the existing travel expense policy, and the provided passages do not specify a nightly limit.",
+  "date": "2026-12-20T10:25:07.888Z",
+  "reply": {
+    "text": "{\"claims\":[{\"claim\":\"Travel, lodging, and meals must be expensed separately following the existing travel expense policy.\",\"reason\":\"Passage [2] explicitly states that travel, lodging, and meals must be expensed separately following the existing travel expense policy.\",\"supported\":true},{\"claim\":\"The passages do not specify a nightly limit for hotel lodging.\",\"reason\":\"None of the provided passages mention a nightly limit for lodging; therefore the claim that no nightly limit is specified is supported by the absence of such information.\",\"supported\":true}]}",
+    "finish": "stop",
+    "inputTokens": 953,
+    "outputTokens": 356
+  }
+}

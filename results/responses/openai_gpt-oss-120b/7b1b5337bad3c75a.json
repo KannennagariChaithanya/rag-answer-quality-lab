@@ -1,0 +1,29 @@
+{
+  "provider": "groq",
+  "model": "openai/gpt-oss-120b",
+  "schema": {
+    "type": "object",
+    "properties": {
+      "reason": {
+        "type": "string"
+      },
+      "correct": {
+        "type": "boolean"
+      }
+    },
+    "required": [
+      "reason",
+      "correct"
+    ],
+    "additionalProperties": false
+  },
+  "system": "You compare an answer with a reference answer that is known to be right.\nGive a short reason, then set \"correct\" to true only if the answer gives every key fact in the reference and contradicts none of them. Different wording is fine. Ignore extra details that the reference does not mention.",
+  "user": "Question: How much can I claim per day for wifi while I'm travelling for work?\n\nReference answer: Up to $50 USD per day\n\nAnswer to check: GitLab reimburses business-related travel Wi-Fi expenses without a specific daily limit, provided they are reasonable and incurred while traveling for work.",
+  "date": "2026-12-20T10:30:13.343Z",
+  "reply": {
+    "text": "{\"correct\":false,\"reason\":\"The answer states there is no specific daily limit, contradicting the reference which specifies a $50 USD per day limit, and it does not provide the key fact of the $50 limit.\"}",
+    "finish": "stop",
+    "inputTokens": 288,
+    "outputTokens": 159
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "provider": "groq",
+  "model": "openai/gpt-oss-120b",
+  "schema": {
+    "type": "object",
+    "properties": {
+      "reason": {
+        "type": "string"
+      },
+      "correct": {
+        "type": "boolean"
+      }
+    },
+    "required": [
+      "reason",
+      "correct"
+    ],
+    "additionalProperties": false
+  },
+  "system": "You compare an answer with a reference answer that is known to be right.\nGive a short reason, then set \"correct\" to true only if the answer gives every key fact in the reference and contradicts none of them. Different wording is fine. Ignore extra details that the reference does not mention.",
+  "user": "Question: My gran is seriously ill and I need time off to look after her. Is that covered, or is it only for partners and children?\n\nReference answer: Yes. Caregiver sick time covers grandparents as well\n\nAnswer to check: Caregiver sick time covers a grandparent, as eligible family members include parent(s), child(ren), spouse, domestic partner, grandparent(s), grandchild(ren), or sibling(s).",
+  "date": "2026-12-20T10:30:28.765Z",
+  "reply": {
+    "text": "{\"correct\":true,\"reason\":\"The answer states that grandparents are covered under caregiver sick time, matching the reference’s affirmation that grandparents are included and contradicting nothing.\"}",
+    "finish": "stop",
+    "inputTokens": 316,
+    "outputTokens": 145
+  }
+}

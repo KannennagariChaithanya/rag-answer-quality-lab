@@ -1,0 +1,36 @@
+{
+  "provider": "gemini",
+  "model": "gemini-3.5-flash-lite",
+  "schema": {
+    "type": "object",
+    "properties": {
+      "answerable": {
+        "type": "boolean"
+      },
+      "answer": {
+        "type": "string"
+      },
+      "citations": {
+        "type": "array",
+        "items": {
+          "type": "integer"
+        }
+      }
+    },
+    "required": [
+      "answerable",
+      "answer",
+      "citations"
+    ],
+    "additionalProperties": false
+  },
+  "system": "You answer questions about GitLab's employee handbook using only the numbered passages you are given.\nAnswer in one or two sentences, including any amount, limit or condition that matters, and list the numbers of the passages you used in \"citations\".\nIf the passages do not contain the answer, set \"answerable\" to false, say what is missing in \"answer\", and leave \"citations\" empty. Do not fill gaps from your own knowledge.",
+  "user": "Passages:\n\n[1] GitLab Singapore Pte Ltd > Growing Family Leaves > Maternity Leave\nTeam members employed for at least 3 months before birth may be eligible for the maternity leaves listed below.\nGovernment-Paid Maternity Leave (16 weeks)\n- 1st and 2nd births: 8 weeks employer-paid + 8 weeks government-paid\n- 3rd+ births: 16 weeks government-paid\n- First 8 weeks must be continuous; remaining weeks flexible within 12 months of birth\n- Eligible team members receive concurrent GitLab Parental Leave\nEmployment Act Maternity Leave (12 weeks)\n- 8 weeks paid + 4 weeks unpaid\n- With GitLab Parental Leave, eligible team members receive up to 16 weeks paid\nHow to Apply\n\n[2] GitLab BV (Belgium) Benefits > Time Off & Leave Benefits > Parental Leave\nMaternity Leave Details\nMaternity Leave\n- 15 weeks total: up to 6 weeks before the due date (only the last week is compulsory) and 9 compulsory weeks after the birth. Optional weeks not taken before the birth move to after it. For multiple births: 17 weeks, extendable to 19, with up to 8 weeks before the due date (FPS Employment)\n- For team members with 6+ months tenure: 100% salary for up to 16 weeks\n- Runs concurrently with GitLab Parental Leave\n- Request via Workday 3 months before start date\nPaternity/Co-Parent Leave Details\n\n[3] GitLab Ireland Ltd > Growing Family Leaves > Maternity Leave\nGitLab provides comprehensive maternity leave support that goes beyond statutory requirements.\nStatutory Entitlement\n- 26 weeks ordinary maternity leave\n- Additional 16 weeks unpaid leave available\n- Must start 2 weeks before due date\n- Minimum 4 weeks after birth\nGitLab Support\n- 100% salary for up to 16 weeks (includes state benefit top-up)\n- State Maternity Benefit: see the current weekly rate on gov.ie (subject to PRSI)\n- Support throughout your leave journey\nHow to Apply\n1. Notify leaves@gitlab.com with start/end dates\n\n[4] GitLab GK (Japan) Benefits > Financial Security Benefits\nCovers unemployment benefits, childcare leave allowance, nursing care leave allowance, and education/training support.\n## Family & Life Transition Support\nMaternity Leave & Benefits\nOverview\nTake 14 weeks of protected maternity leave with two-thirds of your base salary through government allowance.\nEligibility\n- All pregnant GitLab GK team members\n- Available regardless of employment length\nKey Features\nLeave starts 6 weeks before due date. Government provides 2/3 salary during entire leave period.\nHow to Access\n1. Plan: Leave begins 6 weeks before delivery\n2. Apply: Submit government allowance application\n\n[5] GitLab France S.A.S. > Growing Family Leaves > Maternity Leave\nEligibility Requirements\n- All pregnant team members\n- Coverage begins from hire date\n- Must submit leave request 30 days in advance\nLeave Entitlement\n- First or second child: 16 weeks (6 weeks before birth, 10 weeks after)\n- Third child: 26 weeks (8 weeks before birth, 18 weeks after)\n- Twins: 34 weeks (12 weeks before birth, 22 weeks after)\n- Triplets or more: 46 weeks (24 weeks before birth, 22 weeks after)\n- GitLab supplements social security benefits to provide 100% salary for first 16 weeks\n- Review eligibility for social security benefits\n\nQuestion: How many weeks of maternity leave do team members in Spain get?",
+  "date": "2026-12-20T10:35:25.967Z",
+  "reply": {
+    "text": "{\n  \"answerable\": false,\n  \"answer\": \"The provided passages do not contain information about maternity leave for team members in Spain.\",\n  \"citations\": []\n}",
+    "finish": "stop",
+    "inputTokens": 881,
+    "outputTokens": 39
+  }
+}

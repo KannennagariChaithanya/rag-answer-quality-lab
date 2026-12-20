@@ -1,0 +1,36 @@
+{
+  "provider": "gemini",
+  "model": "gemini-3.5-flash-lite",
+  "schema": {
+    "type": "object",
+    "properties": {
+      "answerable": {
+        "type": "boolean"
+      },
+      "answer": {
+        "type": "string"
+      },
+      "citations": {
+        "type": "array",
+        "items": {
+          "type": "integer"
+        }
+      }
+    },
+    "required": [
+      "answerable",
+      "answer",
+      "citations"
+    ],
+    "additionalProperties": false
+  },
+  "system": "You answer questions about GitLab's employee handbook using only the numbered passages you are given.\nAnswer in one or two sentences, including any amount, limit or condition that matters, and list the numbers of the passages you used in \"citations\".\nIf the passages do not contain the answer, set \"answerable\" to false, say what is missing in \"answer\", and leave \"citations\" empty. Do not fill gaps from your own knowledge.",
+  "user": "Passages:\n\n[1] Global Travel and Expense Policy > Approved WFH Equipment List > Internet\n- If co-working space is used together with a combination of working from home, we will allow the reimbursement of the internet cost for where you spend most of your time. i.e. if you expense a co-working space for a full month then internet for home cannot be expensed. If you expense co-work for a few days in a month then home internet can be expensed in full.\n- Team members for GitLab GmbH (Germany) should refer to this page for their country's specific guidelines of this expense.\nExpense Type / Navan Policy Category: Internet access\n\n[2] Global Travel and Expense Policy > 4. PROCEDURES > 4.1 NON-TRAVEL RELATED EXPENSES > Co-Working Space - Monthly\n- If co-working space is used together with a combination of working from home, we will allow the reimbursement of the internet cost for where you spend most of your time. i.e. if you expense a co-working space for a full month then internet for home cannot be expensed. If you expense co-work for a few days in a month then home internet can be expensed in full.\n- Expense Type / Navan Policy Category: Co-working Space - Monthly\n- GL Code NON-COGS: 6076 - Coworking Space\n\n[3] Global Travel and Expense Policy > 4. PROCEDURES > 4.1 NON-TRAVEL RELATED EXPENSES > Equipment\n- These amounts were set after a thorough analysis and review of Team Members' expense data during the previous two years and benchmarked with other remote companies. Anything over this amount will be at the expense of the Team Member and no exceptions will be made.\n- As you onboard and start your GitLab journey, new hires will receive a 1,500 USD (or equivalent local currency) stipend to help you towards setting up your home office in your first year. Purchase the items you need using your own funds and submit a claim in Navan for reimbursement. Select the Expense Type: Work From Home – New Hire Stipend.\n\n[4] Global Travel and Expense Policy > Approved Office Supplies List > Phone Service\n- If itemized bill is not available, then the costs will only be reimbursed for the element relating to Phone Service, i.e. if you pay for tv, internet and phone, the invoice should be divided by 3/# of services and we will pay this value only.\n- Only the employee's portion of a family plan is reimbursable. For family plans, always identify the line you are requesting payment for. Claim the actual cost of that specific line (up to the policy limit), not the full policy limit.\n- Actual cell phone, phone accessories, and monthly hardware costs are not reimbursable.\n\n[5] GitLab BV (Belgium) Benefits > Time Off & Leave Benefits > Vacation Leave\n20 statutory vacation days annually, runs concurrently with GitLab PTO.\nVacation Leave Details\n- 20 statutory days, front-loaded annually for full-time team members and does not carry over to the next calendar year\n- Vacation certificate provided for job transitions\n- Runs concurrently with GitLab PTO\n### Circumstantial Leave (Klein Verlet)\nPaid leave for personal matters per klein verlet regulations.\nHow to Request Circumstantial Leave\nHow to Request\n1. Navigate to \"Request Absence\" in Workday\n\nQuestion: I paid $960 up front for a year of home internet. How should I claim it?",
+  "date": "2026-12-20T10:34:02.584Z",
+  "reply": {
+    "text": "{\n  \"answerable\": false,\n  \"answer\": \"The provided passages explain how to handle internet reimbursement when combining a co-working space and working from home, but they do not provide specific instructions on how to claim an upfront annual payment of $960 for home internet.\",\n  \"citations\": []\n}",
+    "finish": "stop",
+    "inputTokens": 837,
+    "outputTokens": 68
+  }
+}

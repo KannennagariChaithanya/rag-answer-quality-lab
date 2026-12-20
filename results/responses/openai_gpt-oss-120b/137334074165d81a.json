@@ -1,0 +1,29 @@
+{
+  "provider": "groq",
+  "model": "openai/gpt-oss-120b",
+  "schema": {
+    "type": "object",
+    "properties": {
+      "reason": {
+        "type": "string"
+      },
+      "correct": {
+        "type": "boolean"
+      }
+    },
+    "required": [
+      "reason",
+      "correct"
+    ],
+    "additionalProperties": false
+  },
+  "system": "You compare an answer with a reference answer that is known to be right.\nGive a short reason, then set \"correct\" to true only if the answer gives every key fact in the reference and contradicts none of them. Different wording is fine. Ignore extra details that the reference does not mention.",
+  "user": "Question: How many paid sick days does GitLab's own policy give everyone?\n\nReference answer: Up to 25 in a rolling 12-month period\n\nAnswer to check: Each GitLab team member may use up to 25 paid sick days, available from their first day of work, with eligibility calculated on a rolling 12-month period.",
+  "date": "2026-12-20T11:06:11.668Z",
+  "reply": {
+    "text": "{\"correct\":true,\"reason\":\"The answer states up to 25 paid sick days and specifies a rolling 12‑month period, which matches the reference answer and adds no contradictory information.\"}",
+    "finish": "stop",
+    "inputTokens": 298,
+    "outputTokens": 142
+  }
+}

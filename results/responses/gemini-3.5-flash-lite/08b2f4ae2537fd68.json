@@ -1,0 +1,36 @@
+{
+  "provider": "gemini",
+  "model": "gemini-3.5-flash-lite",
+  "schema": {
+    "type": "object",
+    "properties": {
+      "answerable": {
+        "type": "boolean"
+      },
+      "answer": {
+        "type": "string"
+      },
+      "citations": {
+        "type": "array",
+        "items": {
+          "type": "integer"
+        }
+      }
+    },
+    "required": [
+      "answerable",
+      "answer",
+      "citations"
+    ],
+    "additionalProperties": false
+  },
+  "system": "You answer questions about GitLab's employee handbook using only the numbered passages you are given.\nAnswer in one or two sentences, including any amount, limit or condition that matters, and list the numbers of the passages you used in \"citations\".\nIf the passages do not contain the answer, set \"answerable\" to false, say what is missing in \"answer\", and leave \"citations\" empty. Do not fill gaps from your own knowledge.",
+  "user": "Passages:\n\n[1] Global Travel and Expense Policy > 4. PROCEDURES > 4.1 NON-TRAVEL RELATED EXPENSES > Equipment\n- Existing Team Members will get a yearly refresh of 500 USD (or equivalent local currency) to purchase upgrades, replacements, or enhancements to your home office setup. This only applies to Team Members who have been employed the entire previous calendar year. This excludes laptops - please connect with the IT team if you require a replacement laptop.\n- We want you to set up your office the way you want it. Although we don't want to put any restrictions regarding which office equipment you may purchase, we would like to outline what is covered under the term Office Equipment.\n\n[2] Sponsored Travel > Booking Sponsored Travel > Meals and Incidental Expenses (M&IE)\nFirst and last day of travel will be reimbursed.\nDeparture day – the day you leave your home or office.\nReturn day – the day you return to your home or office.\nIncidentals\n\n[3] Global Travel and Expense Policy > 4. PROCEDURES > 4.1 NON-TRAVEL RELATED EXPENSES > Equipment > New Hires- 1,500 USD (or equivalent local currency) Guidelines\n- Please ensure any equipment purchased is compliant with policy. See below for listing.\n##### Existing Team Members- 500 USD (or equivalent local currency) Refresh Guidelines\n- This is a yearly refresh amount. It will reset at the beginning of each calendar year (January 1 to December 31).\n- The Navan Virtual Card cannot be used for the yearly refresh. Team Members should use their own method of payment and submit their expenses in Navan.\n- Any unused funds will not roll over to the next year.\n\n[4] Global Travel and Expense Policy > 4. PROCEDURES > 4.1 NON-TRAVEL RELATED EXPENSES > Equipment\n- If you have any doubts please connect with the Expense Team by submitting a request under the `Expenses -> Home Office Equipment` page of Compass. Please note that these purchases are still reviewed by your manager and accounting teams, and any misappropriation of these funds will be flagged.\n##### New Hires- 1,500 USD (or equivalent local currency) Guidelines\n- Purchase the items you need using your own funds and submit a claim in Navan for reimbursement. Select the Expense Type: Work From Home – New Hire Stipend.\n\n[5] GitLab Offboarding FAQ > Compensation - Payroll > When will I receive (if applicable) commission payment(s)?\nAny final commissions earned up until your last working day will be paid (directly deposited) in the next month's commission payroll cycle based on your location. Commissions are paid one month in arrears, so for example, if your last day is January 7, any January commissions would be paid in February. If you have any questions on this payment, please contact Sales Commissions at `sales-comp@gitlab.com`.\n\nQuestion: I joined GitLab last May. Can I claim the $500 home office refresh this January?",
+  "date": "2026-12-20T10:33:36.362Z",
+  "reply": {
+    "text": "{\n  \"answerable\": true,\n  \"answer\": \"No, you cannot claim the $500 yearly refresh this January because it only applies to team members who have been employed the entire previous calendar year.\",\n  \"citations\": [1]\n}",
+    "finish": "stop",
+    "inputTokens": 734,
+    "outputTokens": 56
+  }
+}

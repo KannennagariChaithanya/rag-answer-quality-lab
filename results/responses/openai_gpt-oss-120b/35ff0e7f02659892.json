@@ -1,0 +1,29 @@
+{
+  "provider": "groq",
+  "model": "openai/gpt-oss-120b",
+  "schema": {
+    "type": "object",
+    "properties": {
+      "reason": {
+        "type": "string"
+      },
+      "correct": {
+        "type": "boolean"
+      }
+    },
+    "required": [
+      "reason",
+      "correct"
+    ],
+    "additionalProperties": false
+  },
+  "system": "You compare an answer with a reference answer that is known to be right.\nGive a short reason, then set \"correct\" to true only if the answer gives every key fact in the reference and contradicts none of them. Different wording is fine. Ignore extra details that the reference does not mention.",
+  "user": "Question: How much can I spend on books per year?\n\nReference answer: $60 per year, for books used to optimise your job position\n\nAnswer to check: GitLab team members can spend up to $100 USD per year on work-related books and subscriptions.",
+  "date": "2026-12-20T10:18:36.182Z",
+  "reply": {
+    "text": "{\"correct\":false,\"reason\":\"The answer states a $100 per year limit, which contradicts the reference’s $60 per year amount; thus it does not match the key fact.\"}",
+    "finish": "stop",
+    "inputTokens": 282,
+    "outputTokens": 179
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "provider": "groq",
+  "model": "openai/gpt-oss-120b",
+  "schema": {
+    "type": "object",
+    "properties": {
+      "reason": {
+        "type": "string"
+      },
+      "correct": {
+        "type": "boolean"
+      }
+    },
+    "required": [
+      "reason",
+      "correct"
+    ],
+    "additionalProperties": false
+  },
+  "system": "You compare an answer with a reference answer that is known to be right.\nGive a short reason, then set \"correct\" to true only if the answer gives every key fact in the reference and contradicts none of them. Different wording is fine. Ignore extra details that the reference does not mention.",
+  "user": "Question: My country's full allowance is 12 public holidays. I joined with 146 days left in the year. How many public holidays do I get this year?\n\nReference answer: 5 days (12 x 146/365 = 4.8, rounded up)\n\nAnswer to check: Team members receive a pro-rated amount of public holidays based on the number of days remaining in the year when they join, calculated as the fraction of days left divided by 365, multiplied by the country's full allowance.",
+  "date": "2026-12-20T10:26:54.223Z",
+  "reply": {
+    "text": "{\"correct\":false,\"reason\":\"The answer describes the pro‑ration method but does not state the resulting number of holidays (5 days) given in the reference.\"}",
+    "finish": "stop",
+    "inputTokens": 331,
+    "outputTokens": 211
+  }
+}

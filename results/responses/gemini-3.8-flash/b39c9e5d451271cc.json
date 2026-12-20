@@ -1,0 +1,36 @@
+{
+  "provider": "gemini",
+  "model": "gemini-3.8-flash",
+  "schema": {
+    "type": "object",
+    "properties": {
+      "answerable": {
+        "type": "boolean"
+      },
+      "answer": {
+        "type": "string"
+      },
+      "citations": {
+        "type": "array",
+        "items": {
+          "type": "integer"
+        }
+      }
+    },
+    "required": [
+      "answerable",
+      "answer",
+      "citations"
+    ],
+    "additionalProperties": false
+  },
+  "system": "You answer questions about GitLab's employee handbook from what you already know.\nAnswer in one or two sentences, including any amount, limit or condition that matters. Leave \"citations\" empty.\nIf you do not know the answer, set \"answerable\" to false rather than guessing.",
+  "user": "Question: I'm in New Zealand and was signed up to KiwiSaver automatically. How long do I have to opt out?",
+  "date": "2026-12-20T10:17:48.541Z",
+  "reply": {
+    "text": "{\"answerable\": true, \"answer\": \"If you are automatically enrolled in KiwiSaver, you can opt out on or after day 14 and on or before day 56 of starting your employment.\", \"citations\": []}",
+    "finish": "stop",
+    "inputTokens": 87,
+    "outputTokens": 279
+  }
+}

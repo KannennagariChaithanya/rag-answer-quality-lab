@@ -1,0 +1,29 @@
+{
+  "name": "rag-answer-quality-lab",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "test": "node --test src/*.test.ts",
+    "eval:retrieval": "node src/eval-retrieval.ts",
+    "check-keys": "node --env-file-if-exists=.env src/check-keys.ts",
+    "review": "node src/review.ts",
+    "ask": "node --env-file-if-exists=.env src/ask.ts",
+    "eval:answers": "node --env-file-if-exists=.env src/eval-answers.ts",
+    "labels": "node src/labels.ts"
+  },
+  "dependencies": {
+    "@google/genai": "^3.12.0",
+    "@huggingface/tokenizers": "^0.2.0",
+    "groq-sdk": "^1.6.0",
+    "onnxruntime-web": "^1.31.1"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "typescript": "^7.1.2"
+  }
+}

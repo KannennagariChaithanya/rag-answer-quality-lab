@@ -1,0 +1,29 @@
+{
+  "provider": "groq",
+  "model": "openai/gpt-oss-120b",
+  "schema": {
+    "type": "object",
+    "properties": {
+      "reason": {
+        "type": "string"
+      },
+      "correct": {
+        "type": "boolean"
+      }
+    },
+    "required": [
+      "reason",
+      "correct"
+    ],
+    "additionalProperties": false
+  },
+  "system": "You compare an answer with a reference answer that is known to be right.\nGive a short reason, then set \"correct\" to true only if the answer gives every key fact in the reference and contradicts none of them. Different wording is fine. Ignore extra details that the reference does not mention.",
+  "user": "Question: I'm going to a conference through the Growth and Development fund. Does the fund pay for my hotel, and what is the nightly limit?\n\nReference answer: No, the hotel is expensed separately under the travel policy; up to $300 USD per night\n\nAnswer to check: The Growth and Development fund does cover hotel accommodations for conferences, but there is no specific nightly limit mentioned in the policy.",
+  "date": "2026-12-20T10:21:14.639Z",
+  "reply": {
+    "text": "{\"correct\":false,\"reason\":\"The answer states the fund covers hotel and mentions no nightly limit, which contradicts the reference that says the fund does NOT cover hotel and the limit is up to $300 per night.\"}",
+    "finish": "stop",
+    "inputTokens": 310,
+    "outputTokens": 183
+  }
+}

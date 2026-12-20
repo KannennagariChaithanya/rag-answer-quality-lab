@@ -1,0 +1,1117 @@
+[
+  {
+    "q": {
+      "id": "s01",
+      "type": "single",
+      "split": "dev",
+      "question": "How much is the monthly healthcare allowance for team members in Belgium?",
+      "answer": "€70 gross per month",
+      "evidence": [
+        [
+          {
+            "doc": "total-rewards_benefits_general-and-entity-benefits_bv-benefits-belgium",
+            "quote": "€70 monthly gross allowance"
+          }
+        ]
+      ],
+      "verified": true
+    },
+    "found": true,
+    "docs": {
+      "reply": {
+        "answerable": true,
+        "answer": "Team members in Belgium receive a monthly healthcare allowance of €70.",
+        "citations": [
+          1
+        ]
+      },
+      "claims": [
+        {
+          "claim": "Team members in Belgium receive a monthly healthcare allowance of €70.",
+          "reason": "Passage [1] states a monthly healthcare allowance of €70 for all GitLab Belgium team members.",
+          "supported": true
+        }
+      ],
+      "ok": true
+    },
+    "memory": {
+      "reply": {
+        "answerable": false,
+        "answer": "",
+        "citations": []
+      },
+      "ok": false
+    },
+    "passages": [
+      {
+        "id": "total-rewards_benefits_general-and-entity-benefits_bv-benefits-belgium#0",
+        "docId": "total-rewards_benefits_general-and-entity-benefits_bv-benefits-belgium",
+        "heading": "GitLab BV (Belgium) Benefits > We've Got You Covered",
+        "text": "*Clear benefits, real support*\nGitLab's comprehensive benefits support you at every stage of life—with transparent information when you need it most.\n## Healthcare Benefits\n### Healthcare Allowance\nMonthly healthcare allowance of €70 providing flexibility to choose your own healthcare plan.\nHealthcare Allowance Details\nEligibility\n- All GitLab Belgium team members\n- Effective from hire date\n- Continues during sick leave or unpaid parental leave\nKey Features\n- €70 monthly gross allowance\n- Paid automatically via payroll (subject to taxation)\n- No documentation required"
+      },
+      {
+        "id": "total-rewards_benefits_general-and-entity-benefits_bv-benefits-belgium#1",
+        "docId": "total-rewards_benefits_general-and-entity-benefits_bv-benefits-belgium",
+        "heading": "GitLab BV (Belgium) Benefits > Healthcare Benefits > Healthcare Allowance",
+        "text": "- Prorated for mid-month starts/terminations\nQuestions?\nContact total-rewards@gitlab.com\n## Financial Security\n### Mandatory Indexation\nWages automatically adjust by 2% to maintain purchasing power under Joint Industrial Committee 227 (JIC 227).\nIndexation Details\nBelgian team members fall under Joint Industrial Committee 227 (JIC 227). Wages automatically adjust by 2% when the smoothed health index reaches pivot numbers to maintain purchasing power. May be processed as part of Annual Compensation Review."
+      },
+      {
+        "id": "total-rewards_benefits_general-and-entity-benefits_bv-benefits-netherlands#2",
+        "docId": "total-rewards_benefits_general-and-entity-benefits_bv-benefits-netherlands",
+        "heading": "GitLab BV (Netherlands) Benefits > Health & Wellbeing > Medical Allowance",
+        "text": "Full-time Netherlands team members receive a EUR 150 gross monthly allowance to help cover healthcare costs.\nEligibility Requirements\n* Full-time employment status\n* Based in the Netherlands\nCoverage & Key Features\n* EUR 150 gross monthly payment via payroll\n* No documentation required\n* Continues during sick pay or unpaid parental leave\n* Prorated for mid-month starts/terminations\n* Subject to standard tax withholding\nImportant Details\n* You must still purchase your own basisverzekering (basic health insurance) as required by Dutch law"
+      },
+      {
+        "id": "total-rewards_benefits_general-and-entity-benefits_bv-benefits-netherlands#3",
+        "docId": "total-rewards_benefits_general-and-entity-benefits_bv-benefits-netherlands",
+        "heading": "GitLab BV (Netherlands) Benefits > Health & Wellbeing > Medical Allowance",
+        "text": "* Not having health insurance can result in fines from the Sociale Verzekeringsbank\n### CZ Collective Healthcare Policy\nGitLab partners with CZ to offer discounted supplementary insurance rates through our collective policy.\nEligibility Requirements\n* All GitLab Netherlands team members\n* Can include dependents\nCoverage & Key Features\n* Discounted rates on supplementary insurance\n* Direct payment to CZ via bank account\n* Annual enrollment period (end of year)\n* Not obligatory - you can choose any approved provider\nHow to Enroll/Access"
+      },
+      {
+        "id": "people-group_contracts-probation-periods#63",
+        "docId": "people-group_contracts-probation-periods",
+        "heading": "Contracts, Background Screenings, Probation Periods & PIAA (Proprietary Information and Assignment Agreement) > Netherlands Renewal Process",
+        "text": "- Be sure to write both the Start date and Birth date of the team member in the Month DD, YYYY format to prevent confusion.\n- Check whether the team member is currently paid the holiday allowance monthly. If yes, confirm with the team member whether we can update to yearly. If the team member agrees to update, ensure to update pay frequency. If no, confirm okay with Legal - Employment and ensure to add correct wording to this effect in new contract. To streamline the process all team members should receive the holiday allowance yearly.\n- Remove any wording regarding Probation Period if applicable."
+      }
+    ]
+  },
+  {
+    "q": {
+      "id": "s04",
+      "type": "single",
+      "split": "dev",
+      "question": "I'm in New Zealand and was signed up to KiwiSaver automatically. How long do I have to opt out?",
+      "answer": "Within the first 56 days",
+      "evidence": [
+        [
+          {
+            "doc": "total-rewards_benefits_general-and-entity-benefits_pty-benefits-new-zealand",
+            "quote": "You're automatically enrolled but can opt out within first 56 days"
+          }
+        ]
+      ],
+      "verified": true
+    },
+    "found": true,
+    "docs": {
+      "reply": {
+        "answerable": true,
+        "answer": "You can opt out of the KiwiSaver scheme within your first 56 days of employment by following the process on the IRD website.",
+        "citations": [
+          1,
+          2
+        ]
+      },
+      "claims": [
+        {
+          "claim": "You can opt out of the KiwiSaver scheme within your first 56 days of employment by following the process on the IRD website.",
+          "reason": "Passages [1] and [2] state that automatic enrollment can be opted out within the first 56 days and that the opt‑out process is done via the IRD website.",
+          "supported": true
+        }
+      ],
+      "ok": true
+    },
+    "memory": {
+      "reply": {
+        "answerable": true,
+        "answer": "New Zealand employees who are automatically enrolled in KiwiSaver have a window between day 14 and week 8 of their employment to opt out.",
+        "citations": []
+      },
+      "ok": true
+    },
+    "passages": [
+      {
+        "id": "total-rewards_benefits_general-and-entity-benefits_pty-benefits-new-zealand#4",
+        "docId": "total-rewards_benefits_general-and-entity-benefits_pty-benefits-new-zealand",
+        "heading": "GitLab PTY Ltd. Benefits - New Zealand > Health & Wellbeing > Medical Coverage",
+        "text": "- Administration Resources for Total Rewards & Payroll\n## Financial Security\n### KiwiSaver (Pension)\nNew Zealand's retirement savings scheme designed to build your financial security, with GitLab contributing on top of your salary to support your long-term financial wellbeing.\nHow Your KiwiSaver Works\nGitLab's Contribution:\n- Rate: 3% of your base salary (paid on top of your salary)\n- Automatic enrollment: You're automatically enrolled but can opt out within first 56 days\nYour Contribution Options:"
+      },
+      {
+        "id": "total-rewards_benefits_general-and-entity-benefits_pty-benefits-new-zealand#5",
+        "docId": "total-rewards_benefits_general-and-entity-benefits_pty-benefits-new-zealand",
+        "heading": "GitLab PTY Ltd. Benefits - New Zealand > Financial Security > KiwiSaver (Pension)",
+        "text": "- Rates: Choose 3%, 4%, 6%, 8%, or 10% of before-tax pay\n- Default: 3% if no rate selected\n- Deduction: Taken from your before-tax pay by GitLab\nOpting Out: If you wish to opt out of KiwiSaver, follow the process on IRD website within your first 56 days of employment."
+      },
+      {
+        "id": "total-rewards_benefits_general-and-entity-benefits_pty-benefits-new-zealand#6",
+        "docId": "total-rewards_benefits_general-and-entity-benefits_pty-benefits-new-zealand",
+        "heading": "GitLab PTY Ltd. Benefits - New Zealand > Financial Security > KiwiSaver (Pension)",
+        "text": "Note: Both employee and employer KiwiSaver contributions are calculated as a percentage of gross pay and shown on the payslip. However, ESCT (Employer Superannuation Contribution Tax) is applied to the employer contribution; that tax treatment can make the employer line look lower on the payslip or in the KiwiSaver transaction history.\n### Life Insurance Information\nGitLab does not plan at this time to offer Life Insurance benefits because New Zealanders can access government payments and services to help if they get ill, injured or have a disability.\nAvailable Support"
+      },
+      {
+        "id": "total-rewards_benefits_general-and-entity-benefits_pty-benefits-new-zealand#7",
+        "docId": "total-rewards_benefits_general-and-entity-benefits_pty-benefits-new-zealand",
+        "heading": "GitLab PTY Ltd. Benefits - New Zealand > Financial Security > Life Insurance Information",
+        "text": "New Zealanders can access government payments and services for illness, injury, or disability support.\nMany New Zealanders choose to access life insurance through their KiwiSaver provider or other personal arrangements.\n## Engineering-Specific Benefits\n### On-Call Support (Engineering Only)\nCompliance with New Zealand employment law for on-call work, including required compensation for public holiday work and overtime situations.\nOn-Call Support Key Details"
+      },
+      {
+        "id": "total-rewards_benefits_general-and-entity-benefits_ltd-benefits-uk#27",
+        "docId": "total-rewards_benefits_general-and-entity-benefits_ltd-benefits-uk",
+        "heading": "GitLab LTD (UK) Benefits > Financial Security > Pension Scheme",
+        "text": "If you decide to opt out of the scheme you can do this within one month of the enrollment date by following the instructions in the information from Scottish Widows. The Opt Out deadlines are:\n- You have four weeks from when the Scottish Widows welcome letter is dated.\n- If you do opt out by this date, any contributions that have already been taken from your pay will be returned to you and you’ll be treated as if you had never joined the pension scheme."
+      }
+    ]
+  },
+  {
+    "q": {
+      "id": "s08",
+      "type": "single",
+      "split": "dev",
+      "question": "How long is maternity leave in France if I'm expecting triplets?",
+      "answer": "46 weeks: 24 before the birth and 22 after",
+      "evidence": [
+        [
+          {
+            "doc": "total-rewards_benefits_general-and-entity-benefits_france-sas",
+            "quote": "Triplets or more: 46 weeks"
+          }
+        ]
+      ],
+      "verified": true
+    },
+    "found": true,
+    "docs": {
+      "reply": {
+        "answerable": true,
+        "answer": "For triplets or more, the maternity leave entitlement is 46 weeks, consisting of 24 weeks before birth and 22 weeks after.",
+        "citations": [
+          1
+        ]
+      },
+      "claims": [
+        {
+          "claim": "For triplets or more, the maternity leave entitlement is 46 weeks, consisting of 24 weeks before birth and 22 weeks after.",
+          "reason": "Passage [1] states \"Triplets or more: 46 weeks (24 weeks before birth, 22 weeks after)\" which directly matches the claim.",
+          "supported": true
+        }
+      ],
+      "ok": true
+    },
+    "memory": {
+      "reply": {
+        "answerable": true,
+        "answer": "In France, maternity leave for expecting triplets or more is 46 weeks in total.",
+        "citations": []
+      },
+      "ok": true
+    },
+    "passages": [
+      {
+        "id": "total-rewards_benefits_general-and-entity-benefits_france-sas#9",
+        "docId": "total-rewards_benefits_general-and-entity-benefits_france-sas",
+        "heading": "GitLab France S.A.S. > Growing Family Leaves > Maternity Leave",
+        "text": "Eligibility Requirements\n- All pregnant team members\n- Coverage begins from hire date\n- Must submit leave request 30 days in advance\nLeave Entitlement\n- First or second child: 16 weeks (6 weeks before birth, 10 weeks after)\n- Third child: 26 weeks (8 weeks before birth, 18 weeks after)\n- Twins: 34 weeks (12 weeks before birth, 22 weeks after)\n- Triplets or more: 46 weeks (24 weeks before birth, 22 weeks after)\n- GitLab supplements social security benefits to provide 100% salary for first 16 weeks\n- Review eligibility for social security benefits"
+      },
+      {
+        "id": "total-rewards_benefits_general-and-entity-benefits_france-sas#12",
+        "docId": "total-rewards_benefits_general-and-entity-benefits_france-sas",
+        "heading": "GitLab France S.A.S. > Growing Family Leaves > Paternity Leave",
+        "text": "4. Provide required documentation to leaves@gitlab.com\n### Additional Birth Leave (congé supplémentaire de naissance)\nEffective 1 July 2026 — Applies to children born or adopted on or after 1 January 2026. After exhausting their statutory Maternity, Paternity, or Adoption Leave, eligible team members may take Additional Birth Leave to continue caring for their new child.\nEligibility Requirements\n- All team members who have exhausted their statutory Maternity, Paternity, or Adoption Leave for a child born or adopted on or after 1 January 2026\n- No minimum length of service requirement\nLeave Entitlement"
+      },
+      {
+        "id": "total-rewards_benefits_general-and-entity-benefits_france-sas#4",
+        "docId": "total-rewards_benefits_general-and-entity-benefits_france-sas",
+        "heading": "GitLab France S.A.S. > Health & Wellbeing > Life Insurance and Disability",
+        "text": "- Short-term and Long-term Disability protection\n- 100% employer-paid premiums\n- View complete plan details and policy documents\nHow to Enroll/Access\n- GitLab France S.A.S. team members can review statutory requirements for paid time off in relation to vacation.\n- GitLab France S.A.S. team members should be aware of their applicable leave categories and can review the requirements for logging time away from work and the suggested order for using leave balances. (*_internally accessible only_)"
+      },
+      {
+        "id": "total-rewards_benefits_general-and-entity-benefits_france-sas#10",
+        "docId": "total-rewards_benefits_general-and-entity-benefits_france-sas",
+        "heading": "GitLab France S.A.S. > Growing Family Leaves > Maternity Leave",
+        "text": "How to Apply\n1. Submit \"Parental Leave\" request in Workday at least 30 days before leave start date\n2. Review GitLab's Parental Leave policy\n3. Apply for social security benefits as applicable\n4. Provide required documentation to leaves@gitlab.com\n### Paternity Leave\nEligibility Requirements\n- All team members after birth of child\n- Includes births to spouse, common-law partner, or PACS partner\n- Must submit leave request 30 days in advance\nLeave Entilement\n- Total leave: 28 days (35 days for multiple births)"
+      },
+      {
+        "id": "total-rewards_benefits_general-and-entity-benefits_france-sas#1",
+        "docId": "total-rewards_benefits_general-and-entity-benefits_france-sas",
+        "heading": "GitLab France S.A.S. > Health & Wellbeing > Supplementary Medical Insurance",
+        "text": "GitLab provides comprehensive supplementary medical insurance through AXA Health Insurance to enhance your healthcare coverage beyond the French social security system. This valuable coverage includes medical, vision, dental, and maternity benefits designed to support your health and wellness needs.\nEligibility Requirements\n- All GitLab France S.A.S. team members\n- Coverage begins from your hire date\n- Spouse and children eligible for dependent coverage\nCoverage & Key Features\n- 100% employer-paid coverage for team members\n- 66% employer contribution for dependent premiums\n- Comprehensive medical, vision, and dental coverage\n- Maternity and preventive care benefits"
+      }
+    ]
+  },
+  {
+    "q": {
+      "id": "s12",
+      "type": "single",
+      "split": "dev",
+      "question": "On what date do my Modern Health sessions reset?",
+      "answer": "March 20 each year",
+      "evidence": [
+        [
+          {
+            "doc": "total-rewards_benefits_modern-health",
+            "quote": "Benefits reset annually on March 20"
+          }
+        ]
+      ],
+      "verified": true
+    },
+    "found": true,
+    "docs": {
+      "reply": {
+        "answerable": true,
+        "answer": "Modern Health benefits reset annually on March 20, and unused sessions do not roll over.",
+        "citations": [
+          1
+        ]
+      },
+      "claims": [
+        {
+          "claim": "Modern Health benefits reset annually on March 20",
+          "reason": "Passage [1] explicitly states \"Benefits reset annually on March 20\"",
+          "supported": true
+        },
+        {
+          "claim": "Unused sessions do not roll over",
+          "reason": "Passage [1] explicitly states \"Unused sessions do not roll over\"",
+          "supported": true
+        }
+      ],
+      "ok": true
+    },
+    "memory": {
+      "reply": {
+        "answerable": true,
+        "answer": "Modern Health sessions reset annually on the calendar year.",
+        "citations": []
+      },
+      "ok": false
+    },
+    "passages": [
+      {
+        "id": "total-rewards_benefits_modern-health#5",
+        "docId": "total-rewards_benefits_modern-health",
+        "heading": "Modern Health > Important Details",
+        "text": "Benefit Reset & Usage\n- Benefits reset annually on March 20\n- Unused sessions do not roll over\n- Sessions can be shared with family members (each counts toward your total)\n- 24-hour cancellation policy applies\n- Remember: GitLab PTO policy and non-linear workday structure support you in making time for mental health appointments\nGlobal Availability\n- Platform available in English and Spanish worldwide\n- Therapy matching available in-app for: US, Canada, Mexico, Costa Rica, France, India, South Korea, Japan, Australia, Ireland, and UK\n- Care team provides personalized matching for other locations\n- Most languages supported through direct provider coordination"
+      },
+      {
+        "id": "total-rewards_benefits_general-and-entity-benefits__index#3",
+        "docId": "total-rewards_benefits_general-and-entity-benefits__index",
+        "heading": "General & Entity Specific Benefits & Information > Company Wide Benefits - Available to All Team Members > Health & Wellness > Modern Health - Mental Health Support",
+        "text": "Mental health support that's there when you need it most. Our comprehensive program offers therapy sessions with licensed professionals, career and personal coaching, and wellness resources designed to support your wellbeing through all of life's ups and downs.\nModern Health Details\nCoverage: Available to all team members and their dependents worldwide\nKey Features:\n- See everything Modern Health offers on the Modern Health Handbook page\n- One-on-one therapy sessions with licensed therapists\n- Professional coaching for personal and career development\n- Self-guided courses and wellness resources\n- Family support including dependent coverage"
+      },
+      {
+        "id": "total-rewards_benefits_modern-health#1",
+        "docId": "total-rewards_benefits_modern-health",
+        "heading": "Modern Health > Eligibility",
+        "text": "- All GitLab team members from day one\n- Eligible family members including:\n- Spouse or legal/domestic partner\n- Children up to age 27\n- Partner's children up to age 27\n## Key Features\nProfessional Support That Fits Your Needs\n- 6 complimentary coaching sessions per year for personal and professional growth\n- 6 complimentary therapy sessions per year with licensed mental health professionals\n- Unlimited digital wellness programs including guided meditations and self-paced courses\n- Live group sessions (Circles) led by Modern Health professionals\n- 24/7 access to curated content and resources"
+      },
+      {
+        "id": "total-rewards_benefits_modern-health#0",
+        "docId": "total-rewards_benefits_modern-health",
+        "heading": "Modern Health > Mental Wellness Support",
+        "text": "GitLab provides comprehensive mental wellness support through Modern Health to help you navigate life's challenges with confidence. Whether you're managing everyday stress, working through career transitions, or supporting your family's wellbeing, our partnership gives you access to professional coaching, therapy, and digital wellness resources designed to support you at every stage of life.\nLearn More About Modern Health\nIntroducing Modern Health from Modern Health on Vimeo.\n- Information session for detailed guidance"
+      },
+      {
+        "id": "total-rewards_benefits_modern-health#8",
+        "docId": "total-rewards_benefits_modern-health",
+        "heading": "Modern Health > Contact Information",
+        "text": "Questions About Your Benefits\n- Modern Health Support: help@joinmodernhealth.com\n- GitLab Benefits Team: Compass\nPrivacy & Confidentiality Your privacy matters. GitLab does not receive individual usage data or know whether you're using Modern Health services. All conversations with coaches and therapists are confidential, with standard exceptions for safety concerns as required by law.\nTake Your First Step Mental wellness support designed to help you thrive. Register today and take the wellbeing assessment to get matched with the right resources for your needs.\n*Important: This summary provides key information about your Modern Health benefits. Complete terms and program details are available through the Modern Health platform and official program materials.*"
+      }
+    ]
+  },
+  {
+    "q": {
+      "id": "s15",
+      "type": "single",
+      "split": "dev",
+      "question": "How much can I spend on books per year?",
+      "answer": "$60 per year, for books used to optimise your job position",
+      "evidence": [
+        [
+          {
+            "doc": "finance_expenses",
+            "quote": "Limit is set to $60/year"
+          }
+        ]
+      ],
+      "verified": true
+    },
+    "found": true,
+    "docs": {
+      "reply": {
+        "answerable": true,
+        "answer": "Books are reimbursable if used to optimize your job position, with a limit set to $60 per year.",
+        "citations": [
+          2
+        ]
+      },
+      "claims": [
+        {
+          "claim": "Books are reimbursable if used to optimize your job position.",
+          "reason": "Passage 2 explicitly states that books are reimbursable if used to optimize your job position.",
+          "supported": true
+        },
+        {
+          "claim": "The limit is $60 per year.",
+          "reason": "Passage 2 explicitly states the limit is set to $60/year.",
+          "supported": true
+        }
+      ],
+      "ok": true
+    },
+    "memory": {
+      "reply": {
+        "answerable": true,
+        "answer": "GitLab team members can spend up to $100 USD per year on work-related books and subscriptions.",
+        "citations": []
+      },
+      "ok": false
+    },
+    "passages": [
+      {
+        "id": "people-group_learning-and-development_growth-and-development__index#20",
+        "docId": "people-group_learning-and-development_growth-and-development__index",
+        "heading": "Growth and Development Fund > FAQ > Can I use the G&D Fund to arrange training for my entire team?",
+        "text": "No. The G&D Fund is designed for individual career development, and team-wide training should be budgeted outside the G&D Fund.\n### How can I track my G&D spend?\nIf you want to know how much of your G&D Fund remains for the calendar year, reach out through the #learninganddevelopment slack channel."
+      },
+      {
+        "id": "finance_expenses#55",
+        "docId": "finance_expenses",
+        "heading": "Global Travel and Expense Policy > 4. PROCEDURES > CRO Organization Guidelines > Personal Bookings",
+        "text": "- In Navan, you have the ability to book Personal trips.\n- Note that when selecting this option, a personal credit card will be required at time of booking.\n- Personal trips will not have the option to be added to the GitLab invoice.\n### 4.1 NON-TRAVEL RELATED EXPENSES\n#### Books (Audio/E-Books included)\n- Books are reimbursable if used to optimize your job position.\n- Limit is set to $60/year.\nExpense Type / Navan Policy Category: Books, dues & subscriptions"
+      },
+      {
+        "id": "people-group_learning-and-development_growth-and-development__index#12",
+        "docId": "people-group_learning-and-development_growth-and-development__index",
+        "heading": "Growth and Development Fund > Types of Growth and Development reimbursements > Programming books",
+        "text": "Books related to programming, software development, and technical skills that support career development at GitLab can be reimbursed through the G&D Fund.\n### Coaching\nGitLab is currently contracted with SoundingBoard Coaching and we have a direct relationship with the vendor.\nCoaching through the G&D Fund is available to team members at the Manager level and above.\nIf you are seeking coaching, we strongly encourage you to use SoundingBoard Coaching. Because GitLab has a direct relationship with SoundingBoard, you will not need to put the cost on your personal credit card. The charge can be routed directly to the appropriate cost center."
+      },
+      {
+        "id": "people-group_time-off-and-absence_time-off-types#3",
+        "docId": "people-group_time-off-and-absence_time-off-types",
+        "heading": "Time Off Types > Flexible Paid Time Off (PTO) > Overview",
+        "text": "- We strongly recommend taking at least two consecutive weeks of time off and at minimum 25 days total throughout the year.\n### PTO Protocols (Planning and Coordination)\n- Discuss planned time off with your manager first and provide as much notice as possible, but at least twice as many days as your planned time off (e.g., 6 business days notice for 3 days off).\n- Coordinate with your team and stakeholders, especially during popular holiday periods.\n- Managers will evaluate PTO requests against team deliverables and business needs."
+      },
+      {
+        "id": "total-rewards_benefits_general-and-entity-benefits_pty-benefits-australia#17",
+        "docId": "total-rewards_benefits_general-and-entity-benefits_pty-benefits-australia",
+        "heading": "PTY LTD Benefits > Time Away & Leave Policies > Annual Leave",
+        "text": "- Full-time team members are entitled to 4 weeks paid annual leave in accordance with the Fair Work Act 2009 (Cth) per year of continuous service. This amount will be pro-rated for part-time team members by reference to the team member's ordinary hours of work.\n- Annual leave accrues progressively and accumulates from year to year."
+      }
+    ]
+  },
+  {
+    "q": {
+      "id": "s19",
+      "type": "single",
+      "split": "dev",
+      "question": "What budget do new joiners get to set up a home office?",
+      "answer": "$1,500 USD, in the first year",
+      "evidence": [
+        [
+          {
+            "doc": "finance_expenses",
+            "quote": "new hires will receive a 1,500 USD (or equivalent local currency) stipend"
+          }
+        ]
+      ],
+      "verified": true
+    },
+    "found": true,
+    "docs": {
+      "reply": {
+        "answerable": true,
+        "answer": "New hires receive a 1,500 USD (or equivalent local currency) stipend to help set up their home office in their first year.",
+        "citations": [
+          2
+        ]
+      },
+      "claims": [
+        {
+          "claim": "New hires receive a 1,500 USD (or equivalent local currency) stipend to help set up their home office in their first year.",
+          "reason": "Passage [2] explicitly states that new hires will receive a 1,500 USD (or equivalent local currency) stipend for home office setup in their first year.",
+          "supported": true
+        }
+      ],
+      "ok": true
+    },
+    "memory": {
+      "reply": {
+        "answerable": true,
+        "answer": "GitLaver new joiners receive a home office setup budget to purchase necessary equipment for working from home. The exact amount and eligible items are detailed in the GitLab handbook's hardware and equipment guidelines.",
+        "citations": []
+      },
+      "ok": false
+    },
+    "passages": [
+      {
+        "id": "finance_expenses#67",
+        "docId": "finance_expenses",
+        "heading": "Global Travel and Expense Policy > 4. PROCEDURES > 4.1 NON-TRAVEL RELATED EXPENSES > Equipment",
+        "text": "- Existing Team Members will get a yearly refresh of 500 USD (or equivalent local currency) to purchase upgrades, replacements, or enhancements to your home office setup. This only applies to Team Members who have been employed the entire previous calendar year. This excludes laptops - please connect with the IT team if you require a replacement laptop.\n- We want you to set up your office the way you want it. Although we don't want to put any restrictions regarding which office equipment you may purchase, we would like to outline what is covered under the term Office Equipment."
+      },
+      {
+        "id": "finance_expenses#66",
+        "docId": "finance_expenses",
+        "heading": "Global Travel and Expense Policy > 4. PROCEDURES > 4.1 NON-TRAVEL RELATED EXPENSES > Equipment",
+        "text": "- These amounts were set after a thorough analysis and review of Team Members' expense data during the previous two years and benchmarked with other remote companies. Anything over this amount will be at the expense of the Team Member and no exceptions will be made.\n- As you onboard and start your GitLab journey, new hires will receive a 1,500 USD (or equivalent local currency) stipend to help you towards setting up your home office in your first year. Purchase the items you need using your own funds and submit a claim in Navan for reimbursement. Select the Expense Type: Work From Home – New Hire Stipend."
+      },
+      {
+        "id": "people-group_offboarding_faq#26",
+        "docId": "people-group_offboarding_faq",
+        "heading": "GitLab Offboarding FAQ > Other > Do I need to return previously expensed Home Office Items?",
+        "text": "Please read about the laptop guidelines here. Home Office Items under $1000 USD per item don't need to get returned and are okay for you to keep. If you make a purchase that will cost GitLab $1000 USD per item (or over), this is classed as company property and you will be required to return the item(s) if you leave the company."
+      },
+      {
+        "id": "people-group_time-off-and-absence_time-away-philosophy#24",
+        "docId": "people-group_time-off-and-absence_time-away-philosophy",
+        "heading": "Time Away Philosophy > Workday: Single Source of Truth for Absence > Checking Team Availability",
+        "text": "To see who is out of office:\n1. Open Time Off by Deel in Slack\n1. Select \"Who's Out?\" from the Home section dropdown\n1. Click \"new search\" to view absences by #channel, @usergroup, or @username\n### Additional Manager Requirements\nAs a people manager, you may receive tasks through Workday. If you are going to be away from work for a prolonged period of time, you should set up a delegate in Workday to approve transactions during your absence. Please follow the instructions here, and remember to remove the delegate after returning to work!"
+      },
+      {
+        "id": "finance_expenses#86",
+        "docId": "finance_expenses",
+        "heading": "Global Travel and Expense Policy > Approved WFH Equipment List > Office Supplies & consumables",
+        "text": "- To maintain your home office equipment, certain items may be required from time to time. Please see list below for acceptable office supplies and consumables.\n- Limit is set at $50.00 per month.\n## Approved Office Supplies List\n### Office Supplies\n- Printer ink, toner, and paper\n- Stapler\n- Hole punch\n- Paperclips\n- Pens and pencils\n- Notebooks\n- Document shredding fees\nExpense Type / Navan Policy Category: Office Supplies"
+      }
+    ]
+  },
+  {
+    "q": {
+      "id": "s20",
+      "type": "single",
+      "split": "dev",
+      "question": "How long a holiday can I take before I need special permission?",
+      "answer": "Up to 25 consecutive calendar days, including weekends and holidays; longer needs special permission",
+      "evidence": [
+        [
+          {
+            "doc": "people-group_time-off-and-absence_time-off-types",
+            "quote": "for time off exceeding 25 consecutive calendar days"
+          }
+        ]
+      ],
+      "verified": true
+    },
+    "found": true,
+    "docs": {
+      "reply": {
+        "answerable": false,
+        "answer": "The provided passages do not specify the maximum length of a holiday you can take before needing special permission; they only mention that taking Flexible PTO exceeding 25 consecutive calendar days requires special permission.",
+        "citations": []
+      },
+      "claims": [],
+      "ok": false
+    },
+    "memory": {
+      "reply": {
+        "answerable": true,
+        "answer": "GitLab team members do not have a specific maximum limit on consecutive holiday days that automatically requires special permission, as time off is flexible and based on manager alignment and coverage.",
+        "citations": []
+      },
+      "ok": false
+    },
+    "passages": [
+      {
+        "id": "people-group_time-off-and-absence_time-off-types#2",
+        "docId": "people-group_time-off-and-absence_time-off-types",
+        "heading": "Time Off Types > Flexible Paid Time Off (PTO) > Overview",
+        "text": "- GitLab does not set a specific limit on the amount of PTO a team member can take per year. However, for time off exceeding 25 consecutive calendar days (including weekends and holidays), special permission is required from your Manager, People Business Partner, and the Absence Management Team at leaves@gitlab.com.\n- All team members are encouraged to take adequate time off to recharge.\n- Team members are not allowed to substitute PTO for sick time. If taking time off for medical needs or sick time, whether physical or mental-health-related, please follow our Sick Time Policy."
+      },
+      {
+        "id": "people-group_time-off-and-absence_time-off-types#8",
+        "docId": "people-group_time-off-and-absence_time-off-types",
+        "heading": "Time Off Types > Public Holiday > Overview",
+        "text": "As a company that prides itself on a family & friends first approach no one is expected to attend calls on days they are not working or out of the office for an official public holiday. We encourage all team members to take time off for public holidays. As a company that values Diversity, Inclusion & Belonging, public holidays will not be pre-loaded to Workday, instead team members have the flexibility to elect different dates and celebrate what’s important to them, as long as they do not exceed the balance in Workday. This means YOU CAN CHOOSE the public holidays you want to take.\n- All team members will see a public holiday accrual balance in Workday."
+      },
+      {
+        "id": "people-group_time-off-and-absence_time-away-philosophy#22",
+        "docId": "people-group_time-off-and-absence_time-away-philosophy",
+        "heading": "Time Away Philosophy > Workday: Single Source of Truth for Absence > Time Off by Deel Features",
+        "text": "- Automatic Status Updates: Sets OOO status in Slack and activates \"Do Not Disturb\" settings (requires individual permission setup).\n- Important: This will not auto-decline all meetings on your Google Calendar.\n- Roles and Task Handoffs: Assign responsibilities to co-workers during absence. Accepted roles appear in Slack away messages.\n- Important: Request permission before assigning a #channel to a role to avoid creating excessive notifications.\n- Monthly PTO Reminders: Optional subscription to monthly prompts encouraging you to plan time off.\n- Sent on the first working day of each month."
+      },
+      {
+        "id": "people-group_time-off-and-absence_time-off-types#13",
+        "docId": "people-group_time-off-and-absence_time-off-types",
+        "heading": "Time Off Types > Public Holiday > Frequently Asked Public Holiday Questions",
+        "text": "- All team members will see public holiday balance accrual in Workday. If you encounter an error when trying to submit a Public Holiday it is likely because you have met that limit. If you’d still like to have that day off, please utilize GitLab’s Flexible PTO policy.\n- Public Holidays will be listed in Workday with a length of 1 day. You cannot take partial public holidays.\n*I am a new hire. How has my public holiday balance been determined?*\nWhen team members join mid-year, their public holiday balance is pro-rated based on their hire date using the following formula, where permitted by local law:"
+      },
+      {
+        "id": "total-rewards_stock-options#36",
+        "docId": "total-rewards_stock-options",
+        "heading": "Equity Compensation > Questions about your stock plan or retail account > US Employees with Incentive Stock Options (ISOs)",
+        "text": "In the US, how your ISOs are taxed can depend on when you exercise, how long you hold the shares, and when you sell. Exercising ISOs can also trigger the Alternative Minimum Tax (AMT), even if you don’t sell any shares. Some holders may also qualify for special treatment such as Qualified Small Business Stock (QSBS). GitLab doesn’t say whether any particular treatment applies to you. Because these rules are complicated and can change, please talk to your tax advisor before you act."
+      }
+    ]
+  },
+  {
+    "q": {
+      "id": "s24",
+      "type": "single",
+      "split": "dev",
+      "question": "Who has to approve a $4,000 Growth and Development request?",
+      "answer": "Your manager and a VP",
+      "evidence": [
+        [
+          {
+            "doc": "people-group_learning-and-development_growth-and-development__index",
+            "quote": "Manager + VP approval: $1,000.01 - $10,000"
+          }
+        ]
+      ],
+      "verified": true
+    },
+    "found": false,
+    "docs": {
+      "reply": {
+        "answerable": false,
+        "answer": "The provided passages do not specify who must approve a $4,000 Growth and Development request, though they state that all G&D applications require manager approval.",
+        "citations": [
+          5
+        ]
+      },
+      "claims": [],
+      "ok": false
+    },
+    "memory": {
+      "reply": {
+        "answerable": true,
+        "answer": "A Growth and Development expense of $4,000 requires approval from your manager and the People Success team (or appropriate budget holder).",
+        "citations": []
+      },
+      "ok": false
+    },
+    "passages": [
+      {
+        "id": "people-group_learning-and-development_growth-and-development__index#22",
+        "docId": "people-group_learning-and-development_growth-and-development__index",
+        "heading": "Growth and Development Fund > Links and resources",
+        "text": "- Submit a new G&D request in Compass\n- Tax Impacts of Different Growth & Development Benefits"
+      },
+      {
+        "id": "people-group_learning-and-development_growth-and-development__index#4",
+        "docId": "people-group_learning-and-development_growth-and-development__index",
+        "heading": "Growth and Development Fund > Process > Step 2 - Submit your request in Compass",
+        "text": "Create a new Growth & Development Fund request in Compass using the appropriate request path for your opportunity type.\nYour request should be submitted at least 30 days in advance of the beginning of your experience when possible.\nBe prepared to provide information such as:\n- the type of opportunity\n- provider or vendor details\n- program or event name\n- relevant dates\n- total cost\n- whether the request includes any travel considerations\n- how the opportunity supports your development goals"
+      },
+      {
+        "id": "people-group_learning-and-development_growth-and-development__index#13",
+        "docId": "people-group_learning-and-development_growth-and-development__index",
+        "heading": "Growth and Development Fund > Types of Growth and Development reimbursements > Coaching",
+        "text": "If you would prefer to use a different coaching vendor, please note that in your request so the team can review it as part of the approval process.\nCoaching requests should still follow the current eligibility requirements and any program-specific guidance documented on this page.\n### Professional dues and memberships\nProfessional development memberships or dues relevant to your growth and development may be reimbursed."
+      },
+      {
+        "id": "people-group_learning-and-development_growth-and-development__index#15",
+        "docId": "people-group_learning-and-development_growth-and-development__index",
+        "heading": "Growth and Development Fund > Types of Growth and Development reimbursements > Parentaly",
+        "text": "Parentaly costs $2,700 and is funded through your G&D allowance. However, unlike most G&D opportunities, you do not pay upfront and apply for reimbursement. GitLab pays Parentaly directly on your behalf - you simply sign up after your G&D Compass request has been approved.\nWe recommend signing up at least 2-3 months before your leave begins to get the full benefit of the program, though sign-ups are accepted at any point in your leave journey, including when you're returning to work."
+      },
+      {
+        "id": "people-group_learning-and-development_growth-and-development__index#3",
+        "docId": "people-group_learning-and-development_growth-and-development__index",
+        "heading": "Growth and Development Fund > Process",
+        "text": "Here is the step-by-step process for submitting and completing a G&D request using Compass.\n### Step 1 - Have a growth conversation\nStart by having a growth conversation with your manager to discuss the learning opportunity.\nUse this conversation to align on:\n- the opportunity itself\n- timing and workload impact\n- how the request supports your role, career goals, or Individual Growth Plan\n- whether there are any department budget implications related to travel\nAll G&D applications require manager approval, so requests should come out of an ongoing development conversation rather than as a surprise."
+      }
+    ]
+  },
+  {
+    "q": {
+      "id": "s30",
+      "type": "single",
+      "split": "dev",
+      "question": "What gift do I get for five years at GitLab?",
+      "answer": "The option of a GitLab-branded computer backpack",
+      "evidence": [
+        [
+          {
+            "doc": "people-group_celebrations",
+            "quote": "five-year anniversary have the option of a GitLab branded computer backpack"
+          }
+        ]
+      ],
+      "verified": true
+    },
+    "found": false,
+    "docs": {
+      "reply": {
+        "answerable": false,
+        "answer": "The provided passages do not contain information about what gift to get for five years at GitLab.",
+        "citations": []
+      },
+      "claims": [],
+      "ok": false
+    },
+    "memory": {
+      "reply": {
+        "answerable": true,
+        "answer": "For five years of service at GitLab, employees receive a milestone award, which is a choice of a gift from the milestone gift catalog.",
+        "citations": []
+      },
+      "ok": false
+    },
+    "passages": [
+      {
+        "id": "people-group_visas#56",
+        "docId": "people-group_visas",
+        "heading": "Visas > Highly Skilled Candidates (Ireland and EU Blue Card processes) > Other visas GitLab may be able to accept > UK Global Talent Visa",
+        "text": "This visa is for people who are considered leaders in various fields and does not require employer sponsorship. GitLab can likely employ anyone who has been awarded this visa but is unable to provide support with visa applications or fees. This visa is valid for five years and may be renewed.\n#### UK India Young Professionals Scheme Visa"
+      },
+      {
+        "id": "people-group_visas#47",
+        "docId": "people-group_visas",
+        "heading": "Visas > Highly Skilled Candidates (Ireland and EU Blue Card processes) > Other visas GitLab may be able to accept > India Employment Visa",
+        "text": "Grants work rights for the duration of an employment relationship and does not require employer sponsorship. GitLab can assist with providing a local employment agreement and a copy of the company registration for the application, but will not apply for the visa on a team member’s behalf. Valid for up to one year and may be extended for up to five years. When hiring candidates who hold a this visa, emphasize that GitLab will not be able to assist with sponsorship of a new pass once their visa expires."
+      },
+      {
+        "id": "people-group_visas#21",
+        "docId": "people-group_visas",
+        "heading": "Visas > Dutch Work Permits > Transferring the 30% Ruling from a Previous Employer",
+        "text": "The 30% ruling is a tax advantage granted for five years, which means that you can carry this over to a new employer if your new role still fulfills the requirements of the 30% ruling. Note that you are only allowed to transfer the 30% ruling when there is a gap of maximum three months between your previous employment and your employment at GitLab BV. The 30% ruling questionnaire includes a section where you can state that you have already been entitled to the 30% ruling. Transferring the 30% ruling tends to be faster since your qualifications were already assessed at your previous employment."
+      },
+      {
+        "id": "people-group_visas#17",
+        "docId": "people-group_visas",
+        "heading": "Visas > Dutch Work Permits > 30% Ruling in the Netherlands",
+        "text": "The 30% reimbursement ruling (better known as the 30% ruling) is a tax advantage for highly skilled migrants moving to the Netherlands. This benefit, granted for five years, allows them to receive 30% of their employment income tax free. As an example, when your employment income is EUR 60,000; the 30% ruling ensures a net pay of EUR 18,000. The remainder of EUR 42,000 is subject to Dutch taxes. In addition, when being entitled to the 30% ruling you can exclude your savings from Dutch income tax (which can be beneficial once you have exercised your stock options)."
+      },
+      {
+        "id": "finance_expenses#75",
+        "docId": "finance_expenses",
+        "heading": "Global Travel and Expense Policy > Approved WFH Equipment List > Team Member Significant Life Events and Team Member Gifts",
+        "text": "- A new Team Member recently purchased a new home and shared their news with others. A People Manager sends a \"Home Sweet Home\" doormat as a congratulatory gift.\n- While working a People Manager noticed a Team Member's children in the background of a Zoom call and surprised the kids with a new game.\n- A Team Member wasn't feeling well, which was noticed by a People Manager who sent a care package of food as a 'get well soon' gesture."
+      }
+    ]
+  },
+  {
+    "q": {
+      "id": "m01",
+      "type": "multi",
+      "split": "dev",
+      "question": "Which country's team members get the bigger monthly healthcare allowance, Belgium or the Netherlands, and by how much?",
+      "answer": "The Netherlands: EUR 150 against €70, so €80 more",
+      "evidence": [
+        [
+          {
+            "doc": "total-rewards_benefits_general-and-entity-benefits_bv-benefits-belgium",
+            "quote": "€70 monthly gross allowance"
+          }
+        ],
+        [
+          {
+            "doc": "total-rewards_benefits_general-and-entity-benefits_bv-benefits-netherlands",
+            "quote": "EUR 150 gross monthly payment via payroll"
+          }
+        ]
+      ],
+      "verified": true
+    },
+    "found": true,
+    "docs": {
+      "reply": {
+        "answerable": true,
+        "answer": "Netherlands team members get the bigger monthly healthcare allowance, receiving EUR 150 gross compared to Belgium's EUR 70 gross, making it EUR 80 more per month.",
+        "citations": [
+          1,
+          2
+        ]
+      },
+      "claims": [
+        {
+          "claim": "Netherlands team members get the bigger monthly healthcare allowance",
+          "reason": "Passage [2] states the Netherlands allowance is EUR 150 gross, while passage [1] states the Belgium allowance is €70 gross, so the Netherlands amount is larger",
+          "supported": true
+        },
+        {
+          "claim": "Netherlands monthly healthcare allowance is EUR 150 gross",
+          "reason": "Passage [2] explicitly says \"Full-time Netherlands team members receive a EUR 150 gross monthly allowance\"",
+          "supported": true
+        },
+        {
+          "claim": "Belgium monthly healthcare allowance is EUR 70 gross",
+          "reason": "Passage [1] states \"€70 monthly gross allowance\" for Belgium team members",
+          "supported": true
+        },
+        {
+          "claim": "The difference is EUR 80 per month",
+          "reason": "Simple arithmetic: 150 - 70 = 80, based on the amounts given in passages [1] and [2]",
+          "supported": true
+        }
+      ],
+      "ok": true
+    },
+    "memory": {
+      "reply": {
+        "answerable": false,
+        "answer": "",
+        "citations": []
+      },
+      "ok": false
+    },
+    "passages": [
+      {
+        "id": "total-rewards_benefits_general-and-entity-benefits_bv-benefits-belgium#0",
+        "docId": "total-rewards_benefits_general-and-entity-benefits_bv-benefits-belgium",
+        "heading": "GitLab BV (Belgium) Benefits > We've Got You Covered",
+        "text": "*Clear benefits, real support*\nGitLab's comprehensive benefits support you at every stage of life—with transparent information when you need it most.\n## Healthcare Benefits\n### Healthcare Allowance\nMonthly healthcare allowance of €70 providing flexibility to choose your own healthcare plan.\nHealthcare Allowance Details\nEligibility\n- All GitLab Belgium team members\n- Effective from hire date\n- Continues during sick leave or unpaid parental leave\nKey Features\n- €70 monthly gross allowance\n- Paid automatically via payroll (subject to taxation)\n- No documentation required"
+      },
+      {
+        "id": "total-rewards_benefits_general-and-entity-benefits_bv-benefits-netherlands#2",
+        "docId": "total-rewards_benefits_general-and-entity-benefits_bv-benefits-netherlands",
+        "heading": "GitLab BV (Netherlands) Benefits > Health & Wellbeing > Medical Allowance",
+        "text": "Full-time Netherlands team members receive a EUR 150 gross monthly allowance to help cover healthcare costs.\nEligibility Requirements\n* Full-time employment status\n* Based in the Netherlands\nCoverage & Key Features\n* EUR 150 gross monthly payment via payroll\n* No documentation required\n* Continues during sick pay or unpaid parental leave\n* Prorated for mid-month starts/terminations\n* Subject to standard tax withholding\nImportant Details\n* You must still purchase your own basisverzekering (basic health insurance) as required by Dutch law"
+      },
+      {
+        "id": "total-rewards_benefits_general-and-entity-benefits_bv-benefits-belgium#1",
+        "docId": "total-rewards_benefits_general-and-entity-benefits_bv-benefits-belgium",
+        "heading": "GitLab BV (Belgium) Benefits > Healthcare Benefits > Healthcare Allowance",
+        "text": "- Prorated for mid-month starts/terminations\nQuestions?\nContact total-rewards@gitlab.com\n## Financial Security\n### Mandatory Indexation\nWages automatically adjust by 2% to maintain purchasing power under Joint Industrial Committee 227 (JIC 227).\nIndexation Details\nBelgian team members fall under Joint Industrial Committee 227 (JIC 227). Wages automatically adjust by 2% when the smoothed health index reaches pivot numbers to maintain purchasing power. May be processed as part of Annual Compensation Review."
+      },
+      {
+        "id": "total-rewards_benefits_general-and-entity-benefits_bv-benefits-netherlands#3",
+        "docId": "total-rewards_benefits_general-and-entity-benefits_bv-benefits-netherlands",
+        "heading": "GitLab BV (Netherlands) Benefits > Health & Wellbeing > Medical Allowance",
+        "text": "* Not having health insurance can result in fines from the Sociale Verzekeringsbank\n### CZ Collective Healthcare Policy\nGitLab partners with CZ to offer discounted supplementary insurance rates through our collective policy.\nEligibility Requirements\n* All GitLab Netherlands team members\n* Can include dependents\nCoverage & Key Features\n* Discounted rates on supplementary insurance\n* Direct payment to CZ via bank account\n* Annual enrollment period (end of year)\n* Not obligatory - you can choose any approved provider\nHow to Enroll/Access"
+      },
+      {
+        "id": "people-group_contracts-probation-periods#63",
+        "docId": "people-group_contracts-probation-periods",
+        "heading": "Contracts, Background Screenings, Probation Periods & PIAA (Proprietary Information and Assignment Agreement) > Netherlands Renewal Process",
+        "text": "- Be sure to write both the Start date and Birth date of the team member in the Month DD, YYYY format to prevent confusion.\n- Check whether the team member is currently paid the holiday allowance monthly. If yes, confirm with the team member whether we can update to yearly. If the team member agrees to update, ensure to update pay frequency. If no, confirm okay with Legal - Employment and ensure to add correct wording to this effect in new contract. To streamline the process all team members should receive the holiday allowance yearly.\n- Remove any wording regarding Probation Period if applicable."
+      }
+    ]
+  },
+  {
+    "q": {
+      "id": "m05",
+      "type": "multi",
+      "split": "dev",
+      "question": "I'm going to a conference through the Growth and Development fund. Does the fund pay for my hotel, and what is the nightly limit?",
+      "answer": "No, the hotel is expensed separately under the travel policy; up to $300 USD per night",
+      "evidence": [
+        [
+          {
+            "doc": "people-group_learning-and-development_growth-and-development__index",
+            "quote": "Travel, lodging, and meals must be expensed separately"
+          }
+        ],
+        [
+          {
+            "doc": "finance_expenses",
+            "quote": "Hotel stays are reimbursable up to $300 USD"
+          }
+        ]
+      ],
+      "verified": true
+    },
+    "found": false,
+    "docs": {
+      "reply": {
+        "answerable": true,
+        "answer": "No, travel, lodging, and meals must be expensed separately following the existing travel expense policy, and the provided passages do not specify a nightly limit.",
+        "citations": [
+          2
+        ]
+      },
+      "claims": [
+        {
+          "claim": "Travel, lodging, and meals must be expensed separately following the existing travel expense policy.",
+          "reason": "Passage [2] explicitly states that travel, lodging, and meals must be expensed separately following the existing travel expense policy.",
+          "supported": true
+        },
+        {
+          "claim": "The passages do not specify a nightly limit for hotel lodging.",
+          "reason": "None of the provided passages mention a nightly limit for lodging; therefore the claim that no nightly limit is specified is supported by the absence of such information.",
+          "supported": true
+        }
+      ],
+      "ok": false
+    },
+    "memory": {
+      "reply": {
+        "answerable": true,
+        "answer": "The Growth and Development fund does cover hotel accommodations for conferences, but there is no specific nightly limit mentioned in the policy.",
+        "citations": []
+      },
+      "ok": false
+    },
+    "passages": [
+      {
+        "id": "people-group_learning-and-development_growth-and-development__index#0",
+        "docId": "people-group_learning-and-development_growth-and-development__index",
+        "heading": "Growth and Development Fund",
+        "text": "The Growth and Development (G&D) Fund supports GitLab team members in pursuing approved learning experiences that strengthen their skills, support career growth, and contribute to high performing teams. Team members can be reimbursed for up to $10,000 per calendar year for eligible growth experiences, provided they meet all eligibility requirements.\nWe've recently updated the G&D process, and are moving away from using issues for G&D submissions, all requests going forward should be submitted via Compass.\nHere's a quick summary of the changes:\n- All new G&D requests must be submitted through Compass."
+      },
+      {
+        "id": "people-group_learning-and-development_growth-and-development__index#9",
+        "docId": "people-group_learning-and-development_growth-and-development__index",
+        "heading": "Growth and Development Fund > Types of Growth and Development reimbursements",
+        "text": "Please review the reimbursement section above before proceeding.\n### Conferences and live workshops\nConference registration fees are eligible for G&D reimbursement.\nTravel, lodging, and meals must be expensed separately following the existing travel expense policy.\n### Academic study\nFor academic courses relevant to your GitLab career development goals, the G&D Fund can be used to cover tuition and enrollment.\nTo be eligible, the course must:\n- be from an accredited college or university\n- result in a final grade equivalent to a \"B\" or higher"
+      },
+      {
+        "id": "people-group_learning-and-development_growth-and-development__index#10",
+        "docId": "people-group_learning-and-development_growth-and-development__index",
+        "heading": "Growth and Development Fund > Types of Growth and Development reimbursements > Academic study",
+        "text": "Additional fees related to books, travel, and supplies are not covered under this category.\nA final grade report or transcript is required for reimbursement.\n### Professional development, certifications, and courses\nCertifications, licenses, and shorter non-academic courses that are relevant to your development may be reimbursed through the G&D Fund.\nA final grade report or satisfactory certificate of completion is required for reimbursement."
+      },
+      {
+        "id": "people-group_learning-and-development_growth-and-development__index#12",
+        "docId": "people-group_learning-and-development_growth-and-development__index",
+        "heading": "Growth and Development Fund > Types of Growth and Development reimbursements > Programming books",
+        "text": "Books related to programming, software development, and technical skills that support career development at GitLab can be reimbursed through the G&D Fund.\n### Coaching\nGitLab is currently contracted with SoundingBoard Coaching and we have a direct relationship with the vendor.\nCoaching through the G&D Fund is available to team members at the Manager level and above.\nIf you are seeking coaching, we strongly encourage you to use SoundingBoard Coaching. Because GitLab has a direct relationship with SoundingBoard, you will not need to put the cost on your personal credit card. The charge can be routed directly to the appropriate cost center."
+      },
+      {
+        "id": "people-group_learning-and-development_growth-and-development__index#2",
+        "docId": "people-group_learning-and-development_growth-and-development__index",
+        "heading": "Growth and Development Fund",
+        "text": "If you already have a G&D GitLab issue open and it is already in progress or moving through approval, there is no need to resubmit it. Existing GitLab issue-based requests can continue through completion under the prior process.\nReach out to the Talent Development team if you require any assistance with submitting your request.\n## Eligibility\nTo use the Growth and Development Fund, applicants must be full-time GitLab employees who meet performance expectations in their role and are not on leave status."
+      }
+    ]
+  },
+  {
+    "q": {
+      "id": "m10",
+      "type": "multi",
+      "split": "dev",
+      "question": "How do GitLab's retirement contributions compare between Australia and New Zealand?",
+      "answer": "Australia 12% of total salary (superannuation); New Zealand 3% of base salary (KiwiSaver)",
+      "evidence": [
+        [
+          {
+            "doc": "total-rewards_benefits_general-and-entity-benefits_pty-benefits-australia",
+            "quote": "12% of your total salary"
+          }
+        ],
+        [
+          {
+            "doc": "total-rewards_benefits_general-and-entity-benefits_pty-benefits-new-zealand",
+            "quote": "3% of your base salary (paid on top of your salary)"
+          }
+        ]
+      ],
+      "verified": true
+    },
+    "found": false,
+    "docs": {
+      "reply": {
+        "answerable": false,
+        "answer": "The provided passages do not contain information about GitLab's retirement contributions for Australia, making a comparison impossible.",
+        "citations": []
+      },
+      "claims": [],
+      "ok": false
+    },
+    "memory": {
+      "reply": {
+        "answerable": false,
+        "answer": "",
+        "citations": []
+      },
+      "ok": false
+    },
+    "passages": [
+      {
+        "id": "total-rewards_benefits_general-and-entity-benefits_korea-ltd-benefits#8",
+        "docId": "total-rewards_benefits_general-and-entity-benefits_korea-ltd-benefits",
+        "heading": "GitLab Korea Limited Benefits > Health & Wellbeing > Annual Health Checkup (Korea)",
+        "text": "- Login issues or phone booking: VitaBridge Customer Support, 1533-0505 (Mon-Fri 7:00-18:00, Sat 7:00-12:30, closed Sundays and public holidays). Have your mobile number, employee ID, and company code ready.\n## Retirement Planning\n### National Pension Scheme\nAll GitLab Korea team members are automatically enrolled in Korea's National Pension Scheme as part of the Social Security Program, providing foundational retirement security.\nCoverage & Key Features\n- Mandatory enrollment for all team members\n- Contributions shared between employer and employee"
+      },
+      {
+        "id": "total-rewards_benefits_general-and-entity-benefits_pty-benefits-new-zealand#4",
+        "docId": "total-rewards_benefits_general-and-entity-benefits_pty-benefits-new-zealand",
+        "heading": "GitLab PTY Ltd. Benefits - New Zealand > Health & Wellbeing > Medical Coverage",
+        "text": "- Administration Resources for Total Rewards & Payroll\n## Financial Security\n### KiwiSaver (Pension)\nNew Zealand's retirement savings scheme designed to build your financial security, with GitLab contributing on top of your salary to support your long-term financial wellbeing.\nHow Your KiwiSaver Works\nGitLab's Contribution:\n- Rate: 3% of your base salary (paid on top of your salary)\n- Automatic enrollment: You're automatically enrolled but can opt out within first 56 days\nYour Contribution Options:"
+      },
+      {
+        "id": "people-group_celebrations#6",
+        "docId": "people-group_celebrations",
+        "heading": "New Hires, Celebrations and Significant Life Events > Celebrations > Team Member Birthdays",
+        "text": "GitLab encourages team members to take a day of vacation on their special day in alignment with our Paid Time Off Policy. If your celebration happens to fall over a weekend please be sure to take an alternate day such as the Friday prior or the Monday after.\n### Team Member Retirement\nRetirement marks the end of decades of working life and is a significant life event. Celebrating a team member's retirement is an opportunity to acknowledge their career and express appreciation for their contributions. You may organize a virtual farewell gathering or an E-Card where team members can share memories and express best wishes as they embark on this new chapter."
+      },
+      {
+        "id": "total-rewards_benefits_general-and-entity-benefits_pty-benefits-new-zealand#33",
+        "docId": "total-rewards_benefits_general-and-entity-benefits_pty-benefits-new-zealand",
+        "heading": "GitLab PTY Ltd. Benefits - New Zealand > Time Away & Leave Policies > Additional Leave Types",
+        "text": "- Team members must designate this time off as `Out Sick` in Workday.\nFor more information regarding Leave without Pay, please review the Employment New Zealand's website.\nLong Service Leave\nWhile not a legal requirement, long service leave may be negotiated between a team member and GitLab as additional entitlements under their employment agreement.\n- This leave runs concurrently with GitLab PTO. Team members must designate this time off as `Paid Time Off` in Workday."
+      },
+      {
+        "id": "total-rewards_stock-options#13",
+        "docId": "total-rewards_stock-options",
+        "heading": "Equity Compensation > Employee Stock Purchase Plan (\"ESPP\") > Eligibility Requirements",
+        "text": "- GITLAB CANADA CORP. (Canada)\n- GitLab GmbH (Germany)\n- GitLab B.V. (Netherlands/Belgium/Finland)\n- GitLab Inc. (US)\n- GitLab Federal, LLC (US)\n- GitLab UK Limited (United Kingdom)\n- GITLAB PTY LTD (Australia/New Zealand)\n- GITLAB IRELAND LIMITED (Ireland)\n- GitLab France S.A.S. (France) - as of 2025-06-01"
+      }
+    ]
+  },
+  {
+    "q": {
+      "id": "u01",
+      "type": "unanswerable",
+      "split": "dev",
+      "question": "Does GitLab reimburse airport lounge access?",
+      "answer": "Not in the documents",
+      "evidence": [],
+      "verified": true
+    },
+    "found": null,
+    "docs": {
+      "reply": {
+        "answerable": false,
+        "answer": "The provided passages do not contain information about whether GitLab reimburses airport lounge access.",
+        "citations": []
+      },
+      "claims": [],
+      "ok": true
+    },
+    "memory": {
+      "reply": {
+        "answerable": false,
+        "answer": "",
+        "citations": []
+      },
+      "ok": true
+    },
+    "passages": [
+      {
+        "id": "finance_travel_sponsored#9",
+        "docId": "finance_travel_sponsored",
+        "heading": "Sponsored Travel > Other Billable Expenses",
+        "text": "If it is required to have a fixed contract price for sponsored travel, estimate the cost of other billable expenses such as parking, tolls, transportation to and from airport, internet services in hotel or flights, and other expenses that might be necessary to complete the contract successfully.\nFor any policy not covered in this policy please refer to Travel\n{.h3}"
+      },
+      {
+        "id": "finance_travel__index#13",
+        "docId": "finance_travel__index",
+        "heading": "Travel Safety and Security > Secure your data during travels",
+        "text": "For additional security specifically when traveling through an airport, the following advice is provided:\n- Completely power-off laptops and mobile devices before any security checkpoints. This reduces the risk of attacks that may be conducted against machines in a sleep mode, where the disk encryption is not being actively enforced.\n- Prior to the trip, remove any sensitive data from your local machine that is not absolutely required. Refer to the Data Classification Standards for more information.\n- If you are aware of any circumstances with your travel that may present a unique security risk (such as traveling to specialty conferences like Defcon), you may request advice in the #security-division Slack channel."
+      },
+      {
+        "id": "finance_expenses#12",
+        "docId": "finance_expenses",
+        "heading": "Global Travel and Expense Policy > 3. General Guidelines",
+        "text": "- For PEO's, as you are aware with Navan, the system will automatically reimburse in the currency of the GitLab organization you are employed. To ensure you are reimbursed in the currency in which your PEO needs to be invoiced please submit your expenses in the payment currency you will be invoicing the PEO in. i.e. if you invoice your PEO in USD, then convert the expense into USD prior to submitting the expense report in Navan. This will then allow you to know the exact amount to invoice the PEO every month."
+      },
+      {
+        "id": "finance_accounts-payable_corp-credit-cards#16",
+        "docId": "finance_accounts-payable_corp-credit-cards",
+        "heading": "Navan Purchasing Card > 5. Out of Policy Transactions",
+        "text": "- Any exception to the policy is granted or denied at the discretion of the AP Admins. If the Admins determine that additional input is required, they will escalate the request to the team member's manager to make a final decision. Exception approvals can be granted within the Navan tool or via a Compass ticket.\n- Card members can be granted a higher limit than the allotted monthly $10K USD (or local currency) limit with an approved issue.\n- If any charges/expenses are rejected, the cardholder is responsible to reimburse GitLab."
+      },
+      {
+        "id": "finance_expenses#53",
+        "docId": "finance_expenses",
+        "heading": "Global Travel and Expense Policy > 4. PROCEDURES > CRO Organization Guidelines > Supporting nursing mothers",
+        "text": "- If you are nursing while traveling on GitLab approved business, you can reimburse costs in order to travel with breast milk or ship your breast milk back home.\n- You can expense:\n- Fees associated with a milk shipment service, such as MilkStork.\n- If a milk shipment service is unavailable, you may expense the cost of checking a bag while flying\n- Coolers or containers to store breast milk while traveling\n- Shipment costs and materials, including dry ice, packaging, styrofoam coolers, and labels."
+      }
+    ]
+  },
+  {
+    "q": {
+      "id": "u05",
+      "type": "unanswerable",
+      "split": "dev",
+      "question": "How many days of marriage leave do team members in Japan get?",
+      "answer": "Not in the documents",
+      "evidence": [],
+      "verified": true
+    },
+    "found": null,
+    "docs": {
+      "reply": {
+        "answerable": false,
+        "answer": "The provided passages do not contain information about marriage leave for team members in Japan.",
+        "citations": []
+      },
+      "claims": [],
+      "ok": true
+    },
+    "memory": {
+      "reply": {
+        "answerable": true,
+        "answer": "Team members in Japan are entitled to 5 days of marriage leave, which must be used within one year from the date of the marriage.",
+        "citations": []
+      },
+      "ok": false
+    },
+    "passages": [
+      {
+        "id": "total-rewards_benefits_general-and-entity-benefits_gitlab-gk#8",
+        "docId": "total-rewards_benefits_general-and-entity-benefits_gitlab-gk",
+        "heading": "GitLab GK (Japan) Benefits > Time Off & Leave Policies",
+        "text": "- Additional paid time can be administered under:\n- Accrued vacation (optional)\n- 60% salary from Japan's government Health Insurance Scheme\n- Per GitLab's work rules, team members with less than 5 years of service are entitled to 3 months of job protected leave\nHow to Access\n1. Report: Mark \"Out Sick\" in Workday\n2. Extended Leave: For 5+ days, follow Communicating Illness-Related Leave process\n- Sick Leaves beyond 25 working days: Team members to apply here\nOther Protected Leave\nMenstrual Leave: Unpaid leave when menstruation significantly impacts work ability."
+      },
+      {
+        "id": "total-rewards_benefits_general-and-entity-benefits_gitlab-gk#9",
+        "docId": "total-rewards_benefits_general-and-entity-benefits_gitlab-gk",
+        "heading": "GitLab GK (Japan) Benefits > Time Off & Leave Policies",
+        "text": "Civil Rights Leave: Unpaid time for voting, jury service, and other civil duties.\n## Getting Started & Support\nQuestions & Support\nBenefits Questions: Contact Compass\nLeave Coordination: Work with your manager and People Operations. Use Workday for requests.\nGovernment Applications: Most benefits require direct government application. Total Rewards provides guidance.\nImportant Reminders\n- Many benefits managed through Japan's statutory systems\n- Keep records for reimbursement\n- Coordinate extended leave with your manager\n- Benefits may change with government policy updates\nWe've Got You Covered"
+      },
+      {
+        "id": "total-rewards_benefits_general-and-entity-benefits_gitlab-gk#7",
+        "docId": "total-rewards_benefits_general-and-entity-benefits_gitlab-gk",
+        "heading": "GitLab GK (Japan) Benefits > Time Off & Leave Policies",
+        "text": "Annual/Vacation Leave\nOverview\nGuaranteed annual leave starting at 10 days after six months, increasing to maximum 20 days.\nKey Features\nLeave increases with tenure. Unused leave carries over up to two years.\nHow to Access\n1. Track: Monitor through Workday\n2. Request: Submit as \"Paid Time Off\" in Workday\nImportant Information\n- No payment for unused leave upon termination\nSick Leave\nOverview\nMultiple support layers including job protection and income replacement through Japan's Health Insurance Scheme.\nKey Features\n- First 25 working days administered under GitLab's Sick Time policy"
+      },
+      {
+        "id": "total-rewards_benefits_general-and-entity-benefits_gitlab-gk#6",
+        "docId": "total-rewards_benefits_general-and-entity-benefits_gitlab-gk",
+        "heading": "GitLab GK (Japan) Benefits > Family & Life Transition Support",
+        "text": "2. Apply: Submit allowance application\n3. Coordinate: Arrange role coverage\nImportant Information\n- May coordinate with GitLab Parental Leave if eligible\nAdditional Family Support\nChild Nursing Care Leave: Up to 5 days (1 child) or 10 days (2+ children). Runs with GitLab PTO.\nFamily Care Leave: Up to 10 days annually for sick/injured family members. Runs with GitLab PTO.\nNursing Care Leave: Up to 93 days for family member nursing care, with potential government allowance."
+      },
+      {
+        "id": "total-rewards_benefits_general-and-entity-benefits_canada-corp-benefits#15",
+        "docId": "total-rewards_benefits_general-and-entity-benefits_canada-corp-benefits",
+        "heading": "GitLab Canada Corp > Managing Life Changes",
+        "text": "Adding Dependents\nLife Events: If you experience a qualifying life event, you have 31 days from the date of the event to request updates to your benefits coverage. Qualifying life events may include marriage, the birth or adoption of a child, or a change in a dependent's eligibility.\nTo review your options and request a change, please contact the Total Rewards team within the 31-day window."
+      }
+    ]
+  },
+  {
+    "q": {
+      "id": "u09",
+      "type": "unanswerable",
+      "split": "dev",
+      "question": "How long is statutory paternity leave in India?",
+      "answer": "Not in the documents",
+      "evidence": [],
+      "verified": true
+    },
+    "found": null,
+    "docs": {
+      "reply": {
+        "answerable": false,
+        "answer": "The provided passages do not contain information about the length of statutory paternity leave in India.",
+        "citations": []
+      },
+      "claims": [],
+      "ok": true
+    },
+    "memory": {
+      "reply": {
+        "answerable": false,
+        "answer": "",
+        "citations": []
+      },
+      "ok": true
+    },
+    "passages": [
+      {
+        "id": "total-rewards_benefits_general-and-entity-benefits_ltd-benefits-uk#42",
+        "docId": "total-rewards_benefits_general-and-entity-benefits_ltd-benefits-uk",
+        "heading": "GitLab LTD (UK) Benefits > Growing Family leaves > Paternity Leave",
+        "text": "- To receive Statutory Paternity Pay, team members must still have been continuously employed by GitLab for at least 26 weeks up to the end of the \"qualifying week\" (the 15th week before the baby is due) and earn on average at least the current Statutory Paternity Pay earnings threshold, gov.uk (before tax).\n- Team members can receive Statutory Paternity Pay for up to 2 weeks or up to 37 weeks if taking Shared Parental Leave"
+      },
+      {
+        "id": "total-rewards_benefits_general-and-entity-benefits_ltd-benefits-uk#41",
+        "docId": "total-rewards_benefits_general-and-entity-benefits_ltd-benefits-uk",
+        "heading": "GitLab LTD (UK) Benefits > Growing Family leaves > Maternity Leave",
+        "text": "- Payroll will continue to be the same while on parental leave but Vistra will file for reimbursement of any statutory funds once the proper paperwork has been sent. If you do not qualify for Statutory Maternity Pay, you may qualify for Maternity Allowance.\n### Paternity Leave\nLeave Entitlement\n- Effective 6 April 2026, eligibility for Statutory Paternity Leave starts from a team member's first day of employment. The previous requirement of 26 weeks of continuous service no longer applies to the leave."
+      },
+      {
+        "id": "total-rewards_benefits_general-and-entity-benefits_france-sas#12",
+        "docId": "total-rewards_benefits_general-and-entity-benefits_france-sas",
+        "heading": "GitLab France S.A.S. > Growing Family Leaves > Paternity Leave",
+        "text": "4. Provide required documentation to leaves@gitlab.com\n### Additional Birth Leave (congé supplémentaire de naissance)\nEffective 1 July 2026 — Applies to children born or adopted on or after 1 January 2026. After exhausting their statutory Maternity, Paternity, or Adoption Leave, eligible team members may take Additional Birth Leave to continue caring for their new child.\nEligibility Requirements\n- All team members who have exhausted their statutory Maternity, Paternity, or Adoption Leave for a child born or adopted on or after 1 January 2026\n- No minimum length of service requirement\nLeave Entitlement"
+      },
+      {
+        "id": "people-group_relocation#64",
+        "docId": "people-group_relocation",
+        "heading": "Relocation > How To Apply for a Long-Term Relocation > Country Specific Tasks > India > Relocating to India",
+        "text": "- Select applicable ‘Compensation Plan’ as confirmed by the team member:\n\"Provident Fund (INR)\" if capped OR\n\"Provident Fund (%)\" if uncapped\n- Note: Further Provident Fund fields will pre-populate and must not be changed\n##### Relocating to or from India"
+      },
+      {
+        "id": "total-rewards_benefits_general-and-entity-benefits_ltd-benefits-uk#44",
+        "docId": "total-rewards_benefits_general-and-entity-benefits_ltd-benefits-uk",
+        "heading": "GitLab LTD (UK) Benefits > Growing Family leaves > Paternity Leave",
+        "text": "- The Absence Management team will notify payroll and email Vistra a copy of the form, dates of leave and outline what pay the team member is eligible for (statutory, supplemental, etc).\n### Adoption Leave\nLeave Entitlement\n- Up to 52 weeks leave available\n- Team members can receive statutory adoption pay for up to 39 weeks\n- Team members must have had continuous employment with GitLab for at least 26 weeks leading up to the week they were matched with the child."
+      }
+    ]
+  }
+]

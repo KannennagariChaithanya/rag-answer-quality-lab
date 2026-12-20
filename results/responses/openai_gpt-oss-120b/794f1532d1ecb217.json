@@ -1,0 +1,29 @@
+{
+  "provider": "groq",
+  "model": "openai/gpt-oss-120b",
+  "schema": {
+    "type": "object",
+    "properties": {
+      "reason": {
+        "type": "string"
+      },
+      "correct": {
+        "type": "boolean"
+      }
+    },
+    "required": [
+      "reason",
+      "correct"
+    ],
+    "additionalProperties": false
+  },
+  "system": "You compare an answer with a reference answer that is known to be right.\nGive a short reason, then set \"correct\" to true only if the answer gives every key fact in the reference and contradicts none of them. Different wording is fine. Ignore extra details that the reference does not mention.",
+  "user": "Question: I joined GitLab last May. Can I claim the $500 home office refresh this January?\n\nReference answer: No. It is only for people employed for the entire previous calendar year, so the first refresh is the January after this one\n\nAnswer to check: Team members are eligible for the home office refresh after completing one year of service at GitLab. Since you joined last May, you will reach your one-year milestone this coming May and can claim the refresh then.",
+  "date": "2026-12-20T10:29:27.436Z",
+  "reply": {
+    "text": "{\"correct\":false,\"reason\":\"The answer states eligibility after one year (May) and that you can claim then, which contradicts the reference that eligibility requires employment for the entire previous calendar year and the first refresh is the January after that year. It does not provide the correct key fact.\"}",
+    "finish": "stop",
+    "inputTokens": 325,
+    "outputTokens": 207
+  }
+}

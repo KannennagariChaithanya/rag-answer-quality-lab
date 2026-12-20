@@ -1,0 +1,29 @@
+{
+  "provider": "groq",
+  "model": "openai/gpt-oss-120b",
+  "schema": {
+    "type": "object",
+    "properties": {
+      "reason": {
+        "type": "string"
+      },
+      "correct": {
+        "type": "boolean"
+      }
+    },
+    "required": [
+      "reason",
+      "correct"
+    ],
+    "additionalProperties": false
+  },
+  "system": "You compare an answer with a reference answer that is known to be right.\nGive a short reason, then set \"correct\" to true only if the answer gives every key fact in the reference and contradicts none of them. Different wording is fine. Ignore extra details that the reference does not mention.",
+  "user": "Question: What budget do new joiners get to set up a home office?\n\nReference answer: $1,500 USD, in the first year\n\nAnswer to check: GitLaver new joiners receive a home office setup budget to purchase necessary equipment for working from home. The exact amount and eligible items are detailed in the GitLab handbook's hardware and equipment guidelines.",
+  "date": "2026-12-20T10:19:04.840Z",
+  "reply": {
+    "text": "{\"correct\":false,\"reason\":\"The answer does not provide the specific budget amount ($1,500 USD) or the timeframe (first year) required by the reference; it only mentions a budget exists without giving the key facts.\"}",
+    "finish": "stop",
+    "inputTokens": 303,
+    "outputTokens": 154
+  }
+}

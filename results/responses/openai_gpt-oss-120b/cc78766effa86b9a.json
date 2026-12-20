@@ -1,0 +1,29 @@
+{
+  "provider": "groq",
+  "model": "openai/gpt-oss-120b",
+  "schema": {
+    "type": "object",
+    "properties": {
+      "reason": {
+        "type": "string"
+      },
+      "correct": {
+        "type": "boolean"
+      }
+    },
+    "required": [
+      "reason",
+      "correct"
+    ],
+    "additionalProperties": false
+  },
+  "system": "You compare an answer with a reference answer that is known to be right.\nGive a short reason, then set \"correct\" to true only if the answer gives every key fact in the reference and contradicts none of them. Different wording is fine. Ignore extra details that the reference does not mention.",
+  "user": "Question: I'm going to a conference through the Growth and Development fund. Does the fund pay for my hotel, and what is the nightly limit?\n\nReference answer: No, the hotel is expensed separately under the travel policy; up to $300 USD per night\n\nAnswer to check: No, travel, lodging, and meals must be expensed separately following the existing travel expense policy, and the provided passages do not specify a nightly limit.",
+  "date": "2026-12-20T10:25:15.943Z",
+  "reply": {
+    "text": "{\"correct\":false,\"reason\":\"The answer correctly states that hotel costs are expensed separately, but it incorrectly claims there is no nightly limit, contradicting the reference which specifies a $300 USD per night limit.\"}",
+    "finish": "stop",
+    "inputTokens": 317,
+    "outputTokens": 204
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "provider": "groq",
+  "model": "openai/gpt-oss-120b",
+  "schema": {
+    "type": "object",
+    "properties": {
+      "reason": {
+        "type": "string"
+      },
+      "correct": {
+        "type": "boolean"
+      }
+    },
+    "required": [
+      "reason",
+      "correct"
+    ],
+    "additionalProperties": false
+  },
+  "system": "You compare an answer with a reference answer that is known to be right.\nGive a short reason, then set \"correct\" to true only if the answer gives every key fact in the reference and contradicts none of them. Different wording is fine. Ignore extra details that the reference does not mention.",
+  "user": "Question: What is the most GitLab will match in a Canadian team member's RRSP each year?\n\nReference answer: Up to 3% of base salary, capped at $2,500 CAD a year\n\nAnswer to check: GitLab matches employer contributions up to 3% of the base salary, with a maximum limit of $2,500 CAD annually.",
+  "date": "2026-12-20T10:26:26.546Z",
+  "reply": {
+    "text": "{\"correct\":true,\"reason\":\"The answer includes both key facts: matching up to 3% of base salary and a cap of $2,500 CAD per year, matching the reference without contradiction.\"}",
+    "finish": "stop",
+    "inputTokens": 303,
+    "outputTokens": 148
+  }
+}

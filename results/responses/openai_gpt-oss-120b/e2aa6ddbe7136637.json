@@ -1,0 +1,45 @@
+{
+  "provider": "groq",
+  "model": "openai/gpt-oss-120b",
+  "schema": {
+    "type": "object",
+    "properties": {
+      "claims": {
+        "type": "array",
+        "items": {
+          "type": "object",
+          "properties": {
+            "claim": {
+              "type": "string"
+            },
+            "reason": {
+              "type": "string"
+            },
+            "supported": {
+              "type": "boolean"
+            }
+          },
+          "required": [
+            "claim",
+            "reason",
+            "supported"
+          ],
+          "additionalProperties": false
+        }
+      }
+    },
+    "required": [
+      "claims"
+    ],
+    "additionalProperties": false
+  },
+  "system": "You check whether an answer is supported by the passages it was written from.\nSplit the answer into separate factual claims, each understandable on its own. For each claim, give a short reason, then set \"supported\" to true only if the passages state it or it follows directly from them (simple arithmetic is fine).\nA claim is unsupported if the passages are about a different country, group of people or situation than the claim. Judge only against the passages, not your own knowledge.",
+  "user": "Passages:\n\n[1] Time Off Types > Sick Time > Sick Time Eligibility and Coverage\n- GitLab’s Sick Time policy is administered *concurrently* with any statutory sick leave for which you may be eligible.\n- Each GitLab team member may use up to 25 paid sick days, available from their first day of work. Eligibility is calculated on a rolling 12-month period.\n- *What does a rolling 12-month period mean?* A rolling 12-month calendar refers to a period that always spans exactly 12 consecutive months, but continuously shifts forward as time passes, so the start and end dates move forward together while maintaining a constant 12-month window.\n### Reporting Procedures\n*Important: Statutory reporting requirements vary depending on the country/location you reside in and will always supersede the reporting requirements outlined below. Please be sure to familiarize yourself with the reporting requirements in your location.*\n### For Sick Absences 1-5 Consecutive Days\n1. Notify your manager of your absence. Please note that you do not need to disclose any medical information (more information on communicating illness-related absence below).\n1. Enter the time away in Workday by selecting the label \"Out Sick\"\n1. Your sick time will automatically update in Time Off by Deel\n1. If your absence is less than 6 consecutive days, then you do not need to provide a sick note (unless your statutory reporting requirements state otherwise)\n\n[2] GitLab BV (Netherlands) Benefits > Financial Security > Vacation Money (Vakantiegeld)\nNetherlands team members receive the customary vacation money payment each May, as defined by the government.\nKey Features\n* Paid annually in May\n* Amount determined by government regulations\n* Statutory Sick Leave\n* Team members who are unable to work due to illness are entitled to 70% of their salary for up to 104 weeks. This leave runs concurrently with GitLab's Sick Time Policy. Team members will receive 100% of their salary for the first 25 days of illness.\n* GitLab complies with Dutch local Laws regarding sick leave. Local laws override any leave policy we have in the benefit of the team members.\n* Team members must select `Out Sick` in Workday to ensure that all sick time is properly tracked. For complete reporting procedures, please review the sick time procedure for The Netherlands here.\n* Statutory Vacation Leave\n* Team members are entitled to at least 20 vacation days per year which run concurrently with GitLab PTO. The days will accrue at 1.67 days/month from the team member's start date. Any unused days will be carried into the next calendar year, but expire on July 1st. Should the team member leave GitLab within the calendar year, an entitlement to a pro rata part vacation days exists. Team members must designate all vacation days taken as `Paid Time OFF` in Workday to ensure that vacation entitlement is properly tracked.\n\n[3] GitLab GK (Japan) Benefits > Time Off & Leave Policies\n- Per GitLab's work rules, team members with less than 5 years of service are entitled to 3 months of job protected leave\nHow to Access\n1. Report: Mark \"Out Sick\" in Workday\n2. Extended Leave: For 5+ days, follow Communicating Illness-Related Leave process\n- Sick Leaves beyond 25 working days: Team members to apply here\nOther Protected Leave\nMenstrual Leave: Unpaid leave when menstruation significantly impacts work ability.\nCivil Rights Leave: Unpaid time for voting, jury service, and other civil duties.\n## Getting Started & Support\nQuestions & Support\nBenefits Questions: Contact Compass\nLeave Coordination: Work with your manager and People Operations. Use Workday for requests.\nGovernment Applications: Most benefits require direct government application. Total Rewards provides guidance.\nImportant Reminders\n- Many benefits managed through Japan's statutory systems\n- Keep records for reimbursement\n- Coordinate extended leave with your manager\n- Benefits may change with government policy updates\nWe've Got You Covered\nYour GitLab Japan benefits provide comprehensive support from day one through retirement. From health coverage to family leave and retirement planning, we're here with clear information and meaningful benefits.\n*Complete terms are in official government policies and GitLab documentation. Contact Total Rewards for detailed statutory benefit information.*\n*GitLab retains the right to replace the provider or policy at any time and is not required to offer this benefit to those that may be ineligible. Any benefits provided under the plan do not impact the Team Member's or GitLab's rights to end the employment relationship.*\n\n[4] GitLab LTD (UK) Benefits > Time Off Policies > Annual Leave\nTime to recharge and refresh.\nLeave Entitlement\n- 28 days total (20 days annual leave + 8 public holidays) as per the statutory requirements\n- Accrues from start date\n- Pro-rated for part-time team members\nHow to Report\n- Select \"Paid Time Off\" in Workday for vacation days\n### Sick Leave\nSupport when you're unwell.\nLeave Entitlement\nEffective 6 April 2026, two significant changes apply to Statutory Sick Pay eligibility and payment.\n- SSP is paid from the first full day of sickness. The previous three unpaid waiting days no longer apply.\n- The Lower Earnings Limit no longer applies, so team members qualify for SSP whatever they earn. SSP is the current statutory weekly rate, gov.uk or 80% of the team member's average weekly earnings, whichever is lower.\n- Statutory Sick Pay for up to 28 weeks\n- Runs concurrently with GitLab Sick Time\nHow to Report\n- 4-7 days absence: Complete self-certification form\n- 7+ days absence: Provide fit note to leaves@gitlab.com\n- Select \"Out Sick\" in Workday\n\n[5] Time Off Types > Sick Time\n*This policy outlines GitLab's approach to sick time for all team members. It is designed to complement, not replace, any statutory sick leave policies you may be eligible for in your country of residence. Team members are encouraged to familiarize themselves with their location’s statutory reporting requirements and entitlements in their respective handbook sections.*\n### Overview\nGitLab's sick time policy supports team members who need time away to recover from illness. This policy reflects our Culture of Excellence.\n- Sick time refers to time away needed to recover from short-term illness or for preventative care.\n- This includes personal illness (such as COVID-19, cold/flu, menstrual pain, surgery).\n- *But what if I need to care for an ill family member?* Please follow the Caregiver Sick Time Policy.\n- Except where required by applicable local law, GitLab’s sick time does not get paid out in case of termination, nor does it reduce your final paycheck in case of a negative balance.\n\nQuestion: How many paid sick days does GitLab's own policy give everyone?\n\nAnswer to check: Each GitLab team member may use up to 25 paid sick days, available from their first day of work, with eligibility calculated on a rolling 12-month period.",
+  "date": "2026-12-20T10:51:38.845Z",
+  "reply": {
+    "text": "{\"claims\":[{\"claim\":\"Each GitLab team member may use up to 25 paid sick days, available from their first day of work, with eligibility calculated on a rolling 12-month period.\",\"reason\":\"Passage [1] explicitly states that each GitLab team member may use up to 25 paid sick days, available from their first day of work, and that eligibility is calculated on a rolling 12-month period.\",\"supported\":true}]}",
+    "finish": "stop",
+    "inputTokens": 1749,
+    "outputTokens": 277
+  }
+}

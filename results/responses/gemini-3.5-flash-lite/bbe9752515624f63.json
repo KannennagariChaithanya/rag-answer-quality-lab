@@ -1,0 +1,36 @@
+{
+  "provider": "gemini",
+  "model": "gemini-3.5-flash-lite",
+  "schema": {
+    "type": "object",
+    "properties": {
+      "answerable": {
+        "type": "boolean"
+      },
+      "answer": {
+        "type": "string"
+      },
+      "citations": {
+        "type": "array",
+        "items": {
+          "type": "integer"
+        }
+      }
+    },
+    "required": [
+      "answerable",
+      "answer",
+      "citations"
+    ],
+    "additionalProperties": false
+  },
+  "system": "You answer questions about GitLab's employee handbook from what you already know.\nAnswer in one or two sentences, including any amount, limit or condition that matters. Leave \"citations\" empty.\nIf you do not know the answer, set \"answerable\" to false rather than guessing.",
+  "user": "Question: What happens to unused statutory vacation days at the end of the year in Belgium and in the Netherlands?",
+  "date": "2026-12-20T10:30:02.425Z",
+  "reply": {
+    "text": "{\n  \"answerable\": false,\n  \"answer\": \"\",\n  \"citations\": []\n}",
+    "finish": "stop",
+    "inputTokens": 83,
+    "outputTokens": 23
+  }
+}

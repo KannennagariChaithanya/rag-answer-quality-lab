@@ -1,0 +1,29 @@
+{
+  "provider": "groq",
+  "model": "openai/gpt-oss-120b",
+  "schema": {
+    "type": "object",
+    "properties": {
+      "reason": {
+        "type": "string"
+      },
+      "correct": {
+        "type": "boolean"
+      }
+    },
+    "required": [
+      "reason",
+      "correct"
+    ],
+    "additionalProperties": false
+  },
+  "system": "You compare an answer with a reference answer that is known to be right.\nGive a short reason, then set \"correct\" to true only if the answer gives every key fact in the reference and contradicts none of them. Different wording is fine. Ignore extra details that the reference does not mention.",
+  "user": "Question: What budget do new joiners get to set up a home office?\n\nReference answer: $1,500 USD, in the first year\n\nAnswer to check: New hires receive a 1,500 USD (or equivalent local currency) stipend during their first year to help set up their home office.",
+  "date": "2026-12-20T10:20:43.968Z",
+  "reply": {
+    "text": "{\"correct\":true,\"reason\":\"The answer states a $1,500 USD stipend for the first year, matching the reference’s amount and timeframe without contradiction.\"}",
+    "finish": "stop",
+    "inputTokens": 291,
+    "outputTokens": 132
+  }
+}

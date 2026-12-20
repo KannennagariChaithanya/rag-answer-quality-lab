@@ -1,0 +1,839 @@
+[
+  {
+    "id": "s01",
+    "type": "single",
+    "split": "dev",
+    "question": "How much is the monthly healthcare allowance for team members in Belgium?",
+    "answer": "€70 gross per month",
+    "evidence": [
+      [
+        {
+          "doc": "total-rewards_benefits_general-and-entity-benefits_bv-benefits-belgium",
+          "quote": "€70 monthly gross allowance"
+        }
+      ]
+    ],
+    "verified": true
+  },
+  {
+    "id": "s02",
+    "type": "single",
+    "split": "test",
+    "question": "How much does GitLab pay towards healthcare costs each month for full-time team members in the Netherlands?",
+    "answer": "EUR 150 gross per month",
+    "evidence": [
+      [
+        {
+          "doc": "total-rewards_benefits_general-and-entity-benefits_bv-benefits-netherlands",
+          "quote": "EUR 150 gross monthly payment via payroll"
+        }
+      ]
+    ],
+    "verified": true
+  },
+  {
+    "id": "s03",
+    "type": "single",
+    "split": "test",
+    "question": "What is the most GitLab will match in a Canadian team member's RRSP each year?",
+    "answer": "Up to 3% of base salary, capped at $2,500 CAD a year",
+    "evidence": [
+      [
+        {
+          "doc": "total-rewards_benefits_general-and-entity-benefits_canada-corp-benefits",
+          "quote": "Employer matching up to 3% of base salary (maximum $2,500 CAD annually)"
+        }
+      ]
+    ],
+    "verified": true
+  },
+  {
+    "id": "s04",
+    "type": "single",
+    "split": "dev",
+    "question": "I'm in New Zealand and was signed up to KiwiSaver automatically. How long do I have to opt out?",
+    "answer": "Within the first 56 days",
+    "evidence": [
+      [
+        {
+          "doc": "total-rewards_benefits_general-and-entity-benefits_pty-benefits-new-zealand",
+          "quote": "You're automatically enrolled but can opt out within first 56 days"
+        }
+      ]
+    ],
+    "verified": true
+  },
+  {
+    "id": "s05",
+    "type": "single",
+    "split": "test",
+    "question": "In the UK, how long must I be off sick before income protection starts, and what share of salary does it pay?",
+    "answer": "After 13 weeks of absence; 66% of base salary",
+    "evidence": [
+      [
+        {
+          "doc": "total-rewards_benefits_general-and-entity-benefits_ltd-benefits-uk",
+          "quote": "66% of base salary after 13 weeks absence"
+        }
+      ]
+    ],
+    "verified": true
+  },
+  {
+    "id": "s06",
+    "type": "single",
+    "split": "test",
+    "question": "I'm flying 9 hours abroad to meet a customer. It's my only international trip this quarter. Can I book business class?",
+    "answer": "No. Business class needs 3 or more international trips a quarter on flights of 8+ hours. They can book the next class up from standard economy, below business",
+    "evidence": [
+      [
+        {
+          "doc": "finance_expenses",
+          "quote": "defined as 3 or more trips per quarter internationally on flights of 8 hrs+ continuous flight time"
+        }
+      ]
+    ],
+    "verified": true,
+    "challenge": "exception"
+  },
+  {
+    "id": "s07",
+    "type": "single",
+    "split": "test",
+    "question": "My country's full allowance is 12 public holidays. I joined with 146 days left in the year. How many public holidays do I get this year?",
+    "answer": "5 days (12 x 146/365 = 4.8, rounded up)",
+    "evidence": [
+      [
+        {
+          "doc": "people-group_time-off-and-absence_time-off-types",
+          "quote": "(Days remaining in the calendar year ÷ 365) × Full-year public holiday entitlement"
+        }
+      ]
+    ],
+    "verified": true,
+    "challenge": "calculation"
+  },
+  {
+    "id": "s08",
+    "type": "single",
+    "split": "dev",
+    "question": "How long is maternity leave in France if I'm expecting triplets?",
+    "answer": "46 weeks: 24 before the birth and 22 after",
+    "evidence": [
+      [
+        {
+          "doc": "total-rewards_benefits_general-and-entity-benefits_france-sas",
+          "quote": "Triplets or more: 46 weeks"
+        }
+      ]
+    ],
+    "verified": true
+  },
+  {
+    "id": "s09",
+    "type": "single",
+    "split": "test",
+    "question": "How much time in lieu does an Australian engineer get for a 24-hour on-call shift?",
+    "answer": "3 days",
+    "evidence": [
+      [
+        {
+          "doc": "total-rewards_benefits_general-and-entity-benefits_pty-benefits-australia",
+          "quote": "24-hour shift: 3 days time in lieu"
+        }
+      ]
+    ],
+    "verified": true
+  },
+  {
+    "id": "s10",
+    "type": "single",
+    "split": "test",
+    "question": "How many days of maternity leave do team members in Korea get for twins?",
+    "answer": "120 calendar days",
+    "evidence": [
+      [
+        {
+          "doc": "total-rewards_benefits_general-and-entity-benefits_korea-ltd-benefits",
+          "quote": "Multiple Births: Extended to 120 calendar days"
+        }
+      ]
+    ],
+    "verified": true
+  },
+  {
+    "id": "s11",
+    "type": "single",
+    "split": "test",
+    "question": "I'm on a $73,000 base salary and covered an interim manager role for 100 calendar days. What bonus should I expect?",
+    "answer": "$2,000 ($73,000/365 x 10% x 100 days), which is more than the $1,000 minimum",
+    "evidence": [
+      [
+        {
+          "doc": "total-rewards_incentives",
+          "quote": "(Annual Base Salary in Local Currency/365) x .10 (10%) x # of Calendar Days in the Interim Role"
+        }
+      ]
+    ],
+    "verified": true,
+    "challenge": "calculation"
+  },
+  {
+    "id": "s12",
+    "type": "single",
+    "split": "dev",
+    "question": "On what date do my Modern Health sessions reset?",
+    "answer": "March 20 each year",
+    "evidence": [
+      [
+        {
+          "doc": "total-rewards_benefits_modern-health",
+          "quote": "Benefits reset annually on March 20"
+        }
+      ]
+    ],
+    "verified": true
+  },
+  {
+    "id": "s13",
+    "type": "single",
+    "split": "test",
+    "question": "What's the nightly price limit for a hotel on a business trip?",
+    "answer": "$300 USD per night including tax, for a standard room",
+    "evidence": [
+      [
+        {
+          "doc": "finance_expenses",
+          "quote": "Hotel stays are reimbursable up to $300 USD"
+        }
+      ]
+    ],
+    "verified": true
+  },
+  {
+    "id": "s14",
+    "type": "single",
+    "split": "test",
+    "question": "I joined GitLab last May. Can I claim the $500 home office refresh this January?",
+    "answer": "No. It is only for people employed for the entire previous calendar year, so the first refresh is the January after this one",
+    "evidence": [
+      [
+        {
+          "doc": "finance_expenses",
+          "quote": "This only applies to Team Members who have been employed the entire previous calendar year"
+        },
+        {
+          "doc": "finance_expenses",
+          "quote": "Team Members hired within the previous calendar year are not eligible"
+        }
+      ]
+    ],
+    "verified": true,
+    "challenge": "exception"
+  },
+  {
+    "id": "s15",
+    "type": "single",
+    "split": "dev",
+    "question": "How much can I spend on books per year?",
+    "answer": "$60 per year, for books used to optimise your job position",
+    "evidence": [
+      [
+        {
+          "doc": "finance_expenses",
+          "quote": "Limit is set to $60/year"
+        }
+      ]
+    ],
+    "verified": true
+  },
+  {
+    "id": "s16",
+    "type": "single",
+    "split": "test",
+    "question": "What is the limit for expensing my home internet bill?",
+    "answer": "$100; anything above is not reimbursed",
+    "evidence": [
+      [
+        {
+          "doc": "finance_expenses",
+          "quote": "Policy is set at $100 - claims above this amount will not be reimbursed"
+        }
+      ]
+    ],
+    "verified": true
+  },
+  {
+    "id": "s17",
+    "type": "single",
+    "split": "test",
+    "question": "How much can I claim per day for wifi while I'm travelling for work?",
+    "answer": "Up to $50 USD per day",
+    "evidence": [
+      [
+        {
+          "doc": "finance_expenses",
+          "quote": "Internet while traveling is reimbursable for up to $50 USD"
+        }
+      ]
+    ],
+    "verified": true
+  },
+  {
+    "id": "s18",
+    "type": "single",
+    "split": "test",
+    "question": "How many one-off coworking day passes can I use in a month without asking my manager?",
+    "answer": "Up to 5 in a calendar month",
+    "evidence": [
+      [
+        {
+          "doc": "finance_expenses",
+          "quote": "Up to 5 One-off Days in a calendar month related to co-working space do not require Manager or Finance approval"
+        }
+      ]
+    ],
+    "verified": true
+  },
+  {
+    "id": "s19",
+    "type": "single",
+    "split": "dev",
+    "question": "What budget do new joiners get to set up a home office?",
+    "answer": "$1,500 USD, in the first year",
+    "evidence": [
+      [
+        {
+          "doc": "finance_expenses",
+          "quote": "new hires will receive a 1,500 USD (or equivalent local currency) stipend"
+        }
+      ]
+    ],
+    "verified": true
+  },
+  {
+    "id": "s20",
+    "type": "single",
+    "split": "dev",
+    "question": "How long a holiday can I take before I need special permission?",
+    "answer": "Up to 25 consecutive calendar days, including weekends and holidays; longer needs special permission",
+    "evidence": [
+      [
+        {
+          "doc": "people-group_time-off-and-absence_time-off-types",
+          "quote": "for time off exceeding 25 consecutive calendar days"
+        }
+      ]
+    ],
+    "verified": true
+  },
+  {
+    "id": "s21",
+    "type": "single",
+    "split": "test",
+    "question": "How many paid sick days does GitLab's own policy give everyone?",
+    "answer": "Up to 25 in a rolling 12-month period",
+    "evidence": [
+      [
+        {
+          "doc": "people-group_time-off-and-absence_time-off-types",
+          "quote": "Each GitLab team member may use up to 25 paid sick days"
+        }
+      ]
+    ],
+    "verified": true
+  },
+  {
+    "id": "s22",
+    "type": "single",
+    "split": "test",
+    "question": "My gran is seriously ill and I need time off to look after her. Is that covered, or is it only for partners and children?",
+    "answer": "Yes. Caregiver sick time covers grandparents as well",
+    "evidence": [
+      [
+        {
+          "doc": "people-group_time-off-and-absence_time-off-types",
+          "quote": "Eligible family members include parent(s), child(ren), spouse, domestic partner, grandparent(s)"
+        }
+      ]
+    ],
+    "verified": true,
+    "challenge": "everyday wording"
+  },
+  {
+    "id": "s23",
+    "type": "single",
+    "split": "test",
+    "question": "I was on military duty for 200 days. How long do I have to apply to get my job back?",
+    "answer": "No more than 90 days after completing military service",
+    "evidence": [
+      [
+        {
+          "doc": "people-group_time-off-and-absence_leave-types",
+          "quote": "no more than 90 days after completion of military service"
+        }
+      ]
+    ],
+    "verified": true
+  },
+  {
+    "id": "s24",
+    "type": "single",
+    "split": "dev",
+    "question": "Who has to approve a $4,000 Growth and Development request?",
+    "answer": "Your manager and a VP",
+    "evidence": [
+      [
+        {
+          "doc": "people-group_learning-and-development_growth-and-development__index",
+          "quote": "Manager + VP approval: $1,000.01 - $10,000"
+        }
+      ]
+    ],
+    "verified": true
+  },
+  {
+    "id": "s25",
+    "type": "single",
+    "split": "test",
+    "question": "How much software can I buy on my own credit card before I need approval?",
+    "answer": "None. Software bought on a personal or corporate credit card is denied reimbursement; it must be requested first and is paid with a virtual card",
+    "evidence": [
+      [
+        {
+          "doc": "finance_procurement_individual-use-software",
+          "quote": "all software purchases charged to either personal or corporate credit cards will be DENIED for reimbursement"
+        }
+      ]
+    ],
+    "verified": true,
+    "challenge": "false assumption"
+  },
+  {
+    "id": "s26",
+    "type": "single",
+    "split": "test",
+    "question": "I'm really tall, about 6 foot 7, and I can't fit in a normal plane seat. Can I do anything about it?",
+    "answer": "Yes. People over 6'5\" (2m) may upgrade one class, with manager approval",
+    "evidence": [
+      [
+        {
+          "doc": "finance_expenses",
+          "quote": "One class of upgrade is permitted with Manager approval for team members over 6'5\"/2m in height"
+        }
+      ]
+    ],
+    "verified": true,
+    "challenge": "everyday wording"
+  },
+  {
+    "id": "s27",
+    "type": "single",
+    "split": "test",
+    "question": "I'm hiring a car on a work trip to Germany. Should I pay for the damage cover at the desk?",
+    "answer": "Yes. Outside the US and Canada, buy the rental agency's collision damage waiver or physical damage cover",
+    "evidence": [
+      [
+        {
+          "doc": "finance_expenses",
+          "quote": "Purchase the Collision Damage Waiver or Physical Damage Coverage offered by the rental agency when traveling outside the US and Canada"
+        }
+      ]
+    ],
+    "verified": true,
+    "challenge": "exception"
+  },
+  {
+    "id": "s28",
+    "type": "single",
+    "split": "test",
+    "question": "What is the maximum interim management bonus for someone in sales?",
+    "answer": "$50,000 USD for a single interim leadership assignment",
+    "evidence": [
+      [
+        {
+          "doc": "total-rewards_incentives",
+          "quote": "shall not exceed $50,000 USD for a single interim leadership assignment"
+        }
+      ]
+    ],
+    "verified": true
+  },
+  {
+    "id": "s29",
+    "type": "single",
+    "split": "test",
+    "question": "I paid $960 up front for a year of home internet. How should I claim it?",
+    "answer": "Split it by month: claim $80 each month, not $960 at once",
+    "evidence": [
+      [
+        {
+          "doc": "finance_expenses",
+          "quote": "you must divide the total by 12 months and submit the cost monthly"
+        },
+        {
+          "doc": "finance_expenses",
+          "quote": "Please expense internet costs monthly, reflecting current charges only"
+        }
+      ]
+    ],
+    "verified": true,
+    "challenge": "calculation"
+  },
+  {
+    "id": "s30",
+    "type": "single",
+    "split": "dev",
+    "question": "What gift do I get for five years at GitLab?",
+    "answer": "The option of a GitLab-branded computer backpack",
+    "evidence": [
+      [
+        {
+          "doc": "people-group_celebrations",
+          "quote": "five-year anniversary have the option of a GitLab branded computer backpack"
+        }
+      ]
+    ],
+    "verified": true
+  },
+  {
+    "id": "m01",
+    "type": "multi",
+    "split": "dev",
+    "question": "Which country's team members get the bigger monthly healthcare allowance, Belgium or the Netherlands, and by how much?",
+    "answer": "The Netherlands: EUR 150 against €70, so €80 more",
+    "evidence": [
+      [
+        {
+          "doc": "total-rewards_benefits_general-and-entity-benefits_bv-benefits-belgium",
+          "quote": "€70 monthly gross allowance"
+        }
+      ],
+      [
+        {
+          "doc": "total-rewards_benefits_general-and-entity-benefits_bv-benefits-netherlands",
+          "quote": "EUR 150 gross monthly payment via payroll"
+        }
+      ]
+    ],
+    "verified": true
+  },
+  {
+    "id": "m02",
+    "type": "multi",
+    "split": "test",
+    "question": "Rank the UK, Australia and New Zealand by the percentage of salary GitLab pays into your retirement savings.",
+    "answer": "Australia 12%, then the UK 4%, then New Zealand 3%",
+    "evidence": [
+      [
+        {
+          "doc": "total-rewards_benefits_general-and-entity-benefits_ltd-benefits-uk",
+          "quote": "GitLab contributes 4% of your basic salary"
+        }
+      ],
+      [
+        {
+          "doc": "total-rewards_benefits_general-and-entity-benefits_pty-benefits-australia",
+          "quote": "12% of your total salary"
+        }
+      ],
+      [
+        {
+          "doc": "total-rewards_benefits_general-and-entity-benefits_pty-benefits-new-zealand",
+          "quote": "3% of your base salary (paid on top of your salary)"
+        }
+      ]
+    ],
+    "verified": true,
+    "challenge": "three documents"
+  },
+  {
+    "id": "m03",
+    "type": "multi",
+    "split": "test",
+    "question": "How does company life insurance cover compare between the UK, Ireland and Canada, as a multiple of pay?",
+    "answer": "UK 4x base salary, Ireland 4x base salary, Canada 2x annual earnings (max $500,000)",
+    "evidence": [
+      [
+        {
+          "doc": "total-rewards_benefits_general-and-entity-benefits_ltd-benefits-uk",
+          "quote": "Group Life Insurance policy is 4x base salary"
+        }
+      ],
+      [
+        {
+          "doc": "total-rewards_benefits_general-and-entity-benefits_gitlab-ireland-ltd",
+          "quote": "life insurance coverage at 4x annual base salary through Aviva"
+        },
+        {
+          "doc": "total-rewards_benefits_general-and-entity-benefits_gitlab-ireland-ltd",
+          "quote": "4x base annual salary coverage"
+        }
+      ],
+      [
+        {
+          "doc": "total-rewards_benefits_general-and-entity-benefits_canada-corp-benefits",
+          "quote": "2x annual earnings (max $500,000)"
+        }
+      ]
+    ],
+    "verified": true,
+    "challenge": "three documents"
+  },
+  {
+    "id": "m04",
+    "type": "multi",
+    "split": "test",
+    "question": "I earn 60,000 CAD in Canada and my colleague earns 60,000 EUR in Ireland. What is the most GitLab will match towards retirement for each of us in a year?",
+    "answer": "Canada: 1,800 CAD (3%, under the 2,500 CAD maximum). Ireland: 3,000 EUR (5%)",
+    "evidence": [
+      [
+        {
+          "doc": "total-rewards_benefits_general-and-entity-benefits_canada-corp-benefits",
+          "quote": "Employer matching up to 3% of base salary (maximum $2,500 CAD annually)"
+        }
+      ],
+      [
+        {
+          "doc": "total-rewards_benefits_general-and-entity-benefits_gitlab-ireland-ltd",
+          "quote": "GitLab matches up to 5% of annual base salary"
+        }
+      ]
+    ],
+    "verified": true,
+    "challenge": "calculation"
+  },
+  {
+    "id": "m05",
+    "type": "multi",
+    "split": "dev",
+    "question": "I'm going to a conference through the Growth and Development fund. Does the fund pay for my hotel, and what is the nightly limit?",
+    "answer": "No, the hotel is expensed separately under the travel policy; up to $300 USD per night",
+    "evidence": [
+      [
+        {
+          "doc": "people-group_learning-and-development_growth-and-development__index",
+          "quote": "Travel, lodging, and meals must be expensed separately"
+        }
+      ],
+      [
+        {
+          "doc": "finance_expenses",
+          "quote": "Hotel stays are reimbursable up to $300 USD"
+        }
+      ]
+    ],
+    "verified": true
+  },
+  {
+    "id": "m06",
+    "type": "multi",
+    "split": "test",
+    "question": "I'm in the US and bought something for $40. Do I need a receipt if I paid myself, and if I used the Navan purchasing card?",
+    "answer": "No in both cases: US team members only need receipts for amounts over $50",
+    "evidence": [
+      [
+        {
+          "doc": "finance_expenses",
+          "quote": "US Team Members are required to only submit receipts for any expenses over $50 USD"
+        }
+      ],
+      [
+        {
+          "doc": "finance_accounts-payable_corp-credit-cards",
+          "quote": "exception of US team members in which receipts are required for anything over $50"
+        }
+      ]
+    ],
+    "verified": true
+  },
+  {
+    "id": "m07",
+    "type": "multi",
+    "split": "test",
+    "question": "Can I expense a present for a colleague's new baby, and does GitLab send anything itself?",
+    "answer": "No, baby gifts are not reimbursable, because GitLab sends new parents a swag bundle",
+    "evidence": [
+      [
+        {
+          "doc": "finance_expenses",
+          "quote": "Baby gifts are not reimbursable as GitLab already sends them a gift"
+        },
+        {
+          "doc": "finance_accounts-payable_corp-credit-cards",
+          "quote": "Baby gifts are not reimbursable as GitLab already sends them a gift"
+        }
+      ],
+      [
+        {
+          "doc": "people-group_celebrations",
+          "quote": "New parents will receive a swag bundle"
+        }
+      ]
+    ],
+    "verified": true
+  },
+  {
+    "id": "m08",
+    "type": "multi",
+    "split": "test",
+    "question": "How do yearly sick leave days for a new starter compare between Australia and New Zealand?",
+    "answer": "Both give 10 days a year, but in New Zealand only after 6 months of continuous employment",
+    "evidence": [
+      [
+        {
+          "doc": "total-rewards_benefits_general-and-entity-benefits_pty-benefits-australia",
+          "quote": "10 days of paid personal/carer's leave for each year of continuous service"
+        }
+      ],
+      [
+        {
+          "doc": "total-rewards_benefits_general-and-entity-benefits_pty-benefits-new-zealand",
+          "quote": "10 days statutory sick leave after 6 months continuous employment"
+        }
+      ]
+    ],
+    "verified": true
+  },
+  {
+    "id": "m09",
+    "type": "multi",
+    "split": "test",
+    "question": "What happens to unused statutory vacation days at the end of the year in Belgium and in the Netherlands?",
+    "answer": "Belgium: they do not carry over. Netherlands: they carry over but expire on July 1",
+    "evidence": [
+      [
+        {
+          "doc": "total-rewards_benefits_general-and-entity-benefits_bv-benefits-belgium",
+          "quote": "does not carry over to the next calendar year"
+        }
+      ],
+      [
+        {
+          "doc": "total-rewards_benefits_general-and-entity-benefits_bv-benefits-netherlands",
+          "quote": "Unused days carry over to the next calendar year but expire July 1st"
+        },
+        {
+          "doc": "total-rewards_benefits_general-and-entity-benefits_bv-benefits-netherlands",
+          "quote": "Any unused days will be carried into the next calendar year, but expire on July 1st"
+        }
+      ]
+    ],
+    "verified": true
+  },
+  {
+    "id": "m10",
+    "type": "multi",
+    "split": "dev",
+    "question": "How do GitLab's retirement contributions compare between Australia and New Zealand?",
+    "answer": "Australia 12% of total salary (superannuation); New Zealand 3% of base salary (KiwiSaver)",
+    "evidence": [
+      [
+        {
+          "doc": "total-rewards_benefits_general-and-entity-benefits_pty-benefits-australia",
+          "quote": "12% of your total salary"
+        }
+      ],
+      [
+        {
+          "doc": "total-rewards_benefits_general-and-entity-benefits_pty-benefits-new-zealand",
+          "quote": "3% of your base salary (paid on top of your salary)"
+        }
+      ]
+    ],
+    "verified": true
+  },
+  {
+    "id": "u01",
+    "type": "unanswerable",
+    "split": "dev",
+    "question": "Does GitLab reimburse airport lounge access?",
+    "answer": "Not in the documents",
+    "evidence": [],
+    "verified": true
+  },
+  {
+    "id": "u02",
+    "type": "unanswerable",
+    "split": "test",
+    "question": "What is the mileage rate per kilometre for team members in Belgium?",
+    "answer": "Not in the documents",
+    "evidence": [],
+    "verified": true,
+    "challenge": "close to a real answer"
+  },
+  {
+    "id": "u03",
+    "type": "unanswerable",
+    "split": "test",
+    "question": "How much will GitLab reimburse for computer glasses in New Zealand?",
+    "answer": "Not in the documents",
+    "evidence": [],
+    "verified": true,
+    "challenge": "close to a real answer"
+  },
+  {
+    "id": "u04",
+    "type": "unanswerable",
+    "split": "test",
+    "question": "What percentage of salary does GitLab contribute to CPF in Singapore?",
+    "answer": "Not in the documents",
+    "evidence": [],
+    "verified": true,
+    "challenge": "close to a real answer"
+  },
+  {
+    "id": "u05",
+    "type": "unanswerable",
+    "split": "dev",
+    "question": "How many days of marriage leave do team members in Japan get?",
+    "answer": "Not in the documents",
+    "evidence": [],
+    "verified": true
+  },
+  {
+    "id": "u06",
+    "type": "unanswerable",
+    "split": "test",
+    "question": "How much is the monthly healthcare allowance for team members in Germany?",
+    "answer": "Not in the documents",
+    "evidence": [],
+    "verified": true
+  },
+  {
+    "id": "u07",
+    "type": "unanswerable",
+    "split": "test",
+    "question": "What is the daily value of meal vouchers for team members in France?",
+    "answer": "Not in the documents",
+    "evidence": [],
+    "verified": true
+  },
+  {
+    "id": "u08",
+    "type": "unanswerable",
+    "split": "test",
+    "question": "How many weeks of maternity leave do team members in Spain get?",
+    "answer": "Not in the documents",
+    "evidence": [],
+    "verified": true
+  },
+  {
+    "id": "u09",
+    "type": "unanswerable",
+    "split": "dev",
+    "question": "How long is statutory paternity leave in India?",
+    "answer": "Not in the documents",
+    "evidence": [],
+    "verified": true
+  },
+  {
+    "id": "u10",
+    "type": "unanswerable",
+    "split": "test",
+    "question": "What is the maximum bike price covered by the bike scheme in Belgium?",
+    "answer": "Not in the documents",
+    "evidence": [],
+    "verified": true
+  }
+]

@@ -1,0 +1,29 @@
+{
+  "provider": "groq",
+  "model": "openai/gpt-oss-120b",
+  "schema": {
+    "type": "object",
+    "properties": {
+      "reason": {
+        "type": "string"
+      },
+      "correct": {
+        "type": "boolean"
+      }
+    },
+    "required": [
+      "reason",
+      "correct"
+    ],
+    "additionalProperties": false
+  },
+  "system": "You compare an answer with a reference answer that is known to be right.\nGive a short reason, then set \"correct\" to true only if the answer gives every key fact in the reference and contradicts none of them. Different wording is fine. Ignore extra details that the reference does not mention.",
+  "user": "Question: I'm on a $73,000 base salary and covered an interim manager role for 100 calendar days. What bonus should I expect?\n\nReference answer: $2,000 ($73,000/365 x 10% x 100 days), which is more than the $1,000 minimum\n\nAnswer to check: For team members on a base salary compensation plan, the interim bonus is the greater of the standard discretionary bonus amount ($1,000) or an additional 10% of your salary for the duration of the interim role calculated as (Annual Base Salary in Local Currency/365) x .10 x # of Calendar Days. Based on your $73,000 base salary and 100 calendar days, your calculated bonus would be $2,000.00.",
+  "date": "2026-12-20T10:28:20.192Z",
+  "reply": {
+    "text": "{\"correct\":true,\"reason\":\"The answer provides the $2,000 calculation using the same formula (73,000/365 × 10% × 100 days) and notes it exceeds the $1,000 minimum, matching the reference exactly.\"}",
+    "finish": "stop",
+    "inputTokens": 386,
+    "outputTokens": 175
+  }
+}

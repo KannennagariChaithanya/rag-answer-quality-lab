@@ -1,0 +1,29 @@
+{
+  "provider": "groq",
+  "model": "openai/gpt-oss-120b",
+  "schema": {
+    "type": "object",
+    "properties": {
+      "reason": {
+        "type": "string"
+      },
+      "correct": {
+        "type": "boolean"
+      }
+    },
+    "required": [
+      "reason",
+      "correct"
+    ],
+    "additionalProperties": false
+  },
+  "system": "You compare an answer with a reference answer that is known to be right.\nGive a short reason, then set \"correct\" to true only if the answer gives every key fact in the reference and contradicts none of them. Different wording is fine. Ignore extra details that the reference does not mention.",
+  "user": "Question: How many one-off coworking day passes can I use in a month without asking my manager?\n\nReference answer: Up to 5 in a calendar month\n\nAnswer to check: You can use up to 3 one-off coworking day passes per month without needing manager approval.",
+  "date": "2026-12-20T10:30:05.835Z",
+  "reply": {
+    "text": "{\"correct\":false,\"reason\":\"The answer states a limit of 3 passes, which contradicts the reference answer of up to 5 passes per calendar month.\"}",
+    "finish": "stop",
+    "inputTokens": 286,
+    "outputTokens": 85
+  }
+}

@@ -68,3 +68,31 @@ quote from its source, so changing the chunk size does not invalidate it.
 ## Licence of the documents
 
 The handbook pages are copyright GitLab B.V. and used under the MIT licence in `corpus/LICENSE-GitLab`.
+
+## Evaluation
+
+The system was evaluated using development questions covering single-fact,
+multi-document, and unanswerable scenarios.
+
+The best tested retrieval configuration was hybrid search with 400-token
+chunks and top-5 retrieval.
+
+| Metric | Result |
+|---|---:|
+| Single-fact Hit Rate@5 | 9/9 (100%) |
+| Multi-document Hit Rate@5 | 3/3 (100%) |
+| Correct single-fact answers with documents | 9/9 |
+| Correct multi-document answers with documents | 3/3 |
+| Appropriate declines with documents | 3/3 |
+| Faithful claims | 20/20 |
+| Fully faithful answers | 12/12 |
+
+The LLM-based judge has not been validated against human labels.
+These results are preliminary development-set measurements.
+
+### Evaluation Reports
+
+- [Answer Evaluation](results/answers-dev.md)
+- [Retrieval Evaluation](results/retrieval-dev.md)
+- [Consolidated Results Table](results/results_table.md)
+- [Failure Analysis](results/failure_analysis.md)
